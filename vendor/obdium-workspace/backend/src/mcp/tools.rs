@@ -270,6 +270,15 @@ pub struct ShowExplanationArgs {
 }
 
 #[derive(Deserialize, JsonSchema)]
+#[serde(deny_unknown_fields)]
+pub struct ClearArgs {
+    #[cfg(target_os = "macos")]
+    /// For an operator-authorized direct emissions clear, send the current ticket from connection_status.
+    /// On retry send the same ticket to look up its receipt.
+    pub ticket: Option<String>,
+}
+
+#[derive(Deserialize, JsonSchema)]
 pub struct RawCommandArgs {
     /// The command exactly as it would be typed into an ELM327 terminal,
     /// for example `0105`, `221234` or `ATRV`.
@@ -359,27 +368,37 @@ impl ObdMcp {
         let writes_allowed = self.context.writes_allowed();
 
         let Some(obd) = (self.context.obd)() else {
-            return Ok(pretty(json!({
-                "connected": false,
-                "writes_allowed": writes_allowed,
-                "hint": NOT_CONNECTED,
-            })));
+            let status = json!({"connected":false, "writes_allowed":writes_allowed, "hint":NOT_CONNECTED});
+            #[cfg(target_os = "macos")]
+            let status = {
+                let mut status = status;
+                status["emissions_clear"] = json!({"enabled":false});
+                status
+            };
+            return Ok(pretty(status));
         };
-
+        #[cfg(target_os = "macos")]
+        let permission = self.context.direct_emissions.as_ref().map(|(grant, _)| grant.clone());
         let status = tokio::task::spawn_blocking(move || {
-            let obd = obd.lock().unwrap_or_else(|poisoned| poisoned.into_inner());
-            json!({
-                "connected": obd.is_connected(),
-                "vehicle_responding": obd.vehicle_responding(),
-                "serial_port": obd.serial_port_name(),
-                "baud_rate": obd.serial_port_baud_rate(),
-                "protocol_number": obd.get_protocol_number(),
+            let device = obd.lock().unwrap_or_else(|poisoned| poisoned.into_inner());
+            let status = json!({
+                "connected": device.is_connected(),
+                "vehicle_responding": device.vehicle_responding(),
+                "serial_port": device.serial_port_name(),
+                "baud_rate": device.serial_port_baud_rate(),
+                "protocol_number": device.get_protocol_number(),
                 "writes_allowed": writes_allowed,
-            })
+            });
+            #[cfg(target_os = "macos")]
+            let status = {
+                let mut status = status;
+                status["emissions_clear"] = permission.map(|grant| grant.status(&obd)).unwrap_or_else(|| json!({"enabled":false}));
+                status
+            };
+            status
         })
         .await
         .map_err(|err| err.to_string())?;
-
         Ok(pretty(status))
     }
 
@@ -580,10 +599,27 @@ impl ObdMcp {
     }
 
     #[tool(
-        description = "Request an emissions clear from the operator. A native confirmation is required for every request. This also erases freeze frame data and resets every readiness monitor, which can make the car fail an emissions inspection until it has been driven enough to re-run them. Only call this when the user has explicitly asked for codes to be cleared.",
+        description = "Request an emissions fault clear. An empty request opens operator confirmation when enabled. When connection_status supplies an emissions_clear ticket, pass it for a direct clear and rescan. Reuse the same ticket on retry. Clearing erases emissions freeze frames and resets readiness monitors.",
         annotations(read_only_hint = false, destructive_hint = true)
     )]
-    async fn clear_trouble_codes(&self) -> Result<String, String> {
+    async fn clear_trouble_codes(
+        &self,
+        Parameters(_args): Parameters<ClearArgs>,
+        _context: RequestContext<RoleServer>,
+    ) -> Result<String, String> {
+        #[cfg(target_os = "macos")]
+        if let Some(ticket) = _args.ticket {
+            if ticket.len() != 32 || !ticket.bytes().all(|b| b.is_ascii_hexdigit()) {
+                return Err("Supply the emissions-clear ticket from connection_status.".into());
+            }
+            let (grant, sink) = self.context.direct_emissions.clone().ok_or("Direct emissions clearing is disabled.")?;
+            let source = self.context.obd.clone();
+            let client = client_name(&_context).unwrap_or_else(|| "Local MCP client".into());
+            return tokio::task::spawn_blocking(move || {
+                let _pause = PausePolling::new();
+                grant.execute(&source, &ticket, &client, &sink).map(pretty)
+            }).await.map_err(|e| e.to_string())?;
+        }
         if !self.context.writes_allowed() {
             return Err(WRITES_DISABLED.into());
         }
@@ -673,7 +709,7 @@ impl ServerHandler for ObdMcp {
                 .enable_prompts()
                 .build(),
         )
-            .with_server_info(Implementation::new("obdvektor-portable", env!("CARGO_PKG_VERSION")))
+            .with_server_info(Implementation::new("obdvektor-portable", if cfg!(target_os = "macos") { "1.2.0" } else { env!("CARGO_PKG_VERSION") }))
             .with_instructions(
                 "OBDVektor Portable gives you live access to a vehicle through an ELM327 OBD-II adapter \
                  that the user has connected in the OBDVektor Portable desktop app. Start with \

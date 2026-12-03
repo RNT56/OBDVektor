@@ -25,6 +25,9 @@ final class MacDiagnosticWorkflowTests: XCTestCase {
         XCTAssertEqual(bench.status, .live)
         sharing.setEnabled(true)
         XCTAssertTrue(sharing.isEnabled)
+        bench.accessCeiling = .clear
+        bench.setAgentEmissionPermission(true)
+        XCTAssertNil(bench.agentEmissionAccess, "A replay cannot receive direct emissions permission")
         let session = bench.caseConnectionID.uuidString
         try await Task.detached {
             let server = AgentMCPServer(directory: folder, requestTimeout: 12)

@@ -10,6 +10,7 @@ struct AgentAccessSettingsContent: View {
 }
 
 private struct AgentAccessPanel: View {
+    @EnvironmentObject private var workbench: Workbench
     @ObservedObject var controller: AgentAccessController
     @Environment(\.locale) private var locale
     @State private var copied = false
@@ -27,6 +28,10 @@ private struct AgentAccessPanel: View {
                 }.toggleStyle(.switch).tint(Palette.accent)
                 Toggle(text("share_vin"), isOn: $controller.includeVIN)
                     .font(.system(size: 12)).toggleStyle(.checkbox)
+                Toggle(text("direct_clear"), isOn: Binding(get: { workbench.agentEmissionAccess != nil },
+                                                            set: workbench.setAgentEmissionPermission))
+                    .toggleStyle(.switch).disabled(!workbench.canAuthorizeAgentEmissions)
+                Text(text("direct_clear_detail")).font(.caption).foregroundStyle(Palette.muted)
                 Text(text("expiry_description")).font(.system(size: 11)).foregroundStyle(Palette.muted)
                 if let error = controller.error {
                     Text(error).font(.system(size: 12)).foregroundStyle(Palette.amber).accessibilityAddTraits(.updatesFrequently)

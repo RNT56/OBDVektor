@@ -285,6 +285,8 @@ fn finish_disconnect(window: &Arc<WebviewWindow>, connection: &Arc<Mutex<OBD>>, 
     if !is_current_connection(connection) {
         return;
     }
+    #[cfg(target_os = "macos")]
+    super::mcp::revoke_direct();
     obd.disconnect();
     obdium::explain::forget();
     unlisten_events(window);
@@ -391,6 +393,8 @@ pub fn listen_connect_elm(window: &Arc<WebviewWindow>) {
                     }
                     if responding != was_responding {
                         was_responding = responding;
+                        #[cfg(target_os = "macos")]
+                        if !responding { super::mcp::revoke_direct(); }
                         let message = if responding {
                             "The vehicle is answering again.".to_string()
                         } else {
@@ -430,6 +434,8 @@ pub fn listen_disconnect_elm(window: &Arc<WebviewWindow>) {
 }
 
 pub fn listen_change_obd_settings(window: &Arc<WebviewWindow>, obd: &Arc<Mutex<OBD>>) {
+    #[cfg(target_os = "macos")]
+    let status_window = Arc::clone(window);
     let obd_arc = Arc::clone(obd);
     for_connection(window.listen("settings-changed", move |event| {
         let payload = event.payload();
@@ -453,7 +459,13 @@ pub fn listen_change_obd_settings(window: &Arc<WebviewWindow>, obd: &Arc<Mutex<O
                     }
                 }
             }
-            "replay-responses" => obd.replay_requests(setting.checked),
+            "replay-responses" => {
+                #[cfg(target_os = "macos")]
+                if setting.checked { super::mcp::revoke_direct(); }
+                obd.replay_requests(setting.checked);
+                #[cfg(target_os = "macos")]
+                let _ = status_window.emit("mcp-permission-changed", ());
+            }
             _ => (),
         }
     }));

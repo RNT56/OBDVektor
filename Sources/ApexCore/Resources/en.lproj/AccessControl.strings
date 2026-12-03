@@ -93,7 +93,7 @@
 "operation.uds.routine" = "Service function";
 "operation.uds.writeCoding" = "Write coding";
 "operation.uds.restoreCoding" = "Restore coding";
-"settings.clear" = "OBDVektor can also erase fault memory when you ask it to. Each erase needs its own confirmation, lasts for that one action, and is written to the action log. Actuator tests and coding stay locked.";
+"settings.clear" = "Confirm a manual clear in Diagnostics. To authorize a local agent to clear emissions fault memory for this connection, use Settings → Local agents. Each clear is recorded in the action log.";
 "packs.search" = "Search vehicles and packs";
 "packs.summary" = "%d packs available. Switched-on packs are listed; search for your vehicle to switch on more.";
 "packs.matches" = "%d matches. The first 30 are shown.";

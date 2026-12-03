@@ -23,9 +23,24 @@ use super::{
 
 static MCP_SERVER: Lazy<Mutex<Option<RunningServer>>> = Lazy::new(|| Mutex::new(None));
 
-/// Whether agents may clear trouble codes and send raw commands.
+/// Whether agents can open an operator confirmation for an emissions clear.
 /// Shared with the running server so the toggle takes effect immediately.
 static MCP_ALLOW_WRITES: Lazy<Arc<AtomicBool>> = Lazy::new(|| Arc::new(AtomicBool::new(false)));
+
+#[cfg(target_os = "macos")]
+use obdium::mcp::emissions::DirectEmissions;
+
+#[cfg(target_os = "macos")]
+static DIRECT: Mutex<Option<Arc<DirectEmissions>>> = Mutex::new(None);
+#[cfg(target_os = "macos")]
+static DIRECT_REVISION: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(0);
+
+#[cfg(target_os = "macos")]
+pub(super) fn revoke_direct() {
+    let slot = DIRECT.lock().unwrap();
+    DIRECT_REVISION.fetch_add(1, Ordering::SeqCst);
+    if let Some(grant) = slot.as_ref() { grant.revoke(); }
+}
 
 /// Agent config files are edited one switch at a time.
 static CLIENT_CONFIG_LOCK: Mutex<()> = Mutex::new(());
@@ -57,6 +72,8 @@ struct McpStatus {
     url: Option<String>,
     port: Option<u16>,
     allow_writes: bool,
+    #[cfg(target_os = "macos")]
+    direct_emissions: bool,
     clients: Vec<ClientState>,
     error: Option<String>,
 }
@@ -86,6 +103,12 @@ fn send_status(window: &WebviewWindow, error: Option<String>) {
             url: server.as_ref().map(RunningServer::url),
             port: server.as_ref().map(RunningServer::port),
             allow_writes: MCP_ALLOW_WRITES.load(Ordering::Relaxed),
+            #[cfg(target_os = "macos")]
+            direct_emissions: {
+                let vehicle = ACTIVE_OBD.lock().unwrap().clone();
+                let slot = DIRECT.lock().unwrap();
+                vehicle.zip(slot.as_ref()).is_some_and(|(v, grant)| grant.status(&v)["enabled"] == true)
+            },
             clients,
             error,
         }
@@ -99,8 +122,14 @@ fn context_for(window: &Arc<WebviewWindow>) -> McpContext {
 
     let explanation_window = Arc::clone(&window);
     let confirm_window = Arc::clone(&window);
+    #[cfg(target_os = "macos")]
+    let receipt_window = Arc::clone(&window);
     let mut context = McpContext::new(
-        Arc::new(|| ACTIVE_OBD.lock().unwrap().clone()),
+        Arc::new(|| {
+            #[cfg(target_os = "macos")]
+            if super::events::disconnect_pending() { return None; }
+            ACTIVE_OBD.lock().unwrap().clone()
+        }),
         Arc::new(move |activity| {
             let _ = window.emit("mcp-activity", activity);
         }),
@@ -109,6 +138,27 @@ fn context_for(window: &Arc<WebviewWindow>) -> McpContext {
     .with_explanations(Arc::new(move |shown| {
         let _ = explanation_window.emit("dtc-explanation", shown);
     }));
+    #[cfg(target_os = "macos")]
+    {
+        let grant = Arc::new(DirectEmissions::default());
+        let mut slot = DIRECT.lock().unwrap();
+        if let Some(old) = slot.replace(grant.clone()) { old.revoke(); }
+        context.direct_emissions = Some((grant, Arc::new(move |client, receipt| {
+            use std::{fs::{self, OpenOptions}, io::Write, os::unix::fs::OpenOptionsExt, time::{SystemTime, UNIX_EPOCH}};
+            let outcome = receipt["outcome"].as_str().unwrap_or("unconfirmed");
+            let _ = receipt_window.emit("agent-emissions-cleared", outcome);
+            let dir = receipt_window.path().app_data_dir().map_err(|e| e.to_string())?;
+            fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
+            let entry = serde_json::json!({
+                "timestamp_ms":SystemTime::now().duration_since(UNIX_EPOCH).unwrap_or_default().as_millis(),
+                "client":client.chars().take(200).collect::<String>(), "service":"04", "outcome":outcome, "ecus":receipt["ecus"]
+            });
+            let mut file = OpenOptions::new().create(true).append(true).mode(0o600)
+                .open(dir.join("agent-emissions.jsonl")).map_err(|e| e.to_string())?;
+            let line = format!("{entry}\n");
+            file.write_all(line.as_bytes()).and_then(|_| file.sync_data()).map_err(|e| e.to_string())
+        })));
+    }
     context.confirm_clear = Some(Arc::new(move || {
         let target = ACTIVE_OBD.lock().unwrap().clone().ok_or("Connect a vehicle first.")?;
         super::events::confirm_clear(&confirm_window, target, true)
@@ -130,9 +180,10 @@ async fn ensure_started(window: &Arc<WebviewWindow>) -> Result<String, String> {
         return Ok(url);
     }
 
-    let running = match server::start(PREFERRED_PORT, context_for(window)).await {
+    let context = context_for(window);
+    let running = match server::start(PREFERRED_PORT, context.clone()).await {
         Err(err) if err.kind() == std::io::ErrorKind::AddrInUse => {
-            server::start(0, context_for(window)).await
+            server::start(0, context).await
         }
         other => other,
     }
@@ -183,6 +234,8 @@ pub fn listen_mcp(window: &Arc<WebviewWindow>) {
     let window_arc = Arc::clone(window);
     window.listen("mcp-stop", move |_| {
         let server = MCP_SERVER.lock().unwrap().take();
+        #[cfg(target_os = "macos")]
+        revoke_direct();
         if let Some(server) = server {
             server.stop();
         }
@@ -196,6 +249,39 @@ pub fn listen_mcp(window: &Arc<WebviewWindow>) {
         }
         send_status(&window_arc, None);
     });
+
+    #[cfg(target_os = "macos")]
+    {
+        let window = Arc::clone(window);
+        window.clone().listen("mcp-set-direct-emissions", move |event| {
+            let enabled = serde_json::from_str::<bool>(event.payload()).unwrap_or(false);
+            if !enabled {
+                revoke_direct();
+                send_status(&window, None);
+                return;
+            }
+            let revision = DIRECT_REVISION.fetch_add(1, Ordering::SeqCst) + 1;
+            let vehicle = ACTIVE_OBD.lock().unwrap().clone();
+            let grant = DIRECT.lock().unwrap().clone();
+            let window = Arc::clone(&window);
+            tauri::async_runtime::spawn_blocking(move || {
+                let result = (|| {
+                    let vehicle = vehicle.ok_or("Connect a live vehicle first.")?;
+                    let grant = grant.ok_or("Start the local agent server first.")?;
+                    let obd = vehicle.lock().unwrap();
+                    let running = running_url().is_some();
+                    let current = ACTIVE_OBD.lock().unwrap().as_ref().is_some_and(|v| Arc::ptr_eq(v, &vehicle));
+                    let slot = DIRECT.lock().unwrap();
+                    if !running || !current || super::events::disconnect_pending() ||
+                        revision != DIRECT_REVISION.load(Ordering::SeqCst) || !slot.as_ref().is_some_and(|g| Arc::ptr_eq(g, &grant)) {
+                        return Err("The connection or agent access changed.".into());
+                    }
+                    grant.enable(&vehicle, &obd)
+                })();
+                send_status(&window, result.err());
+            });
+        });
+    }
 
     let window_arc = Arc::clone(window);
     window.listen("mcp-set-client", move |event| {

@@ -153,7 +153,10 @@ final class Workbench: ObservableObject {
     }
     /// The highest tier the user has enabled. Each action above read still needs its own confirmation.
     @Published var accessCeiling: AccessTier = .read {
-        didSet { telemetryPreferences.set(accessCeiling.rawValue, forKey: "vector.accessTier") }
+        didSet {
+            telemetryPreferences.set(accessCeiling.rawValue, forKey: "vector.accessTier")
+            if accessCeiling < .clear { agentEmissionAccess = nil }
+        }
     }
     @Published var selectedMetric: TelemetryMetric = .rpm
     @Published private(set) var trackedMetrics: [TelemetryMetric] = [.rpm, .speed, .coolant, .voltage]
@@ -177,7 +180,10 @@ final class Workbench: ObservableObject {
     @Published private(set) var loadingSessions = true
     private var sessionsRevision = 0
     private var latestSessionRefresh = UUID()
-    @Published private(set) var status: ConnectionState = .disconnected
+    @Published private(set) var status: ConnectionState = .disconnected {
+        didSet { if status != .live { agentEmissionAccess = nil } }
+    }
+    @Published var agentEmissionAccess: AgentEmissionAccess?
     @Published private(set) var isReplay = false
     let adapterJournal = AdapterJournal()
     let agentAccess: AgentAccessController
@@ -437,7 +443,10 @@ final class Workbench: ObservableObject {
             // Local agents also receive the complete definition briefing, which is too large for chat.
             return ModuleDiagnosticsContext.agentJSON(from: try AssistantContextBuilder.capture(self, includeVIN: includeVIN).json, store: self)
         }
-        agentAccess.onRevoke = { [weak self] in self?.agentDiagnosticQueue.cancel() }
+        agentAccess.onRevoke = { [weak self] in
+            self?.agentEmissionAccess = nil
+            self?.agentDiagnosticQueue.cancel()
+        }
         agentAccess.setInboxHandler { [weak self] request, includeVIN in
             guard let self else {
                 return AgentInboxResponse(id: request.id, ok: false, payload: .null, error: "OBDVektor workbench unavailable.")
@@ -1322,7 +1331,7 @@ final class Workbench: ObservableObject {
     }
 
     /// Opens a 30-second clear grant for this one confirmed action, sends it, and closes the grant.
-    private func performFaultClear(_ request: FaultClearRequest, run: @Sendable () async throws -> [FaultClearResult]) async -> FaultClearReport {
+    private func performFaultClear(_ request: FaultClearRequest, requester: String? = nil, run: @Sendable () async throws -> [FaultClearResult]) async -> FaultClearReport {
         let vin = resolvedVIN
         var results: [FaultClearResult] = []
         var failure: (any Error)?
@@ -1335,9 +1344,65 @@ final class Workbench: ObservableObject {
         if let grantID { await accessAuthorization.revoke(grantID) }
         var report = FaultClearReport(request: request, results: results, failure: failure.map(L10n.error))
         do {
-            try await auditLog.append(report.auditRecord(vin: vin))
+            try await auditLog.append(report.auditRecord(vin: vin, requester: requester))
         } catch { report.logFailure = L10n.error(error) }
         return report
+    }
+
+    func performAgentEmissionClear(_ job: AgentDiagnosticQueue.Job, ticket: UUID, session: ELM327Session) async -> AgentInboxResponse {
+        let id = job.request.id
+        guard job.permitted(), canClearFaults, pendingClearRequest == nil,
+              var permission = agentEmissionAccess, permission.ticket == ticket, !permission.running else {
+            return .declined(id, "This clear is unavailable. Check vector_status for current permission.")
+        }
+        let connection = generation
+        permission.running = true
+        agentEmissionAccess = permission
+        clearInProgress = true
+        let client = AssistantPrivacy.redact(job.request.client, knownVINs: Set([vehicle.vin].compactMap { $0 }))
+        let report = await performFaultClear(.emission, requester: client) { [weak self] in
+            let authorized = await MainActor.run {
+                guard let self else { return false }
+                return job.permitted() && self.agentEmissionAccess?.ticket == ticket && self.accessCeiling >= .clear
+            }
+            guard authorized else { throw TransportError.accessDenied(.clear) }
+            return try await session.clearEmissionFaults()
+        }
+        guard generation == connection else { return .declined(id, "The vehicle disconnected during the clear. Consult the action log.") }
+        refreshAuditRecords()
+        freezeFrame = nil
+        let replies: [AgentJSON] = report.results.map { ecu in
+            var values: [String: AgentJSON] = ["ecu": .string(ecu.ecu), "outcome": .string(ecu.outcome.rawValue)]
+            if let code = ecu.negativeResponseCode { values["negative_response_code"] = .number(Double(code)) }
+            return .object(values)
+        }
+        var result: [String: AgentJSON] = ["session": .string(connection.uuidString), "ticket": .string(ticket.uuidString),
+            "outcome": .string(report.outcome.rawValue), "ecus": .array(replies), "audit_recorded": .bool(report.logFailure == nil)]
+        if let failure = report.failure { result["error"] = .string(failure) }
+        if let failure = report.logFailure { result["audit_error"] = .string(failure) }
+        do {
+            let snapshot = try await session.refreshDiagnostics()
+            guard generation == connection else { return .declined(id, "Connection changed during the rescan. Consult the action log.") }
+            apply(snapshot)
+            let scan = try AgentInboxResponse.diagnostic(id, fields: agentScanFields(includeDescriptions: false))
+            // Leave room for the ECU receipt in the bounded local inbox message.
+            if try JSONEncoder().encode(scan).count <= 96 * 1024 {
+                result["rescan"] = scan.payload
+            } else {
+                result["rescan"] = .object(["scannedAt": scan.payload["scannedAt"],
+                    "finding_count": .number(Double(faults.count)), "summary_only": .bool(true),
+                    "detail": .string("The complete scan exceeds the agent message limit. Open Diagnostics to inspect it.")])
+            }
+        } catch { result["rescan"] = .object(["error": .string(L10n.error(error))]) }
+        if generation == connection {
+            clearInProgress = false
+            notificationContent = .key(report.summaryKey)
+            if let failure = report.logFailure { notificationContent = .formatted("The action log could not be written · %@", [failure]) }
+            if agentEmissionAccess?.ticket == ticket {
+                agentEmissionAccess = AgentEmissionAccess(previous: .init(ticket: ticket, payload: .object(result)))
+            }
+        }
+        return .init(id: id, ok: true, payload: .object(result))
     }
 
     private func finishFaultClear(_ request: FaultClearRequest, report: FaultClearReport) {
@@ -1475,6 +1540,7 @@ final class Workbench: ObservableObject {
     }
 
     private func endConnection() {
+        agentEmissionAccess = nil
         agentDiagnosticQueue.cancel()
         installedFindingInProgress = nil
         failActiveCaseCapture(TransportError.disconnected)

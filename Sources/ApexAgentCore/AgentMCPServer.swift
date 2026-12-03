@@ -51,7 +51,7 @@ public final class AgentMCPServer {
             return result(id: requestID, value: [
                 "protocolVersion": supported.contains(version) ? version : "2025-11-25",
                 "capabilities": ["tools": ["listChanged": false], "prompts": ["listChanged": false]],
-                "serverInfo": ["name": "obdvektor", "version": "1.1.0"],
+                "serverInfo": ["name": "obdvektor", "version": "1.2.0"],
                 "instructions": "Passive tools mirror data already read by OBDVektor. Profile analyst tools submit typed requests to OBDVektor's inbox; OBDVektor validates every read, sweep, stimulus, and draft against the live vehicle. Never emit raw adapter commands. Respect measured_at timestamps, source labels, and trust levels."
             ])
         case "prompts/list":
@@ -86,7 +86,7 @@ public final class AgentMCPServer {
             return result(id: requestID, value: ["tools": AgentToolCatalog.all.map { tool -> [String: Any] in
                 ["name": tool.name, "description": tool.description,
                  "inputSchema": tool.inputSchemaObject(),
-                 "annotations": ["readOnlyHint": tool.readOnlyHint, "destructiveHint": false, "idempotentHint": tool.idempotentHint, "openWorldHint": false]]
+                 "annotations": ["readOnlyHint": tool.readOnlyHint, "destructiveHint": tool.destructiveHint, "idempotentHint": tool.idempotentHint, "openWorldHint": false]]
             }])
         case "tools/call":
             guard ready else { return error(id: requestID, code: -32002, message: "Initialize the MCP connection first.") }
@@ -143,7 +143,10 @@ public final class AgentMCPServer {
                     }
                     store.cleanupRequest(id: inboxReq.id)
                     log(method: name, outcome: "unavailable")
-                    return result(id: requestID, value: ["content": [["type": "text", "text": "OBDVektor did not complete the request in time. Keep OBDVektor open with agent access enabled."]], "isError": true])
+                    let message = name == "vector_clear_emissions"
+                        ? "The clear result is pending or unavailable. Retry with the same ticket to look it up."
+                        : "OBDVektor did not complete the request in time. Keep OBDVektor open with agent access enabled."
+                    return result(id: requestID, value: ["content": [["type": "text", "text": message]], "isError": true])
                 }
             } catch {
                 log(method: name, outcome: "unavailable")
@@ -175,6 +178,7 @@ public final class AgentMCPServer {
         return .object(values.merging([
             "session_id": .string(snapshot.sessionID.uuidString),
             "diagnostic_session": context["diagnostic_session"],
+            "emissions_clear": context["emissions_clear"],
             "vehicle_source": context["vehicle"]["source"],
             "connection_state": context["connection_state"],
             "acquisition_paused": context["acquisition_paused"],

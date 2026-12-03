@@ -6,7 +6,7 @@
 
 **Quelloffene OBD-II-Diagnose für den Mac**<br>Lies Fehlercodes aus, verfolge Live-Daten und prüfe den Reparaturerfolg.
 
-**[Version 1.1 für den Mac laden][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon und Intel
+**[Version 1.2 für den Mac laden][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon und Intel
 
 [Schnellstart](#installation) · [Handbuch][guide] · [English](README.md)
 
@@ -31,7 +31,7 @@ Codelexikon, Fahrzeugkatalog und gespeicherte Aufzeichnungen kannst du offline o
 
 Diese Version trägt eine Ad-hoc-Signatur. Die Notarisierung durch Apple steht aus. Falls Gatekeeper beim Öffnen nachfragt, beschreibt Apple die Freigabe eines vertrauenswürdigen Downloads. [Anleitung von Apple][apple-open]
 
-Führe im Downloadordner `shasum -a 256 OBDVektor-1.1.0-macOS.zip` aus und vergleiche die Ausgabe mit dem Eintrag für das ZIP in `SHA256SUMS`. [Prüfsummen][checksums] · [Versionshinweise und Dateien][release]
+Führe im Downloadordner `shasum -a 256 OBDVektor-1.2.0-macOS.zip` aus und vergleiche die Ausgabe mit dem Eintrag für das ZIP in `SHA256SUMS`. [Prüfsummen][checksums] · [Versionshinweise und Dateien][release]
 
 </details>
 
@@ -55,7 +55,7 @@ Parke das Fahrzeug, stecke den Adapter ein und schalte die Zündung ein. Wähle 
 | USB-CAN | Je nach Firmware SLCAN (seriell) oder gs_usb (candleLight). PCAN benötigt die separate MacCAN-Bibliothek PCBUSB. |
 | DoIP | Diagnose einzelner Steuergeräte über Ethernet. Für abgasrelevante Live-Daten und Prüfbereitschaft brauchst du eine OBD-II-Verbindung. |
 
-Bei ELM-kompatiblen Adaptern kannst du die automatische OBD-II-Protokollwahl aktiv lassen und unter **Live-Messwerte** ein verfügbares Signal wählen. Der Fahrzeugzugriff beginnt **im Lesemodus**. Zum Löschen des Fehlerspeichers musst du die Zugriffsstufe wechseln und den Vorgang bestätigen. [Verbindungsanleitung][connect] · [Schnittstellen][interfaces] · [Zugriffsstufen][access]
+Bei ELM-kompatiblen Adaptern kannst du die automatische OBD-II-Protokollwahl aktiv lassen und unter **Live-Messwerte** ein verfügbares Signal wählen. Der Fahrzeugzugriff beginnt **im Lesemodus**. Für das direkte Löschen von Abgasfehlern wähle die Zugriffsstufe **Fehlerspeicher löschen** und aktiviere unter **Einstellungen → Lokale Agenten** die Option **Direktes Löschen der Abgasfehler für dieses Fahrzeug erlauben**. Die Freigabe endet beim Trennen der Verbindung. [Verbindungsanleitung][connect] · [Schnittstellen][interfaces] · [Zugriffsstufen][access]
 
 **Stand der Hardwaretests.** Die Schnittstellentests verwenden simulierte Geräte und Fahrzeugbusse. Die Erprobung am Fahrzeug steht aus. Nenne im Erfahrungsbericht Adaptermodell und Firmware, Fahrzeugmodell und Baujahr sowie einen gelesenen Wert oder den Schritt, bei dem es hakte. Lass FIN und Zugangsdaten weg. [Adapterberichte ansehen][adapter-reports] · [Erfahrung melden][adapter-report]
 
@@ -100,13 +100,13 @@ Der ursprüngliche Code und die Dokumentation stehen unter GPL-3.0-only. Für im
 [workshop]: docs/user-guide.de.md#werkstatt-werkzeuge
 [film-guide]: docs/media/README.md#product-film
 [drive-credits]: docs/media/README.md#recording-review
-[mac-dmg]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/OBDVektor-1.1.0-macOS.dmg
-[mac]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/OBDVektor-1.1.0-macOS.zip
+[mac-dmg]: https://github.com/RNT56/OBDVektor/releases/download/v1.2/OBDVektor-1.2.0-macOS.dmg
+[mac]: https://github.com/RNT56/OBDVektor/releases/download/v1.2/OBDVektor-1.2.0-macOS.zip
 [film]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-film.mp4
 [gallery]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-previews.zip
 [examples]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-examples.zip
-[checksums]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/SHA256SUMS
-[release]: https://github.com/RNT56/OBDVektor/releases/tag/v1.1
+[checksums]: https://github.com/RNT56/OBDVektor/releases/download/v1.2/SHA256SUMS
+[release]: https://github.com/RNT56/OBDVektor/releases/tag/v1.2
 [report]: docs/media/sample-report-de.pdf
 [html-reports]: docs/media/sample-reports.zip?raw=true
 [sample]: docs/media/ann-arbor-drive.zip?raw=true

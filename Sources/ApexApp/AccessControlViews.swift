@@ -66,7 +66,7 @@ struct FaultClearReport {
         }
     }
 
-    func auditRecord(vin: String?) -> WriteAuditRecord {
+    func auditRecord(vin: String?, requester: String? = nil) -> WriteAuditRecord {
         let target: String
         switch request {
         case .emission: target = results.isEmpty ? "OBD" : results.map(\.ecu).joined(separator: ", ")
@@ -75,9 +75,10 @@ struct FaultClearReport {
         let perECU = results.map { result in
             result.ecu + " " + result.outcome.rawValue + (result.negativeResponseCode.map { String(format: " 0x%02X", $0) } ?? "")
         }.joined(separator: "; ")
+        let detail = [requester.map { "MCP · " + $0 }, failure ?? (perECU.isEmpty ? nil : perECU)].compactMap { $0 }.joined(separator: " · ")
         return WriteAuditRecord(
             tier: .clear, operation: request.operation, target: target, vin: vin, commands: [request.command],
-            outcome: outcome, detail: failure ?? (perECU.isEmpty ? nil : perECU))
+            outcome: outcome, detail: detail.isEmpty ? nil : detail)
     }
 }
 

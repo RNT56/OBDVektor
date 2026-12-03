@@ -1,3 +1,5 @@
+import ApexAgentCore
+import Darwin
 @testable import ApexCore
 import Foundation
 import XCTest
@@ -120,6 +122,79 @@ final class AccessControlWorkbenchTests: XCTestCase {
         XCTAssertEqual(store.notification, L10n.text("Fault memory cleared"))
     }
 
+    func testDirectAgentEmissionsClearUsesOneWritePerTicketThroughMCP() async throws {
+        try FileManager.default.createDirectory(at: root, withIntermediateDirectories: true)
+        let directory = root.appendingPathComponent("Agent")
+        let sharing = AgentAccessController(directory: directory, helperURL: URL(fileURLWithPath: "/usr/bin/true"))
+        let store = Workbench(startInDemo: false, telemetryPreferences: defaults, auditLog: log, agentAccess: sharing)
+        defer { store.shutdown() }
+        let adapter = AccessAdapter(authorization: store.accessAuthorization)
+        store.connect(using: adapter)
+        try await wait { store.status == .live }
+        sharing.setEnabled(true)
+        XCTAssertTrue(sharing.isEnabled, sharing.error ?? "Agent access unavailable")
+        let client = try EmissionsTestClient(directory: directory)
+        try await client.initialize()
+        store.setAgentEmissionPermission(true)
+        XCTAssertNil(store.agentEmissionAccess)
+        store.accessCeiling = .clear
+        let session = store.caseConnectionID.uuidString
+        let disabled = try await client.clear(session: session, ticket: UUID().uuidString)
+        XCTAssertEqual(disabled["isError"], .bool(true))
+        store.setAgentEmissionPermission(true)
+        let status = try await client.call("vector_status")["structuredContent"]
+        XCTAssertEqual(status["diagnostic_session"], .string(session))
+        guard case let .string(ticket) = status["emissions_clear"]["ticket"] else { return XCTFail("Missing vehicle ticket") }
+        let wrongVehicle = try await client.clear(session: UUID().uuidString, ticket: ticket)
+        XCTAssertEqual(wrongVehicle["isError"], .bool(true))
+        let first = try await client.clear(session: session, ticket: ticket)
+        XCTAssertEqual(first["isError"], .bool(false))
+        let receipt = first["structuredContent"]
+        XCTAssertEqual(receipt["outcome"], .string("completed"))
+        XCTAssertEqual(receipt["audit_recorded"], .bool(true))
+        XCTAssertEqual(receipt["ecus"], .array([.object(["ecu": .string("7E8"), "outcome": .string("cleared")])]))
+        guard case .array(let coverage) = receipt["rescan"]["coverage"] else { return XCTFail("Missing rescan") }
+        XCTAssertFalse(coverage.isEmpty)
+        let again = try await client.clear(session: session, ticket: ticket)
+        XCTAssertEqual(again["structuredContent"], receipt)
+        let next = try await client.call("vector_status")["structuredContent"]["emissions_clear"]["ticket"]
+        guard case let .string(newTicket) = next else { return XCTFail("Missing next ticket") }
+        XCTAssertNotEqual(newTicket, ticket)
+        let sent = await adapter.sent
+        XCTAssertEqual(sent.filter { $0 == "04" }.count, 1)
+        let index = try XCTUnwrap(sent.firstIndex(of: "04"))
+        XCTAssertTrue(["03", "07", "0A", "0101"].allSatisfy(sent[index...].contains))
+        let records = await log.recent()
+        XCTAssertEqual(records.count, 1)
+        XCTAssertTrue(records.first?.detail?.contains("MCP · Emissions test") == true)
+
+        await adapter.useClearReply("7E8 03 7F 04 22")
+        let declined = try await client.clear(session: session, ticket: newTicket)["structuredContent"]
+        XCTAssertEqual(declined["outcome"], .string("declined"))
+        XCTAssertEqual(declined["ecus"], .array([.object(["ecu": .string("7E8"), "outcome": .string("declined"), "negative_response_code": .number(34)])]))
+        let current = try await client.call("vector_status")["structuredContent"]["emissions_clear"]["ticket"]
+        guard case let .string(thirdTicket) = current else { return XCTFail("Missing ticket after decline") }
+        await adapter.useClearReply("NO DATA")
+        let missing = try await client.clear(session: session, ticket: thirdTicket)["structuredContent"]
+        XCTAssertEqual(missing["outcome"], .string("noResponse"))
+        let duplicate = try await client.clear(session: session, ticket: thirdTicket)["structuredContent"]
+        XCTAssertEqual(duplicate, missing)
+        store.accessCeiling = .read
+        XCTAssertNil(store.agentEmissionAccess)
+        let revoked = try await client.clear(session: session, ticket: newTicket)
+        XCTAssertEqual(revoked["isError"], .bool(true))
+        store.accessCeiling = .clear
+        store.setAgentEmissionPermission(true)
+        sharing.stopAccess()
+        XCTAssertNil(store.agentEmissionAccess)
+        sharing.setEnabled(true)
+        store.setAgentEmissionPermission(true)
+        store.disconnect()
+        XCTAssertNil(store.agentEmissionAccess)
+        let finalWrites = await adapter.sent.filter { $0 == "04" }
+        XCTAssertEqual(finalWrites.count, 3)
+    }
+
     func testDeclinedClearIsLoggedAsDeclined() async throws {
         let store = makeStore()
         defer { store.shutdown() }
@@ -201,7 +276,8 @@ final class AccessControlWorkbenchTests: XCTestCase {
 /// Applies the hardware-boundary check with the store's own authorization, like a real transport.
 private actor AccessAdapter: ELMTransport {
     private let authorization: AccessAuthorization
-    private let clearReply: String
+    private var clearReply: String
+    func useClearReply(_ reply: String) { clearReply = reply }
     var sent: [String] = []
     var denied: [String] = []
     var writes: [(command: String, header: UInt16)] = []
@@ -230,7 +306,8 @@ private actor AccessAdapter: ELMTransport {
         if command.hasPrefix("AT") { return "OK" }
         if header == 0x7DF {
             switch command {
-            case "0100": return "7E8 06 41 00 00 10 00 00"
+            case "0100": return "7E8 06 41 00 80 10 00 00"
+            case "0101": return "7E8 06 41 01 00 77 01 01"
             case "04": return clearReply
             case "03": return "7E8 02 43 00"
             default: return "NO DATA"
@@ -245,5 +322,57 @@ private actor AccessAdapter: ELMTransport {
             }
         }
         return "NO DATA"
+    }
+}
+
+private actor EmissionsTestClient {
+    private let process = Process()
+    private let input: FileHandle
+    private let output: FileHandle
+
+    init(directory: URL) throws {
+        let products = Bundle(for: AccessControlWorkbenchTests.self).bundleURL.deletingLastPathComponent()
+        let packaged = ProcessInfo.processInfo.environment["OBDVEKTOR_TEST_AGENT_BRIDGE"]
+        process.executableURL = packaged.map { URL(fileURLWithPath: $0) } ?? products.appendingPathComponent("OBDVektorAgentBridge")
+        process.arguments = ["--snapshot-directory", directory.path]
+        let stdin = Pipe(), stdout = Pipe()
+        input = stdin.fileHandleForWriting
+        output = stdout.fileHandleForReading
+        process.standardInput = stdin
+        process.standardOutput = stdout
+        try process.run()
+        DispatchQueue.global().asyncAfter(deadline: .now() + 60) { [weak process] in
+            if let process, process.isRunning { process.terminate() }
+        }
+    }
+
+    deinit { try? input.close() }
+
+    func initialize() throws {
+        _ = try rpc("initialize", ["protocolVersion":"2025-11-25","capabilities":[:],"clientInfo":["name":"Emissions test","version":"1"]])
+        try send(["jsonrpc":"2.0","method":"notifications/initialized"])
+    }
+    func clear(session: String, ticket: String) throws -> AgentJSON {
+        try call("vector_clear_emissions", ["session":session, "ticket":ticket])
+    }
+    func call(_ name: String, _ arguments: [String: String] = [:]) throws -> AgentJSON {
+        try rpc("tools/call", ["name":name,"arguments":arguments])
+    }
+    private func rpc(_ method: String, _ params: [String: Any]) throws -> AgentJSON {
+        try send(["jsonrpc":"2.0","id":1,"method":method,"params":params])
+        var line = Data()
+        var bytes = [UInt8](repeating: 0, count: 8192)
+        while line.last != 10 {
+            let count = Darwin.read(output.fileDescriptor, &bytes, bytes.count)
+            if count < 0 && errno == EINTR { continue }
+            guard count > 0 else { throw CocoaError(.fileReadUnknown) }
+            line.append(contentsOf: bytes.prefix(count))
+        }
+        return try JSONDecoder().decode(AgentJSON.self, from: line)["result"]
+    }
+    private func send(_ message: [String: Any]) throws {
+        var line = try JSONSerialization.data(withJSONObject: message)
+        line.append(10)
+        try input.write(contentsOf: line)
     }
 }

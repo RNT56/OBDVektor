@@ -9,6 +9,8 @@ const statusLine = document.getElementById("agent-status-line");
 const startButton = document.getElementById("agent-start");
 const stopButton = document.getElementById("agent-stop");
 const allowWrites = document.getElementById("agent-allow-writes");
+const directSection = document.getElementById("agent-direct-section");
+const directEmissions = document.getElementById("agent-direct-emissions");
 const clientList = document.getElementById("agent-clients");
 const activityList = document.getElementById("agent-activity");
 const emptyLabel = document.getElementById("agent-empty");
@@ -164,6 +166,9 @@ function showStatus(status) {
   stopButton.disabled = !running;
   badge.classList.toggle("running", running);
   allowWrites.checked = status.allowWrites;
+  directSection.hidden = typeof status.directEmissions !== "boolean";
+  directEmissions.checked = status.directEmissions === true;
+  directEmissions.disabled = !running;
 
   const clients = status.clients ?? [];
 
@@ -301,6 +306,20 @@ stopButton.addEventListener("click", () => {
 
 allowWrites.addEventListener("change", () => {
   emit("mcp-set-allow-writes", allowWrites.checked);
+});
+
+directEmissions.addEventListener("change", () => {
+  directEmissions.disabled = true;
+  emit("mcp-set-direct-emissions", directEmissions.checked);
+});
+function refreshPermission() {
+  if (!directSection.hidden) emit("get-mcp-status");
+}
+listen("connection-status", refreshPermission);
+listen("mcp-permission-changed", refreshPermission);
+listen("agent-emissions-cleared", () => {
+  emit("get-dtcs");
+  emit("get-readiness-tests");
 });
 
 clearButton.addEventListener("click", () => {

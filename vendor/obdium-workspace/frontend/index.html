@@ -759,7 +759,18 @@
               <span class="slider"></span>
             </label>
             <div class="text-hint agent-switch-hint">
-              Each clear requires your confirmation. Diagnostic reads are available while the server is running.
+              An agent can ask you to confirm an individual emissions clear.
+            </div>
+
+            <div id="agent-direct-section" hidden>
+              <label class="switch agent-switch">
+                <span class="settings-label" style="margin-left: 52px">ALLOW DIRECT EMISSIONS CLEARS FOR THIS VEHICLE</span>
+                <input type="checkbox" id="agent-direct-emissions" />
+                <span class="slider"></span>
+              </label>
+              <div class="text-hint agent-switch-hint">
+                A local agent can clear emissions fault memory without another prompt. This erases emissions freeze frames and resets readiness monitors. Disconnecting or stopping the server ends access.
+              </div>
             </div>
 
             <div class="agent-heading">AGENTS</div>

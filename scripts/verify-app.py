@@ -50,11 +50,12 @@ def verify_helper(helper):
                      "vector_request_stimulus", "vector_submit_draft", "vector_knowledge_lookup",
                      "vector_list_candidates"}
     diagnostic_tools = {"vector_read_sensors", "vector_scan_faults", "vector_show_code_explanation"}
-    expected_tools = passive_tools | analyst_tools | diagnostic_tools
+    clear_tool = "vector_clear_emissions"
+    expected_tools = passive_tools | analyst_tools | diagnostic_tools | {clear_tool}
     require({tool["name"] for tool in tools} == expected_tools, "Unexpected MCP tool list.")
-    require(all(not tool["annotations"]["destructiveHint"] for tool in tools),
+    require({tool["name"] for tool in tools if tool["annotations"]["destructiveHint"]} == {clear_tool},
             "Unexpected destructive MCP tool permissions.")
-    require(all(tool["annotations"]["readOnlyHint"] for tool in tools if tool["name"] not in {"vector_submit_draft", "vector_show_code_explanation"}),
+    require({tool["name"] for tool in tools if not tool["annotations"]["readOnlyHint"]} == {"vector_submit_draft", "vector_show_code_explanation", clear_tool},
             "Unexpected MCP read-only tool permissions.")
     require(replies[3]["result"]["isError"], "A disabled snapshot should be unavailable.")
 

@@ -65,6 +65,7 @@ public struct AgentToolSpec: Sendable {
     public let schemaJSON: String
     public let allowedKeys: Set<String>
     public let requiredKeys: Set<String>
+    public var destructiveHint = false
 
     public func inputSchemaObject() -> [String: Any] {
         (try? JSONSerialization.jsonObject(with: Data(schemaJSON.utf8)) as? [String: Any])
@@ -137,6 +138,13 @@ public enum AgentToolCatalog {
             transport: .inbox, readOnlyHint: true, idempotentHint: false,
             schemaJSON: #"{"type":"object","properties":{"pids":{"type":"array","minItems":1,"maxItems":8,"uniqueItems":true,"items":{"type":"string","pattern":"^[0-9A-Fa-f]{2}$"}}},"required":["pids"],"additionalProperties":false}"#,
             allowedKeys: ["pids"], requiredKeys: ["pids"]
+        ),
+        AgentToolSpec(
+            name: "vector_clear_emissions",
+            description: "Clear emissions fault memory on the vehicle authorized by the operator. This erases emissions freeze frames and resets readiness. Get diagnostic_session and the current emissions_clear.ticket from vector_status. Reuse the same ticket on a retry to retrieve the previous outcome. Returns ECU acknowledgments and a fresh scan.",
+            transport: .inbox, readOnlyHint: false, idempotentHint: true,
+            schemaJSON: #"{"type":"object","properties":{"session":{"type":"string","format":"uuid"},"ticket":{"type":"string","format":"uuid"}},"required":["session","ticket"],"additionalProperties":false}"#,
+            allowedKeys: ["session","ticket"], requiredKeys: ["session","ticket"], destructiveHint: true
         ),
         AgentToolSpec(
             name: "vector_scan_faults",
@@ -383,6 +391,13 @@ public enum AgentToolCatalog {
         }
 
         switch name {
+        case "vector_clear_emissions":
+            for key in ["session", "ticket"] {
+                guard let text = arguments[key] as? String, text.utf8.count == 36, UUID(uuidString: text) != nil else {
+                    return "Supply the session and emissions-clear ticket from vector_status."
+                }
+            }
+            return nil
         case "vector_scan_faults": return nil
         case "vector_read_sensors":
             guard let pids = arguments["pids"] as? [String], (1...8).contains(pids.count),

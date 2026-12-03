@@ -137,7 +137,7 @@ final class AgentAccessController: ObservableObject {
             let response = await inboxHandler(request, includeVIN)
             processingRequestIDs.remove(request.id)
             guard accepts(request) else { continue }
-            if request.tool == "vector_scan_faults", response.ok {
+            if ["vector_scan_faults", "vector_clear_emissions"].contains(request.tool), response.ok {
                 // A client can request the explanation prompt immediately after its scan.
                 refresh()
                 guard accepts(request) else { continue }
@@ -147,7 +147,7 @@ final class AgentAccessController: ObservableObject {
         }
     }
 
-    private func refresh() {
+    func refresh() {
         guard isEnabled, let store, let provider else { return }
         do {
             let context = try JSONDecoder().decode(AgentJSON.self, from: Data(try provider(includeVIN).utf8))

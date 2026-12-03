@@ -2,10 +2,17 @@ import ApexAgentCore
 import ApexCore
 import Foundation
 
+struct AgentEmissionAccess {
+    struct Receipt { let ticket: UUID; let payload: AgentJSON }
+    let ticket = UUID()
+    var running = false
+    var previous: Receipt?
+}
+
 /// One bounded request at a time shares the workbench's serialized acquisition loop.
 @MainActor
 final class AgentDiagnosticQueue {
-    enum Operation { case sensors([UInt8]), scan }
+    enum Operation { case sensors([UInt8]), scan, clearEmissions(UUID) }
 
     struct Job {
         let request: AgentInboxRequest
@@ -27,7 +34,11 @@ final class AgentDiagnosticQueue {
             claimed = false
             timeout = Task { [weak self] in
                 do { try await Task.sleep(for: .seconds(seconds)) } catch { return }
-                self?.finish(.declined(id, "The diagnostic request expired."))
+                let message: String
+                if case .clearEmissions = job.operation {
+                    message = "The result is pending or expired. Retry with the same ticket to look up its outcome."
+                } else { message = "The diagnostic request expired." }
+                self?.finish(.declined(id, message))
             }
         }
     }
@@ -68,8 +79,34 @@ extension AgentInboxResponse {
 }
 
 extension Workbench {
+    var canAuthorizeAgentEmissions: Bool {
+        agentAccess.isEnabled && status == .live && !isReplay && accessCeiling >= .clear
+    }
+
+    var agentEmissionState: AgentJSON {
+        guard canAuthorizeAgentEmissions, let access = agentEmissionAccess else { return .object(["enabled": .bool(false)]) }
+        return .object(["enabled": .bool(true), "in_progress": .bool(access.running), "ticket": .string(access.ticket.uuidString)])
+    }
+
+    func setAgentEmissionPermission(_ enabled: Bool) {
+        if enabled {
+            guard canAuthorizeAgentEmissions, agentEmissionAccess == nil else { return }
+            agentEmissionAccess = AgentEmissionAccess()
+        } else { agentEmissionAccess = nil }
+        agentAccess.refresh()
+    }
+
+    func agentScanFields(includeDescriptions: Bool = true) -> [String: Any] {
+        let findings: [[String: Any]] = includeDescriptions ? DiagnosticExports.faultRows(self) : faults.map {
+            ["code": $0.code, "status": $0.status, "ecu": $0.ecu]
+        }
+        return ["scannedAt": diagnosticsScannedAt?.ISO8601Format() as Any? ?? NSNull(),
+         "findings": findings, "readiness": DiagnosticExports.readinessRows(readinessCoverage),
+         "coverage": diagnosticCoverage.map { ["ecu": $0.ecu, "service": $0.service.rawValue, "state": $0.state.rawValue] }]
+    }
+
     func diagnosticInbox(_ request: AgentInboxRequest, arguments: [String: Any]) async -> AgentInboxResponse? {
-        let names = ["vector_read_sensors", "vector_scan_faults", "vector_show_code_explanation"]
+        let names = ["vector_read_sensors", "vector_scan_faults", "vector_show_code_explanation", "vector_clear_emissions"]
         guard names.contains(request.tool) else { return nil }
         let id = request.id
         if let error = AgentToolCatalog.validate(tool: request.tool, arguments: arguments) { return .declined(id, error) }
@@ -91,7 +128,19 @@ extension Workbench {
             return .init(id: id, ok: true, payload: .object(["saved": .bool(true), "code": .string(fault.code), "ecu": .string(fault.ecu)]))
         }
         let operation: AgentDiagnosticQueue.Operation
-        if request.tool == "vector_read_sensors" {
+        if request.tool == "vector_clear_emissions" {
+            guard arguments["session"] as? String == token.uuidString, canAuthorizeAgentEmissions,
+                  let access = agentEmissionAccess, let raw = arguments["ticket"] as? String, let ticket = UUID(uuidString: raw) else {
+                return .declined(id, "The operator must enable direct emissions clearing for this connection.")
+            }
+            if let previous = access.previous, previous.ticket == ticket {
+                return .init(id: id, ok: true, payload: previous.payload)
+            }
+            guard access.ticket == ticket, !access.running else {
+                return .declined(id, "This emissions-clear ticket is stale or already running.")
+            }
+            operation = .clearEmissions(ticket)
+        } else if request.tool == "vector_read_sensors" {
             let pids = (arguments["pids"] as? [String] ?? []).compactMap { UInt8($0, radix: 16) }
             guard !pids.isEmpty, pids.allSatisfy(supportedPIDs.contains) else { return .declined(id, "Choose advertised PIDs from vector_capabilities.") }
             operation = .sensors(pids)
@@ -111,6 +160,9 @@ extension Workbench {
                                      "source": isReplay ? "replay" : status.isDemo ? "simulation" : "vehicle"]
         do {
             switch job.operation {
+            case .clearEmissions(let ticket):
+                guard let session else { return .declined(id, "Direct clearing requires a live vehicle.") }
+                return await performAgentEmissionClear(job, ticket: ticket, session: session)
             case .sensors(let pids):
                 var samples: [[String: Any]] = []
                 for pid in pids {
@@ -147,10 +199,7 @@ extension Workbench {
                     return expired
 #endif
                 }
-                result["scannedAt"] = diagnosticsScannedAt?.ISO8601Format() as Any? ?? NSNull()
-                result["findings"] = DiagnosticExports.faultRows(self)
-                result["readiness"] = DiagnosticExports.readinessRows(readinessCoverage)
-                result["coverage"] = diagnosticCoverage.map { ["ecu": $0.ecu, "service": $0.service.rawValue, "state": $0.state.rawValue] }
+                result.merge(agentScanFields()) { _, value in value }
             }
             guard job.permitted() else { return expired }
             return try .diagnostic(id, fields: result)

@@ -788,6 +788,15 @@ fn parse_hex_tokens(tokens: &[&str]) -> Option<Vec<u8>> {
 /// Lines that are not hex (`SEARCHING...`, `NO DATA`, `STOPPED`) are ignored.
 /// Returns `(ecu, payload, framing)` with the ISO-TP PCI bytes removed.
 pub(crate) fn reassemble_iso_tp(raw: &str) -> Vec<(String, Vec<u8>, Framing)> {
+    parse_frames(raw, true)
+}
+
+#[cfg(target_os = "macos")]
+pub(crate) fn complete_emissions_frames(raw: &str) -> Vec<(String, Vec<u8>, Framing)> {
+    parse_frames(raw, false)
+}
+
+fn parse_frames(raw: &str, include_partial: bool) -> Vec<(String, Vec<u8>, Framing)> {
     // ecu -> (expected length, bytes so far)
     let mut partial: Vec<(String, usize, Vec<u8>)> = Vec::new();
     let mut done: Vec<(String, Vec<u8>, Framing)> = Vec::new();
@@ -862,6 +871,7 @@ pub(crate) fn reassemble_iso_tp(raw: &str) -> Vec<(String, Vec<u8>, Framing)> {
             // single frame
             0x0 => {
                 let len = (pci & 0x0F) as usize;
+                if !include_partial && bytes.len() < 1 + len { continue; }
                 let end = (1 + len).min(bytes.len());
                 done.push((ecu, bytes[1..end].to_vec(), Framing::IsoTp));
             }
@@ -884,7 +894,7 @@ pub(crate) fn reassemble_iso_tp(raw: &str) -> Vec<(String, Vec<u8>, Framing)> {
     }
 
     // Keep whatever arrived of messages that were cut short.
-    done.extend(partial.into_iter().map(|(e, _, b)| (e, b, Framing::IsoTp)));
+    if include_partial { done.extend(partial.into_iter().map(|(e, _, b)| (e, b, Framing::IsoTp))); }
     done
 }
 

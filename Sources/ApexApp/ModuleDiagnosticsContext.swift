@@ -93,8 +93,11 @@ enum ModuleDiagnosticsContext {
     static func agentJSON(from context: String, store: Workbench) -> String {
         let query = store.identifiedVehicles.first.map { $0.make + " " + $0.model }
         let briefing = DiagnosticKnowledge.shared.briefing(vin: store.vehicle.vin, query: query, limit: 400_000)
-        guard let end = context.lastIndex(of: "}"), context.first == "{", !briefing.isEmpty else { return context }
+        guard let end = context.lastIndex(of: "}"), context.first == "{",
+              let permission = try? JSONEncoder().encode(store.agentEmissionState) else { return context }
+        var fields = ["\"emissions_clear\":" + String(decoding: permission, as: UTF8.self)]
+        if !briefing.isEmpty { fields.append("\"definition_briefing\":" + briefing) }
         let separator = context[..<end].contains(":") ? "," : ""
-        return String(context[..<end]) + separator + "\"definition_briefing\":" + briefing + "}"
+        return String(context[..<end]) + separator + fields.joined(separator: ",") + "}"
     }
 }

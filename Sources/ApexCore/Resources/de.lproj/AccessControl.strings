@@ -93,7 +93,7 @@
 "operation.uds.routine" = "Servicefunktion";
 "operation.uds.writeCoding" = "Codierung schreiben";
 "operation.uds.restoreCoding" = "Codierung wiederherstellen";
-"settings.clear" = "OBDVektor kann zusätzlich den Fehlerspeicher auf deine Anforderung löschen. Jedes Löschen braucht eine eigene Bestätigung, gilt nur für diese eine Aktion und wird im Aktionsprotokoll festgehalten. Stellgliedtests und Codierung bleiben gesperrt.";
+"settings.clear" = "Manuelle Löschvorgänge bestätigst du in der Diagnose. Unter Einstellungen → Lokale Agenten kannst du einem lokalen Agenten das Löschen von Abgasfehlern für diese Verbindung erlauben. Jeder Löschvorgang wird im Aktionsprotokoll erfasst.";
 "packs.search" = "Fahrzeuge und Pakete suchen";
 "packs.summary" = "%d Pakete verfügbar. Eingeschaltete Pakete sind aufgelistet; weitere über die Fahrzeugsuche einschalten.";
 "packs.matches" = "%d Treffer. Die ersten 30 werden angezeigt.";

@@ -5,6 +5,8 @@
 //! [`McpContext`] saying where to find the active [`OBD`](crate::OBD)
 //! connection and where to report what the agent is doing.
 
+#[cfg(target_os = "macos")]
+pub mod emissions;
 pub mod server;
 pub mod tools;
 
@@ -31,12 +33,13 @@ pub type ExplanationSink = Arc<dyn Fn(crate::explain::ShownExplanation) + Send +
 pub struct McpContext {
     pub obd: ObdSource,
     pub activity: ActivitySink,
-    /// When false, tools that change vehicle state (clearing trouble codes,
-    /// raw commands) refuse to run.
+    /// Whether an agent may open the operator's per-request confirmation dialog.
     pub allow_writes: Arc<AtomicBool>,
     /// Where `show_code_explanation` sends its explanation. When `None`, the
     /// tool says there is nowhere to show it.
     pub explanations: Option<ExplanationSink>,
+    #[cfg(target_os = "macos")]
+    pub direct_emissions: Option<(Arc<emissions::DirectEmissions>, emissions::ReceiptSink)>,
     pub confirm_clear: Option<Arc<dyn Fn() -> Result<(), String> + Send + Sync>>,
 }
 
@@ -47,6 +50,8 @@ impl McpContext {
             activity,
             allow_writes,
             explanations: None,
+            #[cfg(target_os = "macos")]
+            direct_emissions: None,
             confirm_clear: None,
         }
     }

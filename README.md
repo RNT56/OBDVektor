@@ -6,7 +6,7 @@
 
 **Open-source OBD-II diagnostics for Mac**<br>Read fault codes, graph live data and check what changed after a repair.
 
-**[Download v1.1 for Mac][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon and Intel
+**[Download v1.2 for Mac][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon and Intel
 
 [Quick start](#install-on-macos) · [User guide][guide] · [Deutsch](README.de.md)
 
@@ -31,7 +31,7 @@ The code reference, vehicle catalog and saved recordings all work offline withou
 
 This release uses an ad-hoc signature and lacks Apple notarization. If Gatekeeper asks for confirmation, follow Apple’s instructions for opening a trusted download. [Apple’s opening instructions][apple-open]
 
-In the download folder, run `shasum -a 256 OBDVektor-1.1.0-macOS.zip` and compare the result with the ZIP’s entry in `SHA256SUMS`. [Checksums][checksums] · [Release notes and files][release]
+In the download folder, run `shasum -a 256 OBDVektor-1.2.0-macOS.zip` and compare the result with the ZIP’s entry in `SHA256SUMS`. [Checksums][checksums] · [Release notes and files][release]
 
 </details>
 
@@ -55,7 +55,7 @@ Park the vehicle, plug in the adapter and switch on the ignition. Choose the int
 | USB CAN | SLCAN serial or gs_usb (candleLight), depending on firmware. PCAN requires the separate MacCAN PCBUSB library. |
 | DoIP | Module diagnostics over vehicle Ethernet. Live emissions data and readiness require an OBD-II session. |
 
-With an ELM-compatible adapter, leave the OBD-II protocol on automatic and choose an available reading in **Live signals**. Vehicle access starts **read-only**. Clearing fault memory requires a change of access level and confirmation. [Connection guide][connect] · [Interfaces][interfaces] · [Access levels][access]
+With an ELM-compatible adapter, leave the OBD-II protocol on automatic and choose an available reading in **Live signals**. Vehicle access starts **read-only**. For a direct emissions clear, set the vehicle access level to **Clear fault memory** and enable **Allow direct emissions clears for this vehicle** under **Settings → Local agents**. The permission ends when the connection closes. [Connection guide][connect] · [Interfaces][interfaces] · [Access levels][access]
 
 **Hardware validation.** The interface tests use simulated devices and buses. On-vehicle validation is pending. In an adapter report, include the model and firmware, vehicle model and year, and a reading or the step that failed. Omit VINs and credentials. [Browse adapter reports][adapter-reports] · [Report an adapter][adapter-report]
 
@@ -100,13 +100,13 @@ Original code and documentation are licensed under GPL-3.0-only. Imported defini
 [workshop]: docs/user-guide.md#workshop-tools
 [film-guide]: docs/media/README.md#product-film
 [drive-credits]: docs/media/README.md#recording-review
-[mac-dmg]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/OBDVektor-1.1.0-macOS.dmg
-[mac]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/OBDVektor-1.1.0-macOS.zip
+[mac-dmg]: https://github.com/RNT56/OBDVektor/releases/download/v1.2/OBDVektor-1.2.0-macOS.dmg
+[mac]: https://github.com/RNT56/OBDVektor/releases/download/v1.2/OBDVektor-1.2.0-macOS.zip
 [film]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-film.mp4
 [gallery]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-previews.zip
 [examples]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-examples.zip
-[checksums]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/SHA256SUMS
-[release]: https://github.com/RNT56/OBDVektor/releases/tag/v1.1
+[checksums]: https://github.com/RNT56/OBDVektor/releases/download/v1.2/SHA256SUMS
+[release]: https://github.com/RNT56/OBDVektor/releases/tag/v1.2
 [report]: docs/media/sample-report-en.pdf
 [html-reports]: docs/media/sample-reports.zip?raw=true
 [sample]: docs/media/ann-arbor-drive.zip?raw=true
