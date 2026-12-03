@@ -4,7 +4,9 @@
 
 # OBDVektor
 
-**Quelloffene OBD-II-Diagnose für den Mac**<br>Lies Fehlercodes aus, verfolge Live-Daten und prüfe den Reparaturerfolg.
+**Quelloffene OBD-II-Diagnose (OBD2) für macOS**<br>Lies Fehlercodes aus, verfolge Live-Daten und prüfe den Reparaturerfolg.
+
+[![Aktuelle Version][badge-release]](https://github.com/RNT56/OBDVektor/releases/latest) [![macOS 14 oder neuer][badge-macos]](#installation) [![OBD-II und ELM327][badge-obd]](https://github.com/topics/elm327) [![CAN-Bus und UDS][badge-can]](https://github.com/topics/can-bus) [![Lokale Agenten mit MCP][badge-mcp]](https://github.com/topics/model-context-protocol) [![GPL-3.0-only][badge-gpl]](LICENSE)
 
 **[Version 1.2 für den Mac laden][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon und Intel
 
@@ -12,11 +14,11 @@
 
 </div>
 
-OBDVektor wird für macOS entwickelt. Die Mac-App enthält die native Werkstatt, eine Diagnose-Wiedergabe und die serielle Portable-Oberfläche. Die experimentellen Prototypen für Windows und Linux sind ausschließlich als Quellcode verfügbar. [Quellcode der Prototypen](vendor/obdium-workspace)
-
-[![Werkstattfilm ansehen](docs/media/workshop-film.jpg)](docs/media/workshop-film.mp4)
+https://github.com/user-attachments/assets/30a8ba17-8586-4c1a-bfc3-f9481dc564aa
 
 **Werkstattfilm · 1:52 Min.** Begleite einen simulierten Diagnosefall vom ersten Fehlercode bis zur Nachkontrolle und sieh die Messkurven einer Fahrt durch Ann Arbor. [Film in 1080p (MP4)][film] · [13 Kapitel und Untertitel][film-guide]
+
+OBDVektor wird für macOS entwickelt. Die Mac-App enthält die native Werkstatt, eine Diagnose-Wiedergabe und die serielle Portable-Oberfläche. Die experimentellen Prototypen für Windows und Linux sind ausschließlich als Quellcode verfügbar. [Quellcode der Prototypen](vendor/obdium-workspace)
 
 ## Installation
 
@@ -115,3 +117,10 @@ Der ursprüngliche Code und die Dokumentation stehen unter GPL-3.0-only. Für im
 [issues]: https://github.com/RNT56/OBDVektor/issues/new
 [adapter-reports]: https://github.com/RNT56/OBDVektor/issues?q=is%3Aissue%20in%3Atitle%20adapter
 [adapter-report]: https://github.com/RNT56/OBDVektor/issues/new?title=Adapter%20%E2%80%93%20&body=Adaptermodell%20und%20Firmware%3A%20%0AVerbindungsart%3A%20%0ABaujahr%2C%20Marke%20und%20Modell%3A%20%0AMac-Chip%20und%20macOS-Version%3A%20%0AOBDVektor-Version%3A%20%0AWas%20ich%20ausprobiert%20habe%20und%20was%20ich%20auslesen%20konnte%3A%20
+
+[badge-release]: https://img.shields.io/github/v/release/RNT56/OBDVektor?label=release&color=187367
+[badge-macos]: https://img.shields.io/badge/macOS-14%2B-343d49?logo=apple&logoColor=white
+[badge-obd]: https://img.shields.io/badge/OBD--II-ELM327-226857
+[badge-can]: https://img.shields.io/badge/CAN%20bus-UDS-345a7a
+[badge-mcp]: https://img.shields.io/badge/MCP-local%20agents-654681
+[badge-gpl]: https://img.shields.io/badge/license-GPL--3.0--only-4e6250

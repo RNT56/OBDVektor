@@ -4,7 +4,9 @@
 
 # OBDVektor
 
-**Open-source OBD-II diagnostics for Mac**<br>Read fault codes, graph live data and check what changed after a repair.
+**Open-source OBD-II (OBD2) diagnostics for macOS**<br>Read fault codes, graph live data and check what changed after a repair.
+
+[![Latest release][badge-release]](https://github.com/RNT56/OBDVektor/releases/latest) [![macOS 14 or later][badge-macos]](#install-on-macos) [![OBD-II and ELM327][badge-obd]](https://github.com/topics/elm327) [![CAN bus and UDS][badge-can]](https://github.com/topics/can-bus) [![Local agents over MCP][badge-mcp]](https://github.com/topics/model-context-protocol) [![GPL-3.0-only][badge-gpl]](LICENSE)
 
 **[Download v1.2 for Mac][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon and Intel
 
@@ -12,11 +14,11 @@
 
 </div>
 
-macOS is the focus of OBDVektor. The Mac app includes the native workbench, a replay vehicle and the Portable serial diagnostics workspace. Windows and Linux are experimental, source-only prototypes. [Prototype source](vendor/obdium-workspace)
-
-[![Watch the workshop film](docs/media/workshop-film.jpg)](docs/media/workshop-film.mp4)
+https://github.com/user-attachments/assets/30a8ba17-8586-4c1a-bfc3-f9481dc564aa
 
 **Workshop film · 1:52.** Follow a simulated repair from the first fault code to the follow-up, then see road data recorded in Ann Arbor. [1080p film (MP4)][film] · [13 chapters and subtitles][film-guide]
+
+macOS is the focus of OBDVektor. The Mac app includes the native workbench, a replay vehicle and the Portable serial diagnostics workspace. Windows and Linux are experimental, source-only prototypes. [Prototype source](vendor/obdium-workspace)
 
 ## Install on macOS
 
@@ -115,3 +117,10 @@ Original code and documentation are licensed under GPL-3.0-only. Imported defini
 [issues]: https://github.com/RNT56/OBDVektor/issues/new
 [adapter-reports]: https://github.com/RNT56/OBDVektor/issues?q=is%3Aissue%20in%3Atitle%20adapter
 [adapter-report]: https://github.com/RNT56/OBDVektor/issues/new?title=Adapter%20%E2%80%93%20&body=Adapter%20model%20and%20firmware%3A%20%0AConnection%20method%3A%20%0AVehicle%20year%2C%20make%20and%20model%3A%20%0AMac%20chip%20and%20macOS%20version%3A%20%0AOBDVektor%20version%3A%20%0AWhat%20I%20tried%20and%20what%20I%20could%20read%3A%20
+
+[badge-release]: https://img.shields.io/github/v/release/RNT56/OBDVektor?label=release&color=187367
+[badge-macos]: https://img.shields.io/badge/macOS-14%2B-343d49?logo=apple&logoColor=white
+[badge-obd]: https://img.shields.io/badge/OBD--II-ELM327-226857
+[badge-can]: https://img.shields.io/badge/CAN%20bus-UDS-345a7a
+[badge-mcp]: https://img.shields.io/badge/MCP-local%20agents-654681
+[badge-gpl]: https://img.shields.io/badge/license-GPL--3.0--only-4e6250
