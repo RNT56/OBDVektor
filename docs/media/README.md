@@ -6,7 +6,7 @@ The project pages show OBDVektor’s native macOS interface in English and Germa
 
 The 1 minute 52 second film shows OBDVektor running on macOS. The moving gauges, signal plots and trend were recorded from the native app and composited onto an original 3D notebook. The vehicle connection, repair case, truck bus and chat use simulated examples. From 1:12 to 1:20, the graph and recording reviewer use measured data from the University of Michigan’s Vehicle Energy Dataset. The electronic score was composed and synthesized for this film. [Download the 1080p film](https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-film.mp4) · [Editable film project and original footage](https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-film-source.zip)
 
-The README poster opens the full film in a 720p player. The 1080p MP4 has stereo sound, 13 named chapters and selectable English and German subtitles. The captions are also available as WebVTT. [English captions](film-en.vtt) · [Deutsche Untertitel](film-de.vtt)
+The English and German READMEs play the full 720p film inline. The 1080p MP4 has stereo sound, 13 named chapters and selectable English and German subtitles. The captions are also available as WebVTT. [English captions](film-en.vtt) · [Deutsche Untertitel](film-de.vtt)
 
 | Time | Chapter |
 | --- | --- |
