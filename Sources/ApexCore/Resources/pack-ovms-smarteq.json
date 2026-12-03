@@ -1,0 +1,468 @@
+{
+ "id": "ovms-smarteq",
+ "name": "Smart EQ Fortwo / Forfour (453)",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_smarteq (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "79B",
+   "name": {
+    "en": "Module 79B"
+   },
+   "request": "079B",
+   "response": "07BB",
+   "parameters": [
+    {
+     "id": "raw-07",
+     "name": {
+      "en": "Battery State"
+     },
+     "did": "07",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "HV Contactor Cycles"
+     },
+     "did": "02",
+     "text": true
+    },
+    {
+     "id": "raw-08",
+     "name": {
+      "en": "SOC more detailed"
+     },
+     "did": "08",
+     "text": true
+    },
+    {
+     "id": "raw-25",
+     "name": {
+      "en": "SOC Recalibration"
+     },
+     "did": "25",
+     "text": true
+    },
+    {
+     "id": "raw-61",
+     "name": {
+      "en": "Battery Health SOH/CAP"
+     },
+     "did": "61",
+     "text": true
+    },
+    {
+     "id": "raw-41",
+     "name": {
+      "en": "Battery Voltages Part 1 (Cells 1-48)"
+     },
+     "did": "41",
+     "text": true
+    },
+    {
+     "id": "raw-42",
+     "name": {
+      "en": "Battery Voltages Part 2 (Cells 49-96)"
+     },
+     "did": "42",
+     "text": true
+    },
+    {
+     "id": "raw-10",
+     "name": {
+      "en": "Cell Resistance P1 (Cells 1-48)"
+     },
+     "did": "10",
+     "text": true
+    },
+    {
+     "id": "raw-11",
+     "name": {
+      "en": "Cell Resistance P2 (Cells 49-96)"
+     },
+     "did": "11",
+     "text": true
+    },
+    {
+     "id": "raw-04",
+     "name": {
+      "en": "Battery Temperatures (27 sensors)"
+     },
+     "did": "04",
+     "text": true
+    },
+    {
+     "id": "raw-80",
+     "name": {
+      "en": "DataRead.Identification.RenaultR2"
+     },
+     "did": "80",
+     "text": true
+    },
+    {
+     "id": "raw-90",
+     "name": {
+      "en": "BMS Production Number Supplier Read"
+     },
+     "did": "90",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "745",
+   "name": {
+    "en": "Module 745"
+   },
+   "request": "0745",
+   "response": "0765",
+   "parameters": [
+    {
+     "id": "raw-25",
+     "name": {
+      "en": "Doorlock EEPROM"
+     },
+     "did": "25",
+     "text": true
+    },
+    {
+     "id": "raw-74",
+     "name": {
+      "en": "TPMS input capture"
+     },
+     "did": "74",
+     "text": true
+    },
+    {
+     "id": "raw-79",
+     "name": {
+      "en": "TPMS counters/status (missing transmitters)"
+     },
+     "did": "79",
+     "text": true
+    },
+    {
+     "id": "raw-81",
+     "name": {
+      "en": "req.VIN"
+     },
+     "did": "81",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E4",
+   "name": {
+    "en": "Module 7E4"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "raw-339D",
+     "name": {
+      "en": "Charging plug detected (B_PlugConnected_bcb_status_S)"
+     },
+     "did": "339D",
+     "text": true
+    },
+    {
+     "id": "raw-320C",
+     "name": {
+      "en": "rqHV_Energy HV bat capacity"
+     },
+     "did": "320C",
+     "text": true
+    },
+    {
+     "id": "raw-34CB",
+     "name": {
+      "en": "Cabin blower command"
+     },
+     "did": "34CB",
+     "text": true
+    },
+    {
+     "id": "raw-3022",
+     "name": {
+      "en": "DCDC activation request"
+     },
+     "did": "3022",
+     "text": true
+    },
+    {
+     "id": "raw-3023",
+     "name": {
+      "en": "14V DCDC voltage request"
+     },
+     "did": "3023",
+     "text": true
+    },
+    {
+     "id": "raw-3024",
+     "name": {
+      "en": "14V DCDC voltage measure"
+     },
+     "did": "3024",
+     "text": true
+    },
+    {
+     "id": "raw-3025",
+     "name": {
+      "en": "14V DCDC current measure"
+     },
+     "did": "3025",
+     "text": true
+    },
+    {
+     "id": "raw-3494",
+     "name": {
+      "en": "rqDCDC_Power"
+     },
+     "did": "3494",
+     "text": true
+    },
+    {
+     "id": "raw-3495",
+     "name": {
+      "en": "rqDCDC_Load"
+     },
+     "did": "3495",
+     "text": true
+    },
+    {
+     "id": "raw-3301",
+     "name": {
+      "en": "USM 14V voltage (CAN) - needed for ADC calculation"
+     },
+     "did": "3301",
+     "text": true
+    },
+    {
+     "id": "raw-2005",
+     "name": {
+      "en": "Battery voltage 14V"
+     },
+     "did": "2005",
+     "text": true
+    },
+    {
+     "id": "raw-84",
+     "name": {
+      "en": "Frame Traceability Information"
+     },
+     "did": "84",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "743",
+   "name": {
+    "en": "Module 743"
+   },
+   "request": "0743",
+   "response": "0763",
+   "parameters": [
+    {
+     "id": "raw-200C",
+     "name": {
+      "en": "extern temp byte 2+3"
+     },
+     "did": "200C",
+     "text": true
+    },
+    {
+     "id": "raw-01A0",
+     "name": {
+      "en": "OBD start Trip Distance km"
+     },
+     "did": "01A0",
+     "text": true
+    },
+    {
+     "id": "raw-2104",
+     "name": {
+      "en": "OBD Trip time s"
+     },
+     "did": "2104",
+     "text": true
+    },
+    {
+     "id": "raw-01A2",
+     "name": {
+      "en": "OBD start Trip time s"
+     },
+     "did": "01A2",
+     "text": true
+    },
+    {
+     "id": "raw-0204",
+     "name": {
+      "en": "maintenance data days"
+     },
+     "did": "0204",
+     "text": true
+    },
+    {
+     "id": "raw-0203",
+     "name": {
+      "en": "maintenance data usual km"
+     },
+     "did": "0203",
+     "text": true
+    },
+    {
+     "id": "raw-0188",
+     "name": {
+      "en": "maintenance level"
+     },
+     "did": "0188",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "792",
+   "name": {
+    "en": "Module 792"
+   },
+   "request": "0792",
+   "response": "0793",
+   "parameters": [
+    {
+     "id": "raw-7303",
+     "name": {
+      "en": "rqChargerAC"
+     },
+     "did": "7303",
+     "text": true
+    },
+    {
+     "id": "raw-503F",
+     "name": {
+      "en": "rqJB2AC_Ph12_RMS_V"
+     },
+     "did": "503F",
+     "text": true
+    },
+    {
+     "id": "raw-5041",
+     "name": {
+      "en": "rqJB2AC_Ph23_RMS_V"
+     },
+     "did": "5041",
+     "text": true
+    },
+    {
+     "id": "raw-5042",
+     "name": {
+      "en": "rqJB2AC_Ph31_RMS_V"
+     },
+     "did": "5042",
+     "text": true
+    },
+    {
+     "id": "raw-2001",
+     "name": {
+      "en": "rqJB2AC_Ph1_RMS_A"
+     },
+     "did": "2001",
+     "text": true
+    },
+    {
+     "id": "raw-503A",
+     "name": {
+      "en": "rqJB2AC_Ph2_RMS_A"
+     },
+     "did": "503A",
+     "text": true
+    },
+    {
+     "id": "raw-503B",
+     "name": {
+      "en": "rqJB2AC_Ph3_RMS_A"
+     },
+     "did": "503B",
+     "text": true
+    },
+    {
+     "id": "raw-504A",
+     "name": {
+      "en": "rqJB2AC Mains active power consumed"
+     },
+     "did": "504A",
+     "text": true
+    },
+    {
+     "id": "raw-5049",
+     "name": {
+      "en": "rqJB2AC_Mains phase frequency"
+     },
+     "did": "5049",
+     "text": true
+    },
+    {
+     "id": "raw-5070",
+     "name": {
+      "en": "rqJB2AC_Max Current limitation"
+     },
+     "did": "5070",
+     "text": true
+    },
+    {
+     "id": "raw-5062",
+     "name": {
+      "en": "rqJB2AC_Ground Resistance"
+     },
+     "did": "5062",
+     "text": true
+    },
+    {
+     "id": "raw-5064",
+     "name": {
+      "en": "rqJB2AC_Leakage Diag"
+     },
+     "did": "5064",
+     "text": true
+    },
+    {
+     "id": "raw-5065",
+     "name": {
+      "en": "rqJB2AC_DC Current"
+     },
+     "did": "5065",
+     "text": true
+    },
+    {
+     "id": "raw-5066",
+     "name": {
+      "en": "rqJB2AC_HF10kHz Current"
+     },
+     "did": "5066",
+     "text": true
+    },
+    {
+     "id": "raw-5067",
+     "name": {
+      "en": "rqJB2AC_HF Current"
+     },
+     "did": "5067",
+     "text": true
+    },
+    {
+     "id": "raw-5068",
+     "name": {
+      "en": "rqJB2AC_LF Current"
+     },
+     "did": "5068",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

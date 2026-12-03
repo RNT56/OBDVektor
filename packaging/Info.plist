@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>de</string>
+    <key>CFBundleDisplayName</key>
+    <string>OBDVektor</string>
+    <key>CFBundleExecutable</key>
+    <string>OBDVektor</string>
+    <key>CFBundleIconFile</key>
+    <string>OBDVektor</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.obdvektor.workbench</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>OBDVektor</string>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 the OBDVektor contributors. GPL-3.0-only.</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSSupportsAutomaticGraphicsSwitching</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>OBDVektor verbindet sich im lokalen Netzwerk mit dem ausgewählten Fahrzeugadapter oder Oszilloskop und stellt eine geteilte Sitzung für Zuschauer bereit, sobald du sie startest.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>OBDVektor verbindet sich mit ausgewählten kompatiblen Fahrzeugadaptern, um Diagnosedaten auszulesen.</string>
+    <key>CFBundleLocalizations</key>
+    <array>
+        <string>de</string>
+        <string>en</string>
+    </array>
+</dict>
+</plist>

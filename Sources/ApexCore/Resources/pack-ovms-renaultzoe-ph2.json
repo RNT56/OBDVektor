@@ -1,0 +1,328 @@
+{
+ "id": "ovms-renaultzoe-ph2",
+ "name": "Renault Zoe (Ph2)",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_renaultzoe_ph2 (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "745",
+   "name": {
+    "en": "Module 745"
+   },
+   "request": "0745",
+   "response": "0765",
+   "parameters": [
+    {
+     "id": "raw-6300",
+     "name": {
+      "en": "TPMS pressure - front left"
+     },
+     "did": "6300",
+     "text": true
+    },
+    {
+     "id": "raw-6301",
+     "name": {
+      "en": "TPMS pressure - front right"
+     },
+     "did": "6301",
+     "text": true
+    },
+    {
+     "id": "raw-6302",
+     "name": {
+      "en": "TPMS pressure - rear left"
+     },
+     "did": "6302",
+     "text": true
+    },
+    {
+     "id": "raw-6303",
+     "name": {
+      "en": "TPMS pressure - rear right"
+     },
+     "did": "6303",
+     "text": true
+    },
+    {
+     "id": "raw-6310",
+     "name": {
+      "en": "TPMS temp - front left"
+     },
+     "did": "6310",
+     "text": true
+    },
+    {
+     "id": "raw-6311",
+     "name": {
+      "en": "TPMS temp - front right"
+     },
+     "did": "6311",
+     "text": true
+    },
+    {
+     "id": "raw-6312",
+     "name": {
+      "en": "TPMS temp - rear left"
+     },
+     "did": "6312",
+     "text": true
+    },
+    {
+     "id": "raw-6313",
+     "name": {
+      "en": "TPMS temp - rear right"
+     },
+     "did": "6313",
+     "text": true
+    },
+    {
+     "id": "raw-4109",
+     "name": {
+      "en": "TPMS alert - front left"
+     },
+     "did": "4109",
+     "text": true
+    },
+    {
+     "id": "raw-410A",
+     "name": {
+      "en": "TPMS alert - front right"
+     },
+     "did": "410A",
+     "text": true
+    },
+    {
+     "id": "raw-410B",
+     "name": {
+      "en": "TPMS alert - rear left"
+     },
+     "did": "410B",
+     "text": true
+    },
+    {
+     "id": "raw-410C",
+     "name": {
+      "en": "TPMS alert - rear right"
+     },
+     "did": "410C",
+     "text": true
+    },
+    {
+     "id": "raw-8004",
+     "name": {
+      "en": "Car secure aka vehicle locked"
+     },
+     "did": "8004",
+     "text": true
+    },
+    {
+     "id": "raw-6026",
+     "name": {
+      "en": "Front left door"
+     },
+     "did": "6026",
+     "text": true
+    },
+    {
+     "id": "raw-6027",
+     "name": {
+      "en": "Front right door"
+     },
+     "did": "6027",
+     "text": true
+    },
+    {
+     "id": "raw-61B2",
+     "name": {
+      "en": "Rear left door"
+     },
+     "did": "61B2",
+     "text": true
+    },
+    {
+     "id": "raw-61B3",
+     "name": {
+      "en": "Rear right door"
+     },
+     "did": "61B3",
+     "text": true
+    },
+    {
+     "id": "raw-609B",
+     "name": {
+      "en": "Tailgate"
+     },
+     "did": "609B",
+     "text": true
+    },
+    {
+     "id": "raw-4186",
+     "name": {
+      "en": "Low beam lights"
+     },
+     "did": "4186",
+     "text": true
+    },
+    {
+     "id": "raw-60C6",
+     "name": {
+      "en": "Ignition relay (switch)"
+     },
+     "did": "60C6",
+     "text": true
+    },
+    {
+     "id": "raw-4060",
+     "name": {
+      "en": "Vehicle identificaftion number"
+     },
+     "did": "4060",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "744",
+   "name": {
+    "en": "Module 744"
+   },
+   "request": "0744",
+   "response": "0764",
+   "parameters": [
+    {
+     "id": "raw-4009",
+     "name": {
+      "en": "Cabin temp"
+     },
+     "did": "4009",
+     "text": true
+    },
+    {
+     "id": "raw-43D8",
+     "name": {
+      "en": "Compressor speed"
+     },
+     "did": "43D8",
+     "text": true
+    },
+    {
+     "id": "raw-4404",
+     "name": {
+      "en": "Compressor speed request"
+     },
+     "did": "4404",
+     "text": true
+    },
+    {
+     "id": "raw-440C",
+     "name": {
+      "en": "Compressor discharge temp"
+     },
+     "did": "440C",
+     "text": true
+    },
+    {
+     "id": "raw-440D",
+     "name": {
+      "en": "Compressor suction temp"
+     },
+     "did": "440D",
+     "text": true
+    },
+    {
+     "id": "raw-4368",
+     "name": {
+      "en": "Cooling evap setpoint temp"
+     },
+     "did": "4368",
+     "text": true
+    },
+    {
+     "id": "raw-400A",
+     "name": {
+      "en": "Cooling evap temp"
+     },
+     "did": "400A",
+     "text": true
+    },
+    {
+     "id": "raw-43A5",
+     "name": {
+      "en": "Heating cond setpoint temp"
+     },
+     "did": "43A5",
+     "text": true
+    },
+    {
+     "id": "raw-4429",
+     "name": {
+      "en": "Heating cond temp"
+     },
+     "did": "4429",
+     "text": true
+    },
+    {
+     "id": "raw-43A4",
+     "name": {
+      "en": "Heating temp"
+     },
+     "did": "43A4",
+     "text": true
+    },
+    {
+     "id": "raw-4341",
+     "name": {
+      "en": "Heating ptc request (0-5)"
+     },
+     "did": "4341",
+     "text": true
+    },
+    {
+     "id": "raw-4402",
+     "name": {
+      "en": "Compressor state"
+     },
+     "did": "4402",
+     "text": true
+    },
+    {
+     "id": "raw-4369",
+     "name": {
+      "en": "Compressor pressure in BAR"
+     },
+     "did": "4369",
+     "text": true
+    },
+    {
+     "id": "raw-4436",
+     "name": {
+      "en": "Compressor power"
+     },
+     "did": "4436",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "74D",
+   "name": {
+    "en": "Module 74D"
+   },
+   "request": "074D",
+   "response": "076D",
+   "parameters": [
+    {
+     "id": "raw-6079",
+     "name": {
+      "en": "12V Battery current"
+     },
+     "did": "6079",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

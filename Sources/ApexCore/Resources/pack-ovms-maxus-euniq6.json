@@ -1,0 +1,86 @@
+{
+ "id": "ovms-maxus-euniq6",
+ "name": "Maxus Euniq 6",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_maxus_euniq6 (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "700",
+   "name": {
+    "en": "Module 700"
+   },
+   "request": "0700",
+   "response": "0780",
+   "parameters": [
+    {
+     "id": "raw-B110",
+     "name": {
+      "en": "TPMS"
+     },
+     "did": "B110",
+     "text": true
+    },
+    {
+     "id": "raw-B111",
+     "name": {
+      "en": "TPMS · B111"
+     },
+     "did": "B111",
+     "text": true
+    },
+    {
+     "id": "raw-B112",
+     "name": {
+      "en": "TPMS · B112"
+     },
+     "did": "B112",
+     "text": true
+    },
+    {
+     "id": "raw-B113",
+     "name": {
+      "en": "TPMS · B113"
+     },
+     "did": "B113",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "748",
+   "name": {
+    "en": "Module 748"
+   },
+   "request": "0748",
+   "response": "07C8",
+   "parameters": [
+    {
+     "id": "raw-E010",
+     "name": {
+      "en": "Current"
+     },
+     "did": "E010",
+     "text": true
+    },
+    {
+     "id": "raw-E004",
+     "name": {
+      "en": "Voltage"
+     },
+     "did": "E004",
+     "text": true
+    },
+    {
+     "id": "raw-E014",
+     "name": {
+      "en": "SOC"
+     },
+     "did": "E014",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

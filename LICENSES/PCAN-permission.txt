@@ -1,0 +1,18 @@
+Additional permission under GNU GPL version 3 section 7
+
+The copyright holders of OBDVektor grant the following additional permission
+for their contributions to OBDVektor.
+
+If you modify this Program, or any covered work, by linking or combining it
+with the unmodified MacCAN PCBUSB library (libPCBUSB) supplied
+by UV Software (or an unmodified version of that library subsequently released
+by the same copyright holder), the licensors of this Program grant you
+additional permission to convey the resulting work. For a conveyance under
+this permission, Corresponding Source need not include the source code for
+that separately obtained library.
+
+This permission applies only to the OBDVektor copyright holders' rights in
+the covered work. The library's own distribution and use terms still apply.
+OBDVektor distributions provide the adapter interface only. Users obtain
+the library separately from the publisher. You may remove this additional
+permission from your copy as provided in section 7 of the GNU GPL.

@@ -1,0 +1,102 @@
+{
+ "id": "ovms-nissanleaf",
+ "name": "Nissan Leaf / e-NV200",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_nissanleaf (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "797",
+   "name": {
+    "en": "Charger"
+   },
+   "request": "0797",
+   "response": "079A",
+   "parameters": [
+    {
+     "id": "raw-81",
+     "name": {
+      "en": "VIN [19] Never changes"
+     },
+     "did": "81",
+     "text": true
+    },
+    {
+     "id": "raw-1203",
+     "name": {
+      "en": "QC [2] Only changes when charging."
+     },
+     "did": "1203",
+     "text": true
+    },
+    {
+     "id": "raw-1205",
+     "name": {
+      "en": "L0/L1/L2 [2] Only changes when charging."
+     },
+     "did": "1205",
+     "text": true
+    },
+    {
+     "id": "raw-1183",
+     "name": {
+      "en": "12V battery current [2]"
+     },
+     "did": "1183",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "79B",
+   "name": {
+    "en": "Bms"
+   },
+   "request": "079B",
+   "response": "07BB",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "bat [39/41]"
+     },
+     "did": "01",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "battery voltages [196]"
+     },
+     "did": "02",
+     "text": true
+    },
+    {
+     "id": "raw-06",
+     "name": {
+      "en": "battery shunts [96] Only in use when charging. Do not update when car "
+     },
+     "did": "06",
+     "text": true
+    },
+    {
+     "id": "raw-04",
+     "name": {
+      "en": "battery temperatures [14]"
+     },
+     "did": "04",
+     "text": true
+    },
+    {
+     "id": "raw-61",
+     "name": {
+      "en": "SOH for ZE1"
+     },
+     "did": "61",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

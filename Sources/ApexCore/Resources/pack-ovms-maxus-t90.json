@@ -1,0 +1,118 @@
+{
+ "id": "ovms-maxus-t90",
+ "name": "Maxus T90 EV",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_maxus_t90 (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E3",
+   "name": {
+    "en": "Module 7E3"
+   },
+   "request": "07E3",
+   "response": "07EB",
+   "parameters": [
+    {
+     "id": "raw-F190",
+     "name": {
+      "en": "VIN (17 chars)"
+     },
+     "did": "F190",
+     "text": true
+    },
+    {
+     "id": "raw-E002",
+     "name": {
+      "en": "SOC (VCU integer)"
+     },
+     "did": "E002",
+     "text": true
+    },
+    {
+     "id": "raw-E003",
+     "name": {
+      "en": "SOH"
+     },
+     "did": "E003",
+     "text": true
+    },
+    {
+     "id": "raw-E015",
+     "name": {
+      "en": "Ignition state"
+     },
+     "did": "E015",
+     "text": true
+    },
+    {
+     "id": "raw-E018",
+     "name": {
+      "en": "HV active state"
+     },
+     "did": "E018",
+     "text": true
+    },
+    {
+     "id": "raw-E010",
+     "name": {
+      "en": "HVAC temp"
+     },
+     "did": "E010",
+     "text": true
+    },
+    {
+     "id": "raw-E025",
+     "name": {
+      "en": "Ambient temp"
+     },
+     "did": "E025",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "748",
+   "name": {
+    "en": "Module 748"
+   },
+   "request": "0748",
+   "response": "07C8",
+   "parameters": [
+    {
+     "id": "raw-D117",
+     "name": {
+      "en": "SOC (BMS 0.1%)"
+     },
+     "did": "D117",
+     "text": true
+    },
+    {
+     "id": "raw-B105",
+     "name": {
+      "en": "Pack current"
+     },
+     "did": "B105",
+     "text": true
+    },
+    {
+     "id": "raw-B11E",
+     "name": {
+      "en": "Pack voltage"
+     },
+     "did": "B11E",
+     "text": true
+    },
+    {
+     "id": "raw-B110",
+     "name": {
+      "en": "Cell temps max/min/avg"
+     },
+     "did": "B110",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

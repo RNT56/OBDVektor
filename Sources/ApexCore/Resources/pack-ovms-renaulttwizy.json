@@ -1,0 +1,36 @@
+{
+ "id": "ovms-renaulttwizy",
+ "name": "Renault Twizy",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_renaulttwizy (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "743",
+   "name": {
+    "en": "Cluster"
+   },
+   "request": "0743",
+   "response": "0763",
+   "parameters": [
+    {
+     "id": "raw-81",
+     "name": {
+      "en": "Cluster pid vin"
+     },
+     "did": "81",
+     "text": true
+    },
+    {
+     "id": "raw-13",
+     "name": {
+      "en": "Cluster pid dtc"
+     },
+     "did": "13",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,631 @@
+{
+ "id": "vw-eup",
+ "name": "Volkswagen e-up! / Škoda Citigo-e iV / SEAT Mii electric",
+ "version": 1,
+ "verified": false,
+ "source": "Addresses, record numbers and scaling from the Open Vehicle Monitoring System e-Up module (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence), which its community runs on these cars. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "01",
+   "name": {
+    "en": "Motor electronics",
+    "de": "Motorelektronik"
+   },
+   "request": "07E0",
+   "response": "07E8",
+   "parameters": [
+    {
+     "id": "soc-norm",
+     "name": {
+      "en": "State of charge (normalised)",
+      "de": "Ladezustand (normiert)"
+     },
+     "did": "1164",
+     "length": 2,
+     "scale": 0.01,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soc-abs",
+     "name": {
+      "en": "State of charge (absolute)",
+      "de": "Ladezustand (absolut)"
+     },
+     "did": "F45B",
+     "length": 1,
+     "scale": 0.39215686274509803,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "dcdc-temp",
+     "name": {
+      "en": "DC/DC converter temperature",
+      "de": "Temperatur DC/DC-Wandler"
+     },
+     "did": "116F",
+     "length": 2,
+     "scale": 0.1,
+     "bias": -273.1,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "inverter-temp",
+     "name": {
+      "en": "Pulse inverter temperature",
+      "de": "Temperatur Pulswechselrichter"
+     },
+     "did": "1116",
+     "length": 2,
+     "scale": 0.1,
+     "bias": -273.1,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "motor-power",
+     "name": {
+      "en": "Motor input power",
+      "de": "Motoreingangsleistung"
+     },
+     "did": "147E",
+     "length": 2,
+     "signed": true,
+     "scale": 0.004,
+     "unit": "kW",
+     "decimals": 1
+    },
+    {
+     "id": "acceleration",
+     "name": {
+      "en": "Acceleration",
+      "de": "Beschleunigung"
+     },
+     "did": "12B0",
+     "length": 2,
+     "signed": true,
+     "scale": 0.001,
+     "unit": "m/s²",
+     "decimals": 2
+    },
+    {
+     "id": "raw-1616",
+     "name": {
+      "en": "Mot elec drivemode"
+     },
+     "did": "1616",
+     "text": true
+    },
+    {
+     "id": "raw-14CB",
+     "name": {
+      "en": "Mot elec gear"
+     },
+     "did": "14CB",
+     "text": true
+    },
+    {
+     "id": "raw-F40D",
+     "name": {
+      "en": "Mot elec speed"
+     },
+     "did": "F40D",
+     "text": true
+    },
+    {
+     "id": "raw-14D9",
+     "name": {
+      "en": "Mot elec state"
+     },
+     "did": "14D9",
+     "text": true
+    },
+    {
+     "id": "raw-F446",
+     "name": {
+      "en": "Mot elec temp amb"
+     },
+     "did": "F446",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "8C",
+   "name": {
+    "en": "Hybrid battery management",
+    "de": "Hybridbatteriemanagement"
+   },
+   "request": "07E5",
+   "response": "07ED",
+   "parameters": [
+    {
+     "id": "voltage",
+     "name": {
+      "en": "Battery voltage",
+      "de": "Batteriespannung"
+     },
+     "did": "1E3B",
+     "length": 2,
+     "scale": 0.25,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "current",
+     "name": {
+      "en": "Battery current (positive = discharge)",
+      "de": "Batteriestrom (positiv = Entladung)"
+     },
+     "did": "1E3D",
+     "length": 2,
+     "scale": -0.25,
+     "bias": 511,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "soc-abs",
+     "name": {
+      "en": "State of charge (absolute)",
+      "de": "Ladezustand (absolut)"
+     },
+     "did": "028C",
+     "length": 1,
+     "scale": 0.4,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "cell-max",
+     "name": {
+      "en": "Highest cell voltage",
+      "de": "Höchste Zellspannung"
+     },
+     "did": "1E33",
+     "length": 2,
+     "scale": 0.000244140625,
+     "unit": "V",
+     "decimals": 3
+    },
+    {
+     "id": "cell-min",
+     "name": {
+      "en": "Lowest cell voltage",
+      "de": "Niedrigste Zellspannung"
+     },
+     "did": "1E34",
+     "length": 2,
+     "scale": 0.000244140625,
+     "unit": "V",
+     "decimals": 3
+    },
+    {
+     "id": "temperature",
+     "name": {
+      "en": "Battery temperature",
+      "de": "Batterietemperatur"
+     },
+     "did": "2A0B",
+     "length": 2,
+     "signed": true,
+     "scale": 0.015625,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "odometer",
+     "name": {
+      "en": "Odometer",
+      "de": "Kilometerstand"
+     },
+     "did": "02BD",
+     "offset": 1,
+     "length": 3,
+     "unit": "km"
+    },
+    {
+     "id": "raw-1E32",
+     "name": {
+      "en": "Bat mgmt energy counters"
+     },
+     "did": "1E32",
+     "text": true
+    },
+    {
+     "id": "raw-74CF",
+     "name": {
+      "en": "not yet implemented"
+     },
+     "did": "74CF",
+     "text": true
+    },
+    {
+     "id": "raw-74CB",
+     "name": {
+      "en": "Bat mgmt soh cac"
+     },
+     "did": "74CB",
+     "text": true
+    },
+    {
+     "id": "raw-74CC",
+     "name": {
+      "en": "Bat mgmt soh hist"
+     },
+     "did": "74CC",
+     "text": true
+    },
+    {
+     "id": "raw-74BE",
+     "name": {
+      "en": "Bat mgmt hist01"
+     },
+     "did": "74BE",
+     "text": true
+    },
+    {
+     "id": "raw-74D0",
+     "name": {
+      "en": "Bat mgmt hist19"
+     },
+     "did": "74D0",
+     "text": true
+    },
+    {
+     "id": "raw-1E0E",
+     "name": {
+      "en": "Bat mgmt temp max"
+     },
+     "did": "1E0E",
+     "text": true
+    },
+    {
+     "id": "raw-1E0F",
+     "name": {
+      "en": "Bat mgmt temp min"
+     },
+     "did": "1E0F",
+     "text": true
+    },
+    {
+     "id": "raw-0000",
+     "name": {
+      "en": "0"
+     },
+     "did": "0000",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "name": {
+    "en": "Instrument cluster",
+    "de": "Schalttafeleinsatz"
+   },
+   "request": "0714",
+   "response": "077E",
+   "parameters": [
+    {
+     "id": "service-range",
+     "name": {
+      "en": "Distance to service",
+      "de": "Strecke bis Service"
+     },
+     "did": "2260",
+     "length": 2,
+     "unit": "km"
+    },
+    {
+     "id": "service-days",
+     "name": {
+      "en": "Days to service",
+      "de": "Tage bis Service"
+     },
+     "did": "2261",
+     "length": 2,
+     "unit": "d"
+    },
+    {
+     "id": "raw-22E4",
+     "name": {
+      "en": "Mfd range cap"
+     },
+     "did": "22E4",
+     "text": true
+    },
+    {
+     "id": "raw-22E0",
+     "name": {
+      "en": "Mfd range dsp"
+     },
+     "did": "22E0",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "51",
+   "name": {
+    "en": "Electric drive",
+    "de": "Elektroantrieb"
+   },
+   "request": "07E6",
+   "response": "07EE",
+   "parameters": [
+    {
+     "id": "motor-temp",
+     "name": {
+      "en": "Electric machine temperature",
+      "de": "Temperatur E-Maschine"
+     },
+     "did": "3E94",
+     "length": 2,
+     "signed": true,
+     "scale": 0.015625,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "dcdc-voltage",
+     "name": {
+      "en": "DC/DC output voltage",
+      "de": "DC/DC-Ausgangsspannung"
+     },
+     "did": "465C",
+     "length": 2,
+     "scale": 0.001953125,
+     "unit": "V",
+     "decimals": 2
+    },
+    {
+     "id": "dcdc-current",
+     "name": {
+      "en": "DC/DC output current",
+      "de": "DC/DC-Ausgangsstrom"
+     },
+     "did": "465B",
+     "length": 2,
+     "scale": 0.0625,
+     "unit": "A",
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "id": "C6",
+   "name": {
+    "en": "High-voltage charger",
+    "de": "Hochvolt-Ladegerät"
+   },
+   "request": "0744",
+   "response": "07AE",
+   "parameters": [
+    {
+     "id": "coolant",
+     "name": {
+      "en": "Charger coolant temperature",
+      "de": "Kühlmitteltemperatur Ladegerät"
+     },
+     "did": "15E2",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "raw-15D6",
+     "name": {
+      "en": "Chg power eff"
+     },
+     "did": "15D6",
+     "text": true
+    },
+    {
+     "id": "raw-1DA9",
+     "name": {
+      "en": "Vwup1 chg ac u"
+     },
+     "did": "1DA9",
+     "text": true
+    },
+    {
+     "id": "raw-1DA8",
+     "name": {
+      "en": "Vwup1 chg ac i"
+     },
+     "did": "1DA8",
+     "text": true
+    },
+    {
+     "id": "raw-1DA7",
+     "name": {
+      "en": "Vwup1 chg dc u"
+     },
+     "did": "1DA7",
+     "text": true
+    },
+    {
+     "id": "raw-4237",
+     "name": {
+      "en": "Vwup1 chg dc i"
+     },
+     "did": "4237",
+     "text": true
+    },
+    {
+     "id": "raw-41FC",
+     "name": {
+      "en": "Vwup2 chg ac u"
+     },
+     "did": "41FC",
+     "text": true
+    },
+    {
+     "id": "raw-41FB",
+     "name": {
+      "en": "Vwup2 chg ac i"
+     },
+     "did": "41FB",
+     "text": true
+    },
+    {
+     "id": "raw-41F8",
+     "name": {
+      "en": "Vwup2 chg dc u"
+     },
+     "did": "41F8",
+     "text": true
+    },
+    {
+     "id": "raw-41F9",
+     "name": {
+      "en": "Vwup2 chg dc i"
+     },
+     "did": "41F9",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "BD",
+   "name": {
+    "en": "Charge management",
+    "de": "Lademanagement"
+   },
+   "request": "0765",
+   "response": "07CF",
+   "parameters": [
+    {
+     "id": "soc",
+     "name": {
+      "en": "State of charge (displayed)",
+      "de": "Ladezustand (angezeigt)"
+     },
+     "did": "1DD0",
+     "length": 1,
+     "scale": 0.5,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "raw-1DEF",
+     "name": {
+      "en": "Chg mgmt ccs status"
+     },
+     "did": "1DEF",
+     "text": true
+    },
+    {
+     "id": "raw-1DE4",
+     "name": {
+      "en": "Chg mgmt rem"
+     },
+     "did": "1DE4",
+     "text": true
+    },
+    {
+     "id": "raw-1DD4",
+     "name": {
+      "en": "Chg mgmt timer def"
+     },
+     "did": "1DD4",
+     "text": true
+    },
+    {
+     "id": "raw-1DD1",
+     "name": {
+      "en": "Chg mgmt soc limits"
+     },
+     "did": "1DD1",
+     "text": true
+    },
+    {
+     "id": "raw-1DDA",
+     "name": {
+      "en": "Chg socket"
+     },
+     "did": "1DDA",
+     "text": true
+    },
+    {
+     "id": "raw-150B",
+     "name": {
+      "en": "not yet implemented"
+     },
+     "did": "150B",
+     "text": true
+    },
+    {
+     "id": "raw-1DE8",
+     "name": {
+      "en": "not yet implemented · 1DE8"
+     },
+     "did": "1DE8",
+     "text": true
+    },
+    {
+     "id": "raw-1DEC",
+     "name": {
+      "en": "Chg mgmt lv pwrstate"
+     },
+     "did": "1DEC",
+     "text": true
+    },
+    {
+     "id": "raw-1DD6",
+     "name": {
+      "en": "Chg mgmt hv chgmode"
+     },
+     "did": "1DD6",
+     "text": true
+    },
+    {
+     "id": "raw-1DED",
+     "name": {
+      "en": "Chg mgmt lv autochg"
+     },
+     "did": "1DED",
+     "text": true
+    },
+    {
+     "id": "raw-1DD7",
+     "name": {
+      "en": "Chg mgmt test 1 dd7"
+     },
+     "did": "1DD7",
+     "text": true
+    },
+    {
+     "id": "raw-1DE6",
+     "name": {
+      "en": "Chg mgmt test 1 de6"
+     },
+     "did": "1DE6",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "713",
+   "name": {
+    "en": "Brk"
+   },
+   "request": "0713",
+   "response": "077D",
+   "parameters": [
+    {
+     "id": "raw-1821",
+     "name": {
+      "en": "Brk tpms"
+     },
+     "did": "1821",
+     "text": true
+    }
+   ]
+  }
+ ],
+ "vehicleSpecific": true
+}

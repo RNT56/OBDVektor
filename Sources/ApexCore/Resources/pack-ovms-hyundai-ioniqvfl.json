@@ -1,0 +1,114 @@
+{
+ "id": "ovms-hyundai-ioniqvfl",
+ "name": "Hyundai Ioniq Electric (2016–2019)",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_hyundai_ioniqvfl (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E4",
+   "name": {
+    "en": "Module 7E4"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "Battery status, speed, module temperatures 1-5"
+     },
+     "did": "01",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "Cell voltages 1-32"
+     },
+     "did": "02",
+     "text": true
+    },
+    {
+     "id": "raw-03",
+     "name": {
+      "en": "Cell voltages 33-64"
+     },
+     "did": "03",
+     "text": true
+    },
+    {
+     "id": "raw-04",
+     "name": {
+      "en": "Cell voltages 65-96"
+     },
+     "did": "04",
+     "text": true
+    },
+    {
+     "id": "raw-05",
+     "name": {
+      "en": "SOC, SOH, module temperatures 6-12"
+     },
+     "did": "05",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E6",
+   "name": {
+    "en": "Module 7E6"
+   },
+   "request": "07E6",
+   "response": "07EE",
+   "parameters": [
+    {
+     "id": "raw-80",
+     "name": {
+      "en": "Ambient temperature"
+     },
+     "did": "80",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7C6",
+   "name": {
+    "en": "Module 7C6"
+   },
+   "request": "07C6",
+   "response": "07CE",
+   "parameters": [
+    {
+     "id": "raw-B002",
+     "name": {
+      "en": "Odometer"
+     },
+     "did": "B002",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7A0",
+   "name": {
+    "en": "Module 7A0"
+   },
+   "request": "07A0",
+   "response": "07A8",
+   "parameters": [
+    {
+     "id": "raw-C00B",
+     "name": {
+      "en": "TPMS"
+     },
+     "did": "C00B",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

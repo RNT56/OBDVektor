@@ -1,0 +1,174 @@
+{
+ "id": "ovms-maxus-euniq56",
+ "name": "Maxus Euniq 5 / 6",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_maxus_euniq56 (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E3",
+   "name": {
+    "en": "Vcu"
+   },
+   "request": "07E3",
+   "response": "07EB",
+   "parameters": [
+    {
+     "id": "raw-E005",
+     "name": {
+      "en": "temp"
+     },
+     "did": "E005",
+     "text": true
+    },
+    {
+     "id": "raw-E006",
+     "name": {
+      "en": "temp · E006"
+     },
+     "did": "E006",
+     "text": true
+    },
+    {
+     "id": "raw-E000",
+     "name": {
+      "en": "speed in KM (maybe cruise setpoint)"
+     },
+     "did": "E000",
+     "text": true
+    },
+    {
+     "id": "raw-E019",
+     "name": {
+      "en": "Pack Voltage"
+     },
+     "did": "E019",
+     "text": true
+    },
+    {
+     "id": "raw-E022",
+     "name": {
+      "en": "12v amps?"
+     },
+     "did": "E022",
+     "text": true
+    },
+    {
+     "id": "raw-E020",
+     "name": {
+      "en": "charger volts at a guess?"
+     },
+     "did": "E020",
+     "text": true
+    },
+    {
+     "id": "raw-E039",
+     "name": {
+      "en": "charger amps?"
+     },
+     "did": "E039",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "748",
+   "name": {
+    "en": "Bms"
+   },
+   "request": "0748",
+   "response": "07C8",
+   "parameters": [
+    {
+     "id": "raw-E037",
+     "name": {
+      "en": "bms charger state???"
+     },
+     "did": "E037",
+     "text": true
+    },
+    {
+     "id": "raw-E113",
+     "name": {
+      "en": "cell volts"
+     },
+     "did": "E113",
+     "text": true
+    },
+    {
+     "id": "raw-E114",
+     "name": {
+      "en": "cell temps"
+     },
+     "did": "E114",
+     "text": true
+    },
+    {
+     "id": "raw-E014",
+     "name": {
+      "en": "bms SOC"
+     },
+     "did": "E014",
+     "text": true
+    },
+    {
+     "id": "raw-E053",
+     "name": {
+      "en": "bms SOH??"
+     },
+     "did": "E053",
+     "text": true
+    },
+    {
+     "id": "raw-E096",
+     "name": {
+      "en": "bms raw SOC"
+     },
+     "did": "E096",
+     "text": true
+    },
+    {
+     "id": "raw-E131",
+     "name": {
+      "en": "bms hv amps to pack"
+     },
+     "did": "E131",
+     "text": true
+    },
+    {
+     "id": "raw-E088",
+     "name": {
+      "en": "looks CCS state"
+     },
+     "did": "E088",
+     "text": true
+    },
+    {
+     "id": "raw-E089",
+     "name": {
+      "en": "looks CCS state · E089"
+     },
+     "did": "E089",
+     "text": true
+    },
+    {
+     "id": "raw-E090",
+     "name": {
+      "en": "looks CCS state · E090"
+     },
+     "did": "E090",
+     "text": true
+    },
+    {
+     "id": "raw-E091",
+     "name": {
+      "en": "looks CCS state · E091"
+     },
+     "did": "E091",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+"select.placeholder" = "Auswählen…";
+"select.hint" = "Verfügbare Optionen öffnen";
+"menu.hint" = "Verfügbare Aktionen öffnen";
+"search.placeholder" = "Suchen…";
+"search.label" = "Verfügbare Optionen durchsuchen";
+"search.clear" = "Suche leeren";
+"empty.options" = "Keine Optionen verfügbar";
+"empty.search" = "Keine passenden Optionen";

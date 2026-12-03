@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "created": "2026-12-01",
+  "description": "Bundled vehicle artwork. The interface labels generated family illustrations and body-category illustrations individually. Source vehicle specifications and live diagnostic readings have separate provenance.",
+  "entries": [
+    {
+      "file": "vehicle-body-sedan.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "sedan",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic generic unbranded silver four-door SEDAN, conventional three-box silhouette with distinct low trunk and four side doors. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "217ed3e78061ec4248bbb4d2f54730686e81f58766058b6196a68ae02318756e"
+    },
+    {
+      "file": "vehicle-body-suv.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "suv",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic a generic unbranded silver five-door SUV with a clearly tall upright cabin, raised ride height, large wheels and rear cargo tailgate; authentic SUV proportions. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "40557b3b2711dc298b7cac58d04ebc73721dc063dd3d9b4690cf773653f87bad"
+    },
+    {
+      "file": "vehicle-body-wagon.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "wagon",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic a generic unbranded silver five-door STATION WAGON / ESTATE, low passenger-car ride height, long roof extending over a rear cargo area, large rear quarter window and nearly upright rear tailgate; distinctive estate silhouette. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "c0f358ae7eb375e14a6a8afd6da9f729491b60d6115139bcc61e924b351805b9"
+    },
+    {
+      "file": "vehicle-body-hatchback.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "hatchback",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic a generic unbranded silver compact five-door HATCHBACK, short wheelbase and short rear overhang with a steep rear tailgate integrated into the cabin, authentic compact hatchback proportions. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "d20408c345993b665e2cfb6624992511c51c9a253daf13504aea94a4da8ad45d"
+    },
+    {
+      "file": "vehicle-body-coupe.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "coupe",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic a generic unbranded silver two-door SPORT COUPE, clearly two side doors, low sloping fixed roof, long hood, short rear deck, low passenger-car stance and authentic elegant grand-touring coupe proportions. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "9669a0365a84a8fae820828c49c4490f6b4505b4692c6269ec25f9f2a88eca40"
+    },
+    {
+      "file": "vehicle-body-convertible.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "convertible",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic a generic unbranded silver two-door CONVERTIBLE with its fabric roof completely folded down, open cabin clearly visible, low windscreen and two front seats, long hood, low stance, realistic roadster proportions. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "985b44171f2ba58f81aa34f92a4cc13ba4eed97f024c365171b40d4fd7c8fc4a"
+    },
+    {
+      "file": "vehicle-body-mpv.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "mpv",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic a generic unbranded silver seven-seat MPV / MINIVAN with tall single-volume passenger cabin, long roof, short hood, large side windows and clearly visible sliding side door track, moderate passenger-car ride height, authentic people-carrier proportions. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "f5a81dd7809211a77c6dd779a0f279e1a7d0b155f5bcf6e6bf6c8e288c7f350d"
+    },
+    {
+      "file": "vehicle-body-pickup.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "pickup",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic a generic unbranded silver double-cab PICKUP TRUCK with four-door enclosed cabin and clearly distinct open cargo bed behind it, raised truck stance, realistic wheels, authentic medium-size pickup proportions. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "480a3541af7efb7ed60f728344ab62ae05d1daf75d88963576926c5306289d06"
+    },
+    {
+      "file": "vehicle-body-van.jpg",
+      "kind": "generated-body-category-illustration",
+      "bodyCategory": "van",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Use case: product-mockup. Asset type: premium macOS vehicle diagnostic app body-style illustration. Create a single photorealistic generic unbranded silver medium-height COMMERCIAL CARGO VAN, a tall enclosed panel van with two front cabin seats, a sliding side cargo door, solid cargo-side metal panels without rear passenger windows, long roof and authentic practical cargo-van proportions. Full vehicle is visible, centered, facing RIGHT. Wide landscape composition 2.4:1. Nearly side-on profile with slight front three-quarter perspective, camera at wheel hub height. Seamless dark graphite studio background #0f1414 and subtly reflective graphite ground. Soft overhead stripbox highlights, true metallic silver paint, realistic clean wheels, premium editorial automotive photography. Keep ample margins around complete car and a uniform dark backdrop to image edges. No logos, brands, badges, text, license plate text, watermarks or extra vehicles. This is a clearly labeled generic body-style illustration, not a specific model.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "08b92850e6a2e720461cf15c6abb7c6cb7c6b3f976cfdd0d6d22b24c60059685"
+    },
+    {
+      "file": "vehicle-phaeton-early.jpg",
+      "kind": "generated-model-family-illustration",
+      "representedFamily": "Volkswagen Phaeton D1, original front design, 2002–2009",
+      "method": "OpenAI built-in ImageGen",
+      "referenceURLs": [
+        "https://www.volkswagen-newsroom.com/en/phaeton-20022016-19707"
+      ],
+      "prompt": "Use case: product-mockup. Asset type: realistic model illustration for a native vehicle diagnostics catalog. Primary request: premium photorealistic studio photograph style image of an original early Volkswagen Phaeton D1, model year 2004, SILVER sedan, authentic original 2002–2009 pre-2010-facelift front fascia, classic original Phaeton paired rounded projector headlamps under clear housings and tall squared subtle chrome radiator grille, large elegant understated Phaeton 4-door luxury limousine body, chrome window trim, original silver multispoke alloy wheels. Entire car visible, facing RIGHT. Wide low near-side profile with slight front three quarter to show early original front design, front at right. Standard wheelbase. Seamless nearly black charcoal green-gray #0f1414 studio backdrop, dim floor with soft ground reflection, luminous soft overhead strips tracing silver body and elegant roofline. Car occupies85% image width and70%height, wide landscape2.2:1, full wheels visible, balanced margins. Authentic production early Phaeton, NOT Passat, NOT Audi A8, NOT Bentley, NOT a concept, no extra grilles. No text, labels, watermark or other objects. High fidelity realistic automobile details.",
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "2a50f611473bf3b9cf7be86416fea68f93e9a0b8888ae4e6cfdb0206323ba032"
+    },
+    {
+      "file": "vehicle-phaeton-facelift.jpg",
+      "kind": "generated-model-family-illustration",
+      "representedFamily": "Volkswagen Phaeton D1, GP3/GP4 front design, 2010–2016",
+      "method": "OpenAI built-in ImageGen",
+      "referenceURLs": [
+        "https://www.volkswagen-newsroom.com/en/phaeton-20022016-19707",
+        "https://www.volkswagen-newsroom.com/en/the-new-phaeton-international-driving-presentation-in-sanya-china-3029"
+      ],
+      "prompt": "Use case: product-mockup. Asset type: realistic model illustration for a native vehicle diagnostics catalog. Primary request: premium photorealistic studio photograph style image of a production Volkswagen Phaeton D1 GP3/GP4 facelift, model year2014, SILVER sedan, authentic2010–2016 facelift front fascia. It is the real facelift Phaeton: broad low horizontal chrome radiator grille with four slim horizontal chrome slats and VW emblem, more modern angular clear headlamp housings with paired xenon projectors and short L-shaped LED strip, stately fullsize fourdoor luxury saloon proportions, side chrome trim low on doors, long calm Phaeton roofline and C-pillar, authentic Phaeton multispoke silver alloy wheels, chrome window trim, standardwheelbase. Entire car visible facing RIGHT, low near-side profile slight front3/4 with frontatright. Seamless nearly black charcoal green-gray #0f1414 studio backdrop, dim floor with soft groundreflection, luminous overhead softboxes tracing silvermetallic body. Wide landscape2.2:1, caroccupies85%width70%height, fullwheels and balancedmargin. Faithful real Volkswagen Phaeton2014 production shape, NOT Passat, NOT Audi, NOT the unbuilt PhaetonD2 concept. No text, labels, watermark or otherobjects. Highfidelity realistic automobile details.",
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "8a72bbc4fb8b7c698fe40edb771068cf60c5c13548df747db8e904b4f4fe5fed"
+    },
+    {
+      "file": "vehicle-golf-mk7.jpg",
+      "kind": "generated-model-family-illustration",
+      "representedFamily": "Volkswagen Golf Mk7 five-door hatchback",
+      "method": "OpenAI built-in ImageGen",
+      "referenceURLs": [],
+      "prompt": "Use case: product-mockup. Asset type: realistic model-family illustration for offline automobile catalog. Premium photorealistic automobile studio portrait of a production Volkswagen Golf Mk7 five-door hatchback modelyear2017 in silver metallic, authenticcompact Golf7 body, slim squared headlamps with subtle Ldaylightguides, single thin chrome topgrille with centralVW emblem, original understated alloywheels. Completevehicle facing RIGHT, low near-sideprofile slight front3/4, fullwheels andbalancemargins. Seamless nearlyblack graphite #0f1414studio backdrop anddimreflectivefloor, luminous softoverheadhighlights, matchespremiumVector PhaetonandPorschecatalogstudio aesthetic. Wide2.2:1, caroccupies85%width70%height. CorrectGolf7, notGolf8, notSUV, noGTIracingbadges, nopeople,text,watermark,props.",
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "d8469f9c4fd43bffd83a207c5a61d189211f26cb77e1b1557a786c3b37cf41e5"
+    },
+    {
+      "file": "carrera.jpg",
+      "kind": "generated-model-family-illustration",
+      "representedFamily": "Porsche 911 Carrera S, 992",
+      "method": "OpenAI built-in ImageGen",
+      "prompt": "Premium photorealistic silver 2021 Porsche 911 Carrera S coupe facing right, full-car framing, graphite studio backdrop, soft silver highlights and no text or graphics.",
+      "referenceURLs": [],
+      "optimization": "Foreground isolated on a neutral studio backdrop, registration areas masked where present, exported as 1200 × 675 JPEG.",
+      "sha256": "28501b04add5773085cb992818270d829d7d5859ac33b8915c9723b9294c2c16"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "productName": "OBDVektor Portable Prototype",
+  "app": {
+    "windows": [
+      {
+        "title": "OBDVektor Portable Prototype",
+        "height": 700,
+        "width": 1200,
+        "minHeight": 400,
+        "minWidth": 1025,
+        "useHttpsScheme": true
+      }
+    ]
+  },
+  "bundle": {
+    "shortDescription": "Linux prototype of the OBDVektor serial diagnostics workspace."
+  },
+  "mainBinaryName": "obdvektor-portable"
+}

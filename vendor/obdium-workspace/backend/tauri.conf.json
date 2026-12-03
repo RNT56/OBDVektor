@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "build": {
+    "frontendDist": "../frontend"
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "resources": [
+      "./data/vpic.sqlite.xz",
+      "./data/code-descriptions.sqlite",
+      "./data/model-pids.sqlite",
+      "./data/requests.json",
+      "./data/Legal/*"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "10.13"
+    }
+  },
+  "productName": "OBDVektor Portable",
+  "mainBinaryName": "obdium",
+  "version": "1.0.0",
+  "identifier": "org.obdvektor.portable",
+  "plugins": {},
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "OBDVektor Portable",
+        "height": 700,
+        "width": 1200,
+        "minHeight": 400,
+        "minWidth": 1025,
+        "useHttpsScheme": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}

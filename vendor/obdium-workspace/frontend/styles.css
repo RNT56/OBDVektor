@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #121212;
+  color: #f0e9f9;
+  /* Sidebar and main area on the first row; the status bars (freeze frame,
+     demo mode) get rows of their own underneath, so when one is showing it
+     pushes everything up instead of covering the bottom of the screen. */
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  height: 100vh;
+  overflow: hidden;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Labels */
+
+.info {
+  display: flex;
+  flex-direction: column;
+}
+
+.car-model {
+  font-size: 1.5rem;
+  color: #f7f3ff;
+  font-weight: 700;
+}
+
+.connection {
+  font-size: 0.95rem;
+  color: #f7f3ff;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.connection-details {
+  font-size: 0.95rem;
+  color: #f7f3ff;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: -12px;
+  margin-bottom: 12px;
+  margin-left: 1px;
+}
+
+.text-hint {
+  font-size: 0.7rem;
+  color: #575757;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 5px;
+  margin-bottom: 12px;
+}
+
+.label-row {
+  display: flex;
+  align-items: center;
+  gap: 5.7rem;
+}
+
+button.refresh {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spinning {
+  animation: spin 1.5s linear infinite;
+}
+
+#prototype-platform:not([hidden]) {
+  position: fixed;
+  right: 12px;
+  bottom: 8px;
+  z-index: 20;
+  padding: 4px 8px;
+  margin: 0;
+  border-radius: 4px;
+  background: #232323;
+  color: #fff;
+  font-size: 11px;
+  pointer-events: none;
+}

@@ -1,0 +1,140 @@
+{
+ "id": "ovms-kiasoulev",
+ "name": "Kia Soul EV (2014–2019)",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_kiasoulev (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E4",
+   "name": {
+    "en": "Module 7E4"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "BMC Diag page 01"
+     },
+     "did": "01",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "BMC Diag page 02"
+     },
+     "did": "02",
+     "text": true
+    },
+    {
+     "id": "raw-03",
+     "name": {
+      "en": "BMC Diag page 03"
+     },
+     "did": "03",
+     "text": true
+    },
+    {
+     "id": "raw-04",
+     "name": {
+      "en": "BMC Diag page 04"
+     },
+     "did": "04",
+     "text": true
+    },
+    {
+     "id": "raw-05",
+     "name": {
+      "en": "BMC Diag page 05"
+     },
+     "did": "05",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "794",
+   "name": {
+    "en": "Module 794"
+   },
+   "request": "0794",
+   "response": "079C",
+   "parameters": [
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "OBC - On board charger"
+     },
+     "did": "02",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E2",
+   "name": {
+    "en": "Module 7E2"
+   },
+   "request": "07E2",
+   "response": "07EA",
+   "parameters": [
+    {
+     "id": "raw-00",
+     "name": {
+      "en": "VMCU Shift-stick"
+     },
+     "did": "00",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "VMCU Motor temp++"
+     },
+     "did": "02",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7D6",
+   "name": {
+    "en": "Module 7D6"
+   },
+   "request": "07D6",
+   "response": "07DE",
+   "parameters": [
+    {
+     "id": "raw-06",
+     "name": {
+      "en": "TMPS"
+     },
+     "did": "06",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7C5",
+   "name": {
+    "en": "Module 7C5"
+   },
+   "request": "07C5",
+   "response": "07CD",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "LDC - Low voltage DC-DC"
+     },
+     "did": "01",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+"select.placeholder" = "Select…";
+"select.hint" = "Open the available choices";
+"menu.hint" = "Open the available actions";
+"search.placeholder" = "Search…";
+"search.label" = "Search available choices";
+"search.clear" = "Clear search";
+"empty.options" = "No choices available";
+"empty.search" = "No matching choices";

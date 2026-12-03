@@ -1,0 +1,1118 @@
+{
+ "id": "ovms-mgev",
+ "name": "MG ZS EV / MG5 / MG4",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_mgev (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "710",
+   "name": {
+    "en": "Gwm"
+   },
+   "request": "0710",
+   "response": "0718",
+   "parameters": [
+    {
+     "id": "odometer",
+     "name": {
+      "en": "Odometer",
+      "de": "Kilometerstand"
+     },
+     "did": "B921",
+     "length": 3,
+     "unit": "km"
+    },
+    {
+     "id": "raw-D001",
+     "name": {
+      "en": "Record D001"
+     },
+     "did": "D001",
+     "text": true
+    },
+    {
+     "id": "raw-010B",
+     "name": {
+      "en": "Record 010B"
+     },
+     "did": "010B",
+     "text": true
+    },
+    {
+     "id": "raw-F190",
+     "name": {
+      "en": "Record F190"
+     },
+     "did": "F190",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E5",
+   "name": {
+    "en": "Bms Mk2"
+   },
+   "request": "07E5",
+   "response": "07ED",
+   "parameters": [
+    {
+     "id": "pack-voltage",
+     "name": {
+      "en": "Battery pack voltage",
+      "de": "Spannung Batteriepaket"
+     },
+     "did": "B042",
+     "length": 2,
+     "scale": 0.25,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "soc-raw",
+     "name": {
+      "en": "State of charge (raw)",
+      "de": "Ladezustand (Rohwert)"
+     },
+     "did": "B046",
+     "length": 2,
+     "scale": 0.1,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soh",
+     "name": {
+      "en": "State of health",
+      "de": "Batteriegesundheit"
+     },
+     "did": "B061",
+     "length": 2,
+     "scale": 0.01,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "temperature",
+     "name": {
+      "en": "Battery temperature",
+      "de": "Batterietemperatur"
+     },
+     "did": "B056",
+     "length": 1,
+     "scale": 0.5,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "coolant",
+     "name": {
+      "en": "Battery coolant temperature",
+      "de": "Kühlmitteltemperatur Batterie"
+     },
+     "did": "B05C",
+     "length": 1,
+     "scale": 0.5,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "cell-max",
+     "name": {
+      "en": "Highest cell voltage",
+      "de": "Höchste Zellspannung"
+     },
+     "did": "B058",
+     "length": 2,
+     "scale": 0.001,
+     "unit": "V",
+     "decimals": 3
+    },
+    {
+     "id": "cell-min",
+     "name": {
+      "en": "Lowest cell voltage",
+      "de": "Niedrigste Zellspannung"
+     },
+     "did": "B059",
+     "length": 2,
+     "scale": 0.001,
+     "unit": "V",
+     "decimals": 3
+    },
+    {
+     "id": "raw-B048",
+     "name": {
+      "en": "Bms Status"
+     },
+     "did": "B048",
+     "text": true
+    },
+    {
+     "id": "raw-B041",
+     "name": {
+      "en": "Battery Bus Voltage"
+     },
+     "did": "B041",
+     "text": true
+    },
+    {
+     "id": "raw-B043",
+     "name": {
+      "en": "Battery Current"
+     },
+     "did": "B043",
+     "text": true
+    },
+    {
+     "id": "raw-B045",
+     "name": {
+      "en": "Battery Resistance"
+     },
+     "did": "B045",
+     "text": true
+    },
+    {
+     "id": "raw-B047",
+     "name": {
+      "en": "Battery Error"
+     },
+     "did": "B047",
+     "text": true
+    },
+    {
+     "id": "raw-B0CE",
+     "name": {
+      "en": "Bms Range"
+     },
+     "did": "B0CE",
+     "text": true
+    },
+    {
+     "id": "raw-B001",
+     "name": {
+      "en": "Cell1 Stat"
+     },
+     "did": "B001",
+     "text": true
+    },
+    {
+     "id": "raw-B009",
+     "name": {
+      "en": "Cell2 Stat"
+     },
+     "did": "B009",
+     "text": true
+    },
+    {
+     "id": "raw-B011",
+     "name": {
+      "en": "Cell3 Stat"
+     },
+     "did": "B011",
+     "text": true
+    },
+    {
+     "id": "raw-B019",
+     "name": {
+      "en": "Cell4 Stat"
+     },
+     "did": "B019",
+     "text": true
+    },
+    {
+     "id": "raw-B021",
+     "name": {
+      "en": "Cell5 Stat"
+     },
+     "did": "B021",
+     "text": true
+    },
+    {
+     "id": "raw-B029",
+     "name": {
+      "en": "Cell6 Stat"
+     },
+     "did": "B029",
+     "text": true
+    },
+    {
+     "id": "raw-B0A3",
+     "name": {
+      "en": "Cell7 Stat"
+     },
+     "did": "B0A3",
+     "text": true
+    },
+    {
+     "id": "raw-B0AB",
+     "name": {
+      "en": "Cell8 Stat"
+     },
+     "did": "B0AB",
+     "text": true
+    },
+    {
+     "id": "raw-B0B3",
+     "name": {
+      "en": "Cell9 Stat"
+     },
+     "did": "B0B3",
+     "text": true
+    },
+    {
+     "id": "raw-B0BB",
+     "name": {
+      "en": "Cell10 Stat"
+     },
+     "did": "B0BB",
+     "text": true
+    },
+    {
+     "id": "raw-B0C3",
+     "name": {
+      "en": "Cell11 Stat"
+     },
+     "did": "B0C3",
+     "text": true
+    },
+    {
+     "id": "raw-B0CB",
+     "name": {
+      "en": "Cell12 Stat"
+     },
+     "did": "B0CB",
+     "text": true
+    },
+    {
+     "id": "raw-B0DB",
+     "name": {
+      "en": "Cell13 Stat"
+     },
+     "did": "B0DB",
+     "text": true
+    },
+    {
+     "id": "raw-B0DC",
+     "name": {
+      "en": "Cell14 Stat"
+     },
+     "did": "B0DC",
+     "text": true
+    },
+    {
+     "id": "raw-B0DD",
+     "name": {
+      "en": "Cell15 Stat"
+     },
+     "did": "B0DD",
+     "text": true
+    },
+    {
+     "id": "raw-B0DE",
+     "name": {
+      "en": "Cell16 Stat"
+     },
+     "did": "B0DE",
+     "text": true
+    },
+    {
+     "id": "raw-B10E",
+     "name": {
+      "en": "Cell17 Stat"
+     },
+     "did": "B10E",
+     "text": true
+    },
+    {
+     "id": "raw-B10F",
+     "name": {
+      "en": "Cell18 Stat"
+     },
+     "did": "B10F",
+     "text": true
+    },
+    {
+     "id": "raw-B110",
+     "name": {
+      "en": "Cell19 Stat"
+     },
+     "did": "B110",
+     "text": true
+    },
+    {
+     "id": "raw-B111",
+     "name": {
+      "en": "Cell20 Stat"
+     },
+     "did": "B111",
+     "text": true
+    },
+    {
+     "id": "raw-B112",
+     "name": {
+      "en": "Cell21 Stat"
+     },
+     "did": "B112",
+     "text": true
+    },
+    {
+     "id": "raw-B06D",
+     "name": {
+      "en": "Bms Time"
+     },
+     "did": "B06D",
+     "text": true
+    },
+    {
+     "id": "raw-B049",
+     "name": {
+      "en": "Bms System Main Relay B"
+     },
+     "did": "B049",
+     "text": true
+    },
+    {
+     "id": "raw-B04A",
+     "name": {
+      "en": "Bms System Main Relay G"
+     },
+     "did": "B04A",
+     "text": true
+    },
+    {
+     "id": "raw-B052",
+     "name": {
+      "en": "Bms System Main Relay P"
+     },
+     "did": "B052",
+     "text": true
+    },
+    {
+     "id": "raw-B113",
+     "name": {
+      "en": "Cell22 Stat"
+     },
+     "did": "B113",
+     "text": true
+    },
+    {
+     "id": "raw-B114",
+     "name": {
+      "en": "Cell23 Stat"
+     },
+     "did": "B114",
+     "text": true
+    },
+    {
+     "id": "raw-B115",
+     "name": {
+      "en": "Cell24 Stat"
+     },
+     "did": "B115",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "785",
+   "name": {
+    "en": "Dcdc"
+   },
+   "request": "0785",
+   "response": "078D",
+   "parameters": [
+    {
+     "id": "raw-B022",
+     "name": {
+      "en": "Unknown mapping for now"
+     },
+     "did": "B022",
+     "text": true
+    },
+    {
+     "id": "raw-B025",
+     "name": {
+      "en": "Dcdc Power Load"
+     },
+     "did": "B025",
+     "text": true
+    },
+    {
+     "id": "raw-B026",
+     "name": {
+      "en": "Dcdc Temperature"
+     },
+     "did": "B026",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E3",
+   "name": {
+    "en": "Vcu"
+   },
+   "request": "07E3",
+   "response": "07EB",
+   "parameters": [
+    {
+     "id": "motor-coolant",
+     "name": {
+      "en": "Motor coolant temperature",
+      "de": "Kühlmitteltemperatur Motor"
+     },
+     "did": "B309",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "motor-temp",
+     "name": {
+      "en": "Motor temperature",
+      "de": "Motortemperatur"
+     },
+     "did": "B405",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "speed",
+     "name": {
+      "en": "Vehicle speed",
+      "de": "Fahrzeuggeschwindigkeit"
+     },
+     "did": "BA00",
+     "length": 2,
+     "scale": 0.01,
+     "bias": -200,
+     "unit": "km/h",
+     "decimals": 1
+    },
+    {
+     "id": "odometer",
+     "name": {
+      "en": "Odometer",
+      "de": "Kilometerstand"
+     },
+     "did": "E101",
+     "length": 3,
+     "unit": "km"
+    },
+    {
+     "id": "hv-voltage",
+     "name": {
+      "en": "High-voltage battery voltage",
+      "de": "Hochvolt-Batteriespannung"
+     },
+     "did": "B705",
+     "length": 2,
+     "scale": 0.1,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "dcdc-in-voltage",
+     "name": {
+      "en": "DC/DC input voltage",
+      "de": "DC/DC-Eingangsspannung"
+     },
+     "did": "B582",
+     "length": 2,
+     "scale": 0.1,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "dcdc-out-current",
+     "name": {
+      "en": "DC/DC output current",
+      "de": "DC/DC-Ausgangsstrom"
+     },
+     "did": "B583",
+     "length": 2,
+     "scale": 0.1,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "dcdc-out-voltage",
+     "name": {
+      "en": "DC/DC output voltage",
+      "de": "DC/DC-Ausgangsspannung"
+     },
+     "did": "B584",
+     "length": 2,
+     "scale": 0.1,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "dcdc-temp",
+     "name": {
+      "en": "DC/DC temperature",
+      "de": "DC/DC-Temperatur"
+     },
+     "did": "B587",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "raw-F190",
+     "name": {
+      "en": "Vcu Vin"
+     },
+     "did": "F190",
+     "text": true
+    },
+    {
+     "id": "raw-B703",
+     "name": {
+      "en": "Vcu Hv Contactor"
+     },
+     "did": "B703",
+     "text": true
+    },
+    {
+     "id": "raw-B18C",
+     "name": {
+      "en": "Vcu Ignition State"
+     },
+     "did": "B18C",
+     "text": true
+    },
+    {
+     "id": "raw-0112",
+     "name": {
+      "en": "Vcu12v Supply"
+     },
+     "did": "0112",
+     "text": true
+    },
+    {
+     "id": "raw-B71B",
+     "name": {
+      "en": "Vcu Charger Connected"
+     },
+     "did": "B71B",
+     "text": true
+    },
+    {
+     "id": "raw-B402",
+     "name": {
+      "en": "Vcu Motor Speed"
+     },
+     "did": "B402",
+     "text": true
+    },
+    {
+     "id": "raw-B401",
+     "name": {
+      "en": "Vcu Motor Torque"
+     },
+     "did": "B401",
+     "text": true
+    },
+    {
+     "id": "raw-BA40",
+     "name": {
+      "en": "Vcu Handbrake"
+     },
+     "did": "BA40",
+     "text": true
+    },
+    {
+     "id": "raw-B900",
+     "name": {
+      "en": "Vcu Gear"
+     },
+     "did": "B900",
+     "text": true
+    },
+    {
+     "id": "raw-B120",
+     "name": {
+      "en": "Vcu Brake"
+     },
+     "did": "B120",
+     "text": true
+    },
+    {
+     "id": "raw-BB06",
+     "name": {
+      "en": "Can use bcmDoorPid."
+     },
+     "did": "BB06",
+     "text": true
+    },
+    {
+     "id": "raw-B712",
+     "name": {
+      "en": "Charge Rate"
+     },
+     "did": "B712",
+     "text": true
+    },
+    {
+     "id": "raw-BB01",
+     "name": {
+      "en": "Vcu Ac Power"
+     },
+     "did": "BB01",
+     "text": true
+    },
+    {
+     "id": "raw-BB91",
+     "name": {
+      "en": "Vcu Radiator Fan"
+     },
+     "did": "BB91",
+     "text": true
+    },
+    {
+     "id": "raw-B580",
+     "name": {
+      "en": "Vcu Dc Dc Mode"
+     },
+     "did": "B580",
+     "text": true
+    },
+    {
+     "id": "raw-B581",
+     "name": {
+      "en": "Vcu Dc Dc Input Current"
+     },
+     "did": "B581",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "750",
+   "name": {
+    "en": "Atc"
+   },
+   "request": "0750",
+   "response": "0758",
+   "parameters": [
+    {
+     "id": "ambient",
+     "name": {
+      "en": "Ambient temperature",
+      "de": "Außentemperatur"
+     },
+     "did": "E01B",
+     "length": 2,
+     "scale": 0.1,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "cabin",
+     "name": {
+      "en": "Cabin temperature",
+      "de": "Innenraumtemperatur"
+     },
+     "did": "E01C",
+     "length": 2,
+     "scale": 0.1,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "raw-B001",
+     "name": {
+      "en": "Atc Set Temp"
+     },
+     "did": "B001",
+     "text": true
+    },
+    {
+     "id": "raw-E013",
+     "name": {
+      "en": "Atc Face Outlet Temp"
+     },
+     "did": "E013",
+     "text": true
+    },
+    {
+     "id": "raw-E00F",
+     "name": {
+      "en": "Atc Blower Speed"
+     },
+     "did": "E00F",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "724",
+   "name": {
+    "en": "Tpms"
+   },
+   "request": "0724",
+   "response": "072C",
+   "parameters": [
+    {
+     "id": "raw-B001",
+     "name": {
+      "en": "Tyre Pressure"
+     },
+     "did": "B001",
+     "text": true
+    },
+    {
+     "id": "raw-B003",
+     "name": {
+      "en": "Tyre Temperature"
+     },
+     "did": "B003",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "784",
+   "name": {
+    "en": "Evcc"
+   },
+   "request": "0784",
+   "response": "078C",
+   "parameters": [
+    {
+     "id": "raw-B010",
+     "name": {
+      "en": "Evcc Voltage"
+     },
+     "did": "B010",
+     "text": true
+    },
+    {
+     "id": "raw-B001",
+     "name": {
+      "en": "Evcc Amperage"
+     },
+     "did": "B001",
+     "text": true
+    },
+    {
+     "id": "raw-B003",
+     "name": {
+      "en": "Evcc Max Amperage"
+     },
+     "did": "B003",
+     "text": true
+    },
+    {
+     "id": "raw-B00F",
+     "name": {
+      "en": "Evcc Charging"
+     },
+     "did": "B00F",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "781",
+   "name": {
+    "en": "Bms"
+   },
+   "request": "0781",
+   "response": "0789",
+   "parameters": [
+    {
+     "id": "pack-voltage",
+     "name": {
+      "en": "Battery pack voltage",
+      "de": "Spannung Batteriepaket"
+     },
+     "did": "B042",
+     "length": 2,
+     "scale": 0.25,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "soc-raw",
+     "name": {
+      "en": "State of charge (raw)",
+      "de": "Ladezustand (Rohwert)"
+     },
+     "did": "B046",
+     "length": 2,
+     "scale": 0.1,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soh",
+     "name": {
+      "en": "State of health",
+      "de": "Batteriegesundheit"
+     },
+     "did": "B061",
+     "length": 2,
+     "scale": 0.01,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "temperature",
+     "name": {
+      "en": "Battery temperature",
+      "de": "Batterietemperatur"
+     },
+     "did": "B056",
+     "length": 1,
+     "scale": 0.5,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "coolant",
+     "name": {
+      "en": "Battery coolant temperature",
+      "de": "Kühlmitteltemperatur Batterie"
+     },
+     "did": "B05C",
+     "length": 1,
+     "scale": 0.5,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "cell-max",
+     "name": {
+      "en": "Highest cell voltage",
+      "de": "Höchste Zellspannung"
+     },
+     "did": "B058",
+     "length": 2,
+     "scale": 0.001,
+     "unit": "V",
+     "decimals": 3
+    },
+    {
+     "id": "cell-min",
+     "name": {
+      "en": "Lowest cell voltage",
+      "de": "Niedrigste Zellspannung"
+     },
+     "did": "B059",
+     "length": 2,
+     "scale": 0.001,
+     "unit": "V",
+     "decimals": 3
+    },
+    {
+     "id": "raw-B048",
+     "name": {
+      "en": "Bms Status"
+     },
+     "did": "B048",
+     "text": true
+    },
+    {
+     "id": "raw-B041",
+     "name": {
+      "en": "Battery Bus Voltage"
+     },
+     "did": "B041",
+     "text": true
+    },
+    {
+     "id": "raw-B043",
+     "name": {
+      "en": "Battery Current"
+     },
+     "did": "B043",
+     "text": true
+    },
+    {
+     "id": "raw-B045",
+     "name": {
+      "en": "Battery Resistance"
+     },
+     "did": "B045",
+     "text": true
+    },
+    {
+     "id": "raw-B047",
+     "name": {
+      "en": "Battery Error"
+     },
+     "did": "B047",
+     "text": true
+    },
+    {
+     "id": "raw-B0CE",
+     "name": {
+      "en": "Bms Range"
+     },
+     "did": "B0CE",
+     "text": true
+    },
+    {
+     "id": "raw-B001",
+     "name": {
+      "en": "Cell1 Stat"
+     },
+     "did": "B001",
+     "text": true
+    },
+    {
+     "id": "raw-B009",
+     "name": {
+      "en": "Cell2 Stat"
+     },
+     "did": "B009",
+     "text": true
+    },
+    {
+     "id": "raw-B011",
+     "name": {
+      "en": "Cell3 Stat"
+     },
+     "did": "B011",
+     "text": true
+    },
+    {
+     "id": "raw-B019",
+     "name": {
+      "en": "Cell4 Stat"
+     },
+     "did": "B019",
+     "text": true
+    },
+    {
+     "id": "raw-B021",
+     "name": {
+      "en": "Cell5 Stat"
+     },
+     "did": "B021",
+     "text": true
+    },
+    {
+     "id": "raw-B029",
+     "name": {
+      "en": "Cell6 Stat"
+     },
+     "did": "B029",
+     "text": true
+    },
+    {
+     "id": "raw-B0A3",
+     "name": {
+      "en": "Cell7 Stat"
+     },
+     "did": "B0A3",
+     "text": true
+    },
+    {
+     "id": "raw-B0AB",
+     "name": {
+      "en": "Cell8 Stat"
+     },
+     "did": "B0AB",
+     "text": true
+    },
+    {
+     "id": "raw-B0B3",
+     "name": {
+      "en": "Cell9 Stat"
+     },
+     "did": "B0B3",
+     "text": true
+    },
+    {
+     "id": "raw-B06D",
+     "name": {
+      "en": "Bms Time"
+     },
+     "did": "B06D",
+     "text": true
+    },
+    {
+     "id": "raw-B049",
+     "name": {
+      "en": "Bms System Main Relay B"
+     },
+     "did": "B049",
+     "text": true
+    },
+    {
+     "id": "raw-B04A",
+     "name": {
+      "en": "Bms System Main Relay G"
+     },
+     "did": "B04A",
+     "text": true
+    },
+    {
+     "id": "raw-B052",
+     "name": {
+      "en": "Bms System Main Relay P"
+     },
+     "did": "B052",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "745",
+   "name": {
+    "en": "Peps"
+   },
+   "request": "0745",
+   "response": "074D",
+   "parameters": [
+    {
+     "id": "raw-B013",
+     "name": {
+      "en": "Can use bcmDoorPid."
+     },
+     "did": "B013",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "740",
+   "name": {
+    "en": "Bcm"
+   },
+   "request": "0740",
+   "response": "0748",
+   "parameters": [
+    {
+     "id": "raw-D112",
+     "name": {
+      "en": "Bcm Door"
+     },
+     "did": "D112",
+     "text": true
+    },
+    {
+     "id": "raw-D117",
+     "name": {
+      "en": "Bcm Drl"
+     },
+     "did": "D117",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

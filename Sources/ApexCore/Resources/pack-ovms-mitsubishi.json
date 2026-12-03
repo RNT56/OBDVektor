@@ -1,0 +1,98 @@
+{
+ "id": "ovms-mitsubishi",
+ "name": "Mitsubishi i-MiEV / Citroën C-Zero / Peugeot iOn",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_mitsubishi (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "761",
+   "name": {
+    "en": "Module 761"
+   },
+   "request": "0761",
+   "response": "0762",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "cac"
+     },
+     "did": "01",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "cell voltage"
+     },
+     "did": "02",
+     "text": true
+    },
+    {
+     "id": "raw-03",
+     "name": {
+      "en": "cell temp"
+     },
+     "did": "03",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "765",
+   "name": {
+    "en": "Module 765"
+   },
+   "request": "0765",
+   "response": "0766",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "OBC"
+     },
+     "did": "01",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "771",
+   "name": {
+    "en": "Module 771"
+   },
+   "request": "0771",
+   "response": "0772",
+   "parameters": [
+    {
+     "id": "raw-13",
+     "name": {
+      "en": "external/internal temp"
+     },
+     "did": "13",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "782",
+   "name": {
+    "en": "Module 782"
+   },
+   "request": "0782",
+   "response": "0783",
+   "parameters": [
+    {
+     "id": "raw-CE",
+     "name": {
+      "en": "Trip A/B"
+     },
+     "did": "CE",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+"The module scan requires an ISO 15765 CAN connection." = "The module scan requires an ISO 15765 CAN connection.";
+"This connection cannot reach the module. Its transport needs a CAN or K-line interface." = "This connection cannot reach the module. Its transport needs a CAN or K-line interface.";

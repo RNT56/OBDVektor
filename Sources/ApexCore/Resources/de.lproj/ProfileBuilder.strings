@@ -1,0 +1,210 @@
+"page.title" = "Profil-Builder";
+"page.subtitle" = "Steuergeräte erfassen, verfügbare UDS-Datensätze finden und Definitionen am Fahrzeug prüfen.";
+"nav.title" = "Profil-Builder";
+
+"banner.new.title" = "Neues Fahrzeug: %d Steuergeräte, %d mit Definitionen.";
+"banner.new.subtitle" = "Erstelle ein Profil für dieses Fahrzeug. Suche dazu nach verfügbaren Datensätzen und prüfe sie direkt am Fahrzeug.";
+"banner.new.action" = "Profil erstellen?";
+"banner.matched.title" = "Profil aktiv: %@";
+"banner.matched.subtitle" = "%d Steuergeräte mit geprüften Teilenummern und Softwareständen zugeordnet.";
+"banner.matched.action" = "Profil öffnen";
+"banner.mismatch.title" = "Softwarestand geändert — gespeichertes Profil zurückgehalten";
+"banner.mismatch.subtitle" = "Das Profil „%@“ passt nicht zur aktuellen Firmware von %@. Neu erstellen oder aktualisieren, um falsche Werte auszuschließen.";
+"banner.mismatch.action" = "Profil neu erstellen";
+"banner.dismiss" = "Hinweis schließen";
+
+"header.scan" = "Steuergeräte scannen";
+"header.aiAnalyze" = "KI-Analyse";
+"header.save" = "Profil speichern";
+"header.saved" = "Gespeichert";
+"header.fingerprint" = "Fingerabdruck";
+"header.noFingerprint" = "Noch kein Fingerabdruck";
+"saved.banner" = "Fingerabdruck-Profil „%@“ gespeichert.";
+
+"rail.modules" = "Steuergeräte";
+"rail.savedProfiles" = "Gespeicherte Profile";
+"rail.noProfiles" = "Noch keine Fahrzeugprofile gespeichert.";
+"rail.moduleStats" = "%d definiert · %d entdeckt";
+"rail.changingBadge" = "%d aktiv";
+"rail.pendingBadge" = "%d offen";
+"rail.partLabel" = "TN %@";
+"rail.swLabel" = "SW %@";
+
+"tab.candidates" = "Kandidaten";
+"tab.records" = "Entdeckte Datensätze";
+"tab.writes" = "Schreibzugriff und Prüfungen";
+
+"sweep.quick" = "Schnellsuche";
+"sweep.deep" = "Hintergrundsuche";
+"sweep.correlate" = "Auto-Korrelation";
+"sweep.stop" = "Stoppen";
+"sweep.progress" = "Sweep %@ · %d / %d Datensätze · %d Antworten";
+"sweep.backgroundHint" = "Die Hintergrundsuche verwendet ausschließlich Leseanfragen mit der eingestellten Zugriffsstufe.";
+"sweep.empty.title" = "Noch keine Datensätze auf diesem Steuergerät entdeckt";
+"sweep.empty.detail" = "Starte die Suche, um festzustellen, welche Datensätze auf Anfragen mit 0x22 oder 0x21 antworten und welche Bytes sich verändern.";
+
+"filter.all" = "Alle";
+"filter.validated" = "Validiert";
+"filter.pending" = "Offen";
+"filter.accepted" = "Akzeptiert";
+"filter.writes" = "Schreib-Entwürfe";
+
+"trust.hypothesis" = "Hypothese";
+"trust.answered" = "Antwortet";
+"trust.validated" = "Validiert";
+"trust.confirmed" = "Bestätigt";
+
+"decision.pending" = "Offen";
+"decision.accepted" = "Akzeptiert";
+"decision.rejected" = "Abgelehnt";
+
+"origin.ai" = "KI-Entwurf";
+"origin.mcp" = "MCP-Agent";
+"origin.auto" = "Auto-Korrelation";
+"origin.user" = "Manuell";
+"origin.profile" = "Profil";
+
+"candidate.accept" = "Akzeptieren";
+"candidate.acceptConfirm" = "Akzeptieren & bestätigen";
+"candidate.reject" = "Ablehnen";
+"candidate.edit" = "Decoder bearbeiten";
+"candidate.reset" = "Zurücksetzen";
+"candidate.confidence" = "Konfidenz";
+"candidate.empty.title" = "Noch keine Kandidaten-Definitionen";
+"candidate.empty.detail" = "Starte eine Schnellsuche mit automatischem Signalvergleich, erstelle einen Entwurf aus einem Datensatz oder nutze die KI-Analyse.";
+"candidate.selectPrompt" = "Wähle einen Kandidaten, um Überlagerungsdiagramm, Validierung und Decoder zu prüfen.";
+"candidate.rawOnlyNotice" = "Unter Validierungsschwelle — bleibt als Rohwert, bis validiert oder von dir bestätigt.";
+"candidate.writeNotice" = "Schreib-Definition — benötigt ausdrückliche Bestätigung und passende Zugriffsstufe vor jeder Ausführung.";
+"candidate.citedSource" = "Angegebene Quelle";
+"candidate.unsourcedWarning" = "Schreib-Hypothese ohne Quelle — nur zugelassen, weil experimentelle Schreib-Erkennung aktiviert ist.";
+
+"validator.title" = "Validierungsbewertung";
+"validator.correlation" = "Korrelation (r)";
+"validator.nrmse" = "Normierter Fehler";
+"validator.range" = "Beobachteter Bereich";
+"validator.stimulusDelta" = "Stimulus Δ";
+"validator.plausible" = "Plausibel";
+"validator.implausible" = "Außerhalb";
+"validator.evidence" = "Nachweise & Prüfungen";
+
+"plot.title" = "Kandidat und Referenz im Vergleich";
+"plot.candidate" = "Kandidat";
+"plot.reference" = "Referenz";
+"plot.stimulusWindow" = "Stimulus-Fenster";
+"plot.empty" = "Erfasse Live- oder Stimulus-Messpunkte, um das Überlagerungsdiagramm anzuzeigen.";
+
+"editor.title" = "Decoder-Parameter";
+"editor.nameEn" = "Bezeichnung (EN)";
+"editor.nameDe" = "Bezeichnung (DE)";
+"editor.did" = "DID (Hex)";
+"editor.offset" = "Byte-Offset";
+"editor.length" = "Byte-Länge";
+"editor.endian" = "Byte-Reihenfolge";
+"editor.bigEndian" = "Big-Endian";
+"editor.littleEndian" = "Little-Endian";
+"editor.bitfield" = "Bitfeld";
+"editor.bitOffset" = "Bit-Offset";
+"editor.bitLength" = "Bit-Länge";
+"editor.signed" = "Vorzeichenbehaftet (Zweierkomplement)";
+"editor.scale" = "Skalierung";
+"editor.bias" = "Offset / Bias";
+"editor.unit" = "Einheit";
+"editor.decimals" = "Nachkommastellen";
+"editor.enums" = "Aufzählung (Wert=Text, kommagetrennt)";
+"editor.reference" = "Referenzsignal";
+"editor.referenceNone" = "Keine";
+"editor.apply" = "Übernehmen & neu validieren";
+
+"record.bytes" = "%d B";
+"record.samples" = "%d Messpunkte";
+"record.changing" = "Dynamisch";
+"record.static" = "Statisch";
+"record.draft" = "Entwerfen";
+"record.stimulus" = "Stimulus";
+
+"stimulus.title" = "Stimulus-Anforderung";
+"stimulus.start" = "Erfassung starten";
+"stimulus.startDemo" = "Simulierte Erfassung starten";
+"stimulus.cancel" = "Abbrechen";
+"stimulus.phase.pending" = "Bereit zum Start";
+"stimulus.phase.baseline" = "Ruhezustand wird erfasst …";
+"stimulus.phase.active" = "Aktion jetzt ausführen · noch %d s";
+"stimulus.phase.post" = "Rückkehr wird erfasst …";
+"stimulus.quickBar" = "Schnell-Stimulus";
+"stimulus.preset.rpm" = "2500 U/min halten";
+"stimulus.preset.brake" = "Bremse treten";
+"stimulus.preset.headlights" = "Scheinwerfer einschalten";
+"stimulus.custom" = "Eigener …";
+"stimulus.customPrompt" = "Stimulus-Anweisung";
+"stimulus.customDirection" = "Erwartete Reaktion";
+"stimulus.dir.increase" = "Steigt";
+"stimulus.dir.decrease" = "Sinkt";
+"stimulus.dir.toggle" = "Schaltet um";
+"stimulus.dir.change" = "Beliebige Änderung";
+"stimulus.queue" = "Stimulus planen";
+
+"writes.title" = "Schreib-Definitionen & experimentelle Sonden";
+"writes.aiDraftStatus" = "KI-Schreibentwürfe";
+"writes.experimentalStatus" = "Experimentelle Schreib-Erkennung";
+"writes.enabled" = "Aktiviert";
+"writes.disabled" = "Aus (Standard)";
+"writes.openSettings" = "In Einstellungen öffnen";
+"writes.disclaimerBox" = "Stellgliedtests, Routinen, Codierung und Sicherheitszugriff verändern den Zustand von Steuergeräten. Das Prüfen ohne Herstellerdokumentation kann Bauteile ansteuern, Fehler ablegen oder Sperrzähler erhöhen. OBDVektor belässt dies standardmäßig aus; bei ausdrücklicher Zustimmung kann es in den Einstellungen aktiviert werden.";
+"writes.probeSection" = "Unterstützte Funktionen prüfen";
+"writes.probe.extended" = "Erweiterte Sitzung prüfen (10 03)";
+"writes.probe.coding" = "Lesbarkeit des Codierdatensatzes prüfen (22 0600)";
+"writes.probe.seed" = "Security-Seed Level 01 prüfen (27 01)";
+"writes.probe.confirmTitle" = "Experimentelle Prüfung für %@ starten?";
+"writes.probe.confirmMessage" = "Die Prüfung (%@) sendet eine Diagnoseanfrage an %@. Sie ist durch deine Freigabe für experimentelle Prüfungen erlaubt. Niemals während der Fahrt ausführen. Jede Prüfung oberhalb der Lesestufe erscheint im Aktionsprotokoll.";
+"writes.probe.confirmRun" = "Prüfung starten";
+"writes.probe.supported" = "Unterstützt";
+"writes.probe.refused" = "Abgelehnt (0x%02X)";
+"writes.probe.results" = "Bisherige Prüfungen";
+
+"save.sheet.title" = "Fahrzeugprofil speichern";
+"save.sheet.name" = "Profilname";
+"save.sheet.detail" = "Speichert %d akzeptierte Definitionen als Standard-JSON strikt gebunden an Fingerabdruck %@. Wird niemals bei anderem Softwarestand geladen.";
+"save.sheet.confirm" = "Profil speichern";
+
+"empty.connect.title" = "Fahrzeug verbinden, um ein Profil zu erstellen";
+"empty.connect.detail" = "Verbinde eine OBD-II-, CAN- oder DoIP-Schnittstelle, um die Steuergeräte des Fahrzeugs zu identifizieren.";
+"empty.scan.title" = "Steuergeräte des Fahrzeugs erfassen";
+"empty.scan.detail" = "Starte einen reinen Lese-Scan, um FIN-Herstellerpräfix, Teilenummern sowie Hardware- und Softwarestände aller Steuergeräte zu lesen.";
+
+"error.aiWriteDisabled" = "KI-Schreibentwürfe sind deaktiviert. Aktiviere „KI-Schreibentwürfe zulassen“ unter Einstellungen → Allgemein → Fahrzeugzugriff.";
+"error.aiWriteUncited" = "Dieser KI-Schreibentwurf enthält keine Quellenangabe. Gib eine Quelle an oder aktiviere „Experimentelle Schreib-Erkennung“ mit Risikohinweis in den Einstellungen.";
+
+"validation.noResponse" = "Für dieses Fahrzeug liegt noch keine positive Antwort vor.";
+"validation.unanswered" = "Das Steuergerät hat auf die Abfrage dieses Datensatzes noch nicht geantwortet.";
+"validation.length" = "Der Datensatz ist mit %d Byte kürzer als die benötigten %d Byte.";
+"validation.short" = "Zu wenig Nutzdaten (%d Byte empfangen, %d benötigt).";
+"validation.ascii" = "Nutzdaten enthalten lesbaren ASCII-Text";
+"validation.nonPrintable" = "Die Bytes ergeben keinen lesbaren ASCII-Text";
+"validation.text" = "Das Steuergerät hat den Text „%@“ zurückgegeben.";
+"validation.notASCII" = "Das Steuergerät hat geantwortet. Die Bytes ergeben keinen lesbaren ASCII-Text.";
+"validation.invalid" = "Es konnten keine endlichen Zahlenwerte dekodiert werden.";
+"validation.noValues" = "Der Decoder hat keine endlichen Zahlenwerte geliefert.";
+"validation.positive" = "Das Steuergerät hat positiv geantwortet (%d Messwerte, zuletzt %d Byte).";
+"validation.strong" = "Sehr gute Übereinstimmung mit der Referenz (r = %.2f, NRMSE = %.1f %%).";
+"validation.high" = "Hohe Korrelation mit der Referenz (r = %.2f, NRMSE = %.1f %%).";
+"validation.shape" = "Der Verlauf folgt der Referenz (r = %.2f). Skalierung und Offset prüfen.";
+"validation.moderate" = "Mäßige Korrelation mit der Referenz (r = %.2f).";
+"validation.weak" = "Geringe Korrelation mit der Referenz (r = %.2f).";
+"validation.steady" = "Der konstante Messwert stimmt mit der Referenz gut überein (NRMSE = %.1f %%).";
+"validation.responded" = "Das Signal hat auf die Aktion reagiert (Änderung gegenüber dem Ausgangswert: %+.2f).";
+"validation.unexpected" = "Die Reaktion auf die Aktion weicht von der Erwartung ab (Änderung: %+.2f).";
+"validation.dynamic" = "Das Signal verändert sich (%d verschiedene Messwerte). Zur Prüfung ein Referenzsignal oder eine gezielte Aktion hinzufügen.";
+"validation.states" = "Die beobachteten Zustände stimmen zu %d %% mit der Wertetabelle überein.";
+"validation.fewStates" = "Nur %d %% der Messwerte entsprechen einem definierten Zustand.";
+"validation.inRange" = "Im erwarteten Bereich (%g bis %g).";
+"validation.outside" = "Die Messwerte (%g bis %g) liegen außerhalb des erwarteten Bereichs (%g bis %g).";
+"validation.unit" = "Die Messwerte sind für die Einheit %@ plausibel.";
+"validation.unitOutside" = "Der gemessene Bereich (%g bis %g) ist für die Einheit %@ unplausibel.";
+"validation.finite" = "Bereich der gültigen Messwerte: %.1f bis %.1f.";
+"kind.actuator" = "Stellgliedtest";
+"kind.routine" = "Routine";
+"kind.coding" = "Codierung";
+"kind.security" = "Sicherheitszugriff";
+"probe.extendedSession" = "erweiterte Diagnosesitzung";
+"probe.securitySeedCheck" = "Seed-Anfrage für den Sicherheitszugriff";
+"probe.codingReadCheck" = "Leseabfrage des Codierdatensatzes";

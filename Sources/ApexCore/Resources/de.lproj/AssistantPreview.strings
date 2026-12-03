@@ -1,0 +1,16 @@
+"title" = "Anfragevorschau";
+"copy" = "Vollständige Anfragevorschau kopieren";
+"contents" = "Inhalt der Anfrage";
+"capture.saved" = "Gespeicherte Erfassung";
+"capture.send" = "Beim Senden wird der Datenstand aktualisiert.";
+"vehicle" = "Fahrzeugdaten";
+"conversation" = "Nachrichten";
+"recipient" = "Empfänger";
+"noModel" = "Modellauswahl ausstehend";
+"vin.on" = "FIN-Freigabe an";
+"vin.off" = "FIN-Freigabe aus";
+"emptyConversation" = "Diese Anfrage enthält keine Nachrichten";
+"unavailable" = "Anfragevorschau nicht verfügbar";
+"role.user" = "Du";
+"role.assistant" = "Assistent";
+"role.system" = "System";

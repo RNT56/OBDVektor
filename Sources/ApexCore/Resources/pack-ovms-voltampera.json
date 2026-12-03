@@ -1,0 +1,356 @@
+{
+ "id": "ovms-voltampera",
+ "name": "Chevrolet Volt / Opel Ampera",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_voltampera (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E0",
+   "name": {
+    "en": "Module 7E0"
+   },
+   "request": "07E0",
+   "response": "07E8",
+   "parameters": [
+    {
+     "id": "raw-002F",
+     "name": {
+      "en": "Fuel Level"
+     },
+     "did": "002F",
+     "text": true
+    },
+    {
+     "id": "raw-000D",
+     "name": {
+      "en": "Vehicle speed"
+     },
+     "did": "000D",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E4",
+   "name": {
+    "en": "Module 7E4"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "obc-current",
+     "name": {
+      "en": "On-board charger current",
+      "de": "Strom Bordladegerät"
+     },
+     "did": "4369",
+     "length": 1,
+     "scale": 0.2,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "obc-voltage",
+     "name": {
+      "en": "On-board charger voltage",
+      "de": "Spannung Bordladegerät"
+     },
+     "did": "4368",
+     "length": 1,
+     "scale": 2,
+     "unit": "V"
+    },
+    {
+     "id": "temperature",
+     "name": {
+      "en": "High-voltage battery temperature",
+      "de": "Hochvolt-Batterietemperatur"
+     },
+     "did": "434F",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "inverter-temp",
+     "name": {
+      "en": "Power electronics temperature",
+      "de": "Temperatur Leistungselektronik"
+     },
+     "did": "1C43",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "soc-display",
+     "name": {
+      "en": "State of charge (displayed)",
+      "de": "Ladezustand (angezeigt)"
+     },
+     "did": "8334",
+     "length": 1,
+     "scale": 0.39215686274509803,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soc-raw",
+     "name": {
+      "en": "State of charge (raw)",
+      "de": "Ladezustand (Rohwert)"
+     },
+     "did": "43AF",
+     "length": 2,
+     "scale": 0.0015259021896696422,
+     "unit": "%",
+     "decimals": 2
+    },
+    {
+     "id": "voltage",
+     "name": {
+      "en": "High-voltage battery voltage",
+      "de": "Hochvolt-Batteriespannung"
+     },
+     "did": "432D",
+     "length": 2,
+     "scale": 0.52,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "range",
+     "name": {
+      "en": "Electric range remaining",
+      "de": "Elektrische Restreichweite"
+     },
+     "did": "41A6",
+     "length": 2,
+     "scale": 0.015625,
+     "unit": "km",
+     "decimals": 0
+    },
+    {
+     "id": "capacity",
+     "name": {
+      "en": "High-voltage battery capacity",
+      "de": "Hochvolt-Batteriekapazität"
+     },
+     "did": "41A3",
+     "length": 2,
+     "scale": 0.1,
+     "unit": "Ah",
+     "decimals": 1
+    },
+    {
+     "id": "ambient",
+     "name": {
+      "en": "Outside temperature",
+      "de": "Außentemperatur"
+     },
+     "did": "801F",
+     "length": 1,
+     "scale": 0.5,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    },
+    {
+     "id": "raw-4531",
+     "name": {
+      "en": "Charger type / supply level"
+     },
+     "did": "4531",
+     "text": true
+    },
+    {
+     "id": "raw-437D",
+     "name": {
+      "en": "AC input, last/current charge"
+     },
+     "did": "437D",
+     "text": true
+    },
+    {
+     "id": "raw-4389",
+     "name": {
+      "en": "lifetime charge energy"
+     },
+     "did": "4389",
+     "text": true
+    },
+    {
+     "id": "raw-439E",
+     "name": {
+      "en": "Battery heater percent"
+     },
+     "did": "439E",
+     "text": true
+    },
+    {
+     "id": "raw-41B6",
+     "name": {
+      "en": "Battery heater power"
+     },
+     "did": "41B6",
+     "text": true
+    },
+    {
+     "id": "raw-45FF",
+     "name": {
+      "en": "High-voltage Battery capacity (2019+)"
+     },
+     "did": "45FF",
+     "text": true
+    },
+    {
+     "id": "raw-801E",
+     "name": {
+      "en": "Outside temperature (raw)"
+     },
+     "did": "801E",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E7",
+   "name": {
+    "en": "Module 7E7"
+   },
+   "request": "07E7",
+   "response": "07EF",
+   "parameters": [
+    {
+     "id": "current",
+     "name": {
+      "en": "High-voltage battery current (positive = discharge)",
+      "de": "Hochvolt-Batteriestrom (positiv = Entladung)"
+     },
+     "did": "40D4",
+     "length": 2,
+     "signed": true,
+     "scale": -0.05,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "section-1",
+     "name": {
+      "en": "Battery section 1 temperature",
+      "de": "Temperatur Batteriesektion 1"
+     },
+     "did": "40D7",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-2",
+     "name": {
+      "en": "Battery section 2 temperature",
+      "de": "Temperatur Batteriesektion 2"
+     },
+     "did": "40D9",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-3",
+     "name": {
+      "en": "Battery section 3 temperature",
+      "de": "Temperatur Batteriesektion 3"
+     },
+     "did": "40DB",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-4",
+     "name": {
+      "en": "Battery section 4 temperature",
+      "de": "Temperatur Batteriesektion 4"
+     },
+     "did": "40DD",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-5",
+     "name": {
+      "en": "Battery section 5 temperature",
+      "de": "Temperatur Batteriesektion 5"
+     },
+     "did": "40DF",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-6",
+     "name": {
+      "en": "Battery section 6 temperature",
+      "de": "Temperatur Batteriesektion 6"
+     },
+     "did": "40E1",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "raw-4181",
+     "name": {
+      "en": "Pid"
+     },
+     "did": "4181",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E2",
+   "name": {
+    "en": "Module 7E2"
+   },
+   "request": "07E2",
+   "response": "07EA",
+   "parameters": [
+    {
+     "id": "temperature",
+     "name": {
+      "en": "Drive unit temperature",
+      "de": "Temperatur Antriebseinheit"
+     },
+     "did": "1940",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    }
+   ]
+  },
+  {
+   "id": "7E1",
+   "name": {
+    "en": "Module 7E1"
+   },
+   "request": "07E1",
+   "response": "07E9",
+   "parameters": [
+    {
+     "id": "raw-2487",
+     "name": {
+      "en": "Distance Traveled on Battery Energy This Drive Cycle"
+     },
+     "did": "2487",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

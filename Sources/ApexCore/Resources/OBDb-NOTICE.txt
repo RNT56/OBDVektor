@@ -1,0 +1,19 @@
+Vehicle signal definitions from the OBDb (https://github.com/OBDb),
+by OBDb contributors, licensed under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/).
+
+Changes made for OBDVektor: each signal set (signalsets/v3/default.json of one
+OBDb repository) was converted into OBDVektor's definition format. Only read
+commands using service 22 or 21 on 11-bit CAN identifiers 0x700-0x7FF were
+kept, and only signals that fit within four adjacent bytes: numbers, bit
+fields and enumerations. Extended addressing, 29-bit identifiers, standard
+OBD-II commands, model-year filters, clamping ranges and null markers were
+left out. Units were abbreviated and two-state units became labels. Scaling
+values were not altered.
+
+The files named pack-obdb-*.json in this bundle are that adaptation and are
+offered under the same licence, CC BY-SA 4.0. The rest of OBDVektor is not
+covered by that licence.
+
+The OBDb maintainers ask anyone shipping a product with OBDb data to get in
+touch first: support@clutch.engineering.

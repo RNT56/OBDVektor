@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*" Name="OBDVektor Portable Prototype" Language="1033" Version="1.0.0"
+           Manufacturer="OBDVektor contributors" UpgradeCode="323E5B30-D78E-4BC6-B6E1-C5224A8EC515">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine"/>
+    <Media Id="1" Cabinet="portable.cab" EmbedCab="yes"/>
+    <Upgrade Id="323E5B30-D78E-4BC6-B6E1-C5224A8EC515">
+      <UpgradeVersion Minimum="0.0.0" IncludeMinimum="yes" Maximum="1.0.0" IncludeMaximum="no" Property="OLDERPRODUCT"/>
+      <UpgradeVersion Minimum="1.0.0" IncludeMinimum="no" OnlyDetect="yes" Property="NEWERPRODUCT"/>
+    </Upgrade>
+    <Condition Message="A newer OBDVektor Portable Prototype version is installed.">Installed OR NOT NEWERPRODUCT</Condition>
+    <Property Id="WEBVIEWMACHINE">
+      <RegistrySearch Id="WebViewMachine" Root="HKLM" Key="Software\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" Name="pv" Type="raw" Win64="no"/>
+    </Property>
+    <Property Id="WEBVIEWUSER">
+      <RegistrySearch Id="WebViewUser" Root="HKCU" Key="Software\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}" Name="pv" Type="raw" Win64="no"/>
+    </Property>
+    <Condition Message="Install the Microsoft Edge WebView2 Runtime, then run this installer again.">Installed OR (WEBVIEWMACHINE AND WEBVIEWMACHINE &lt;&gt; "0.0.0.0") OR (WEBVIEWUSER AND WEBVIEWUSER &lt;&gt; "0.0.0.0")</Condition>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramMenuFolder"/>
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLDIR" Name="OBDVektor Portable Prototype">
+          <Directory Id="DATADIR" Name="data">
+            <Directory Id="LEGALDIR" Name="Legal"/>
+          </Directory>
+        </Directory>
+      </Directory>
+    </Directory>
+    <Feature Id="Diagnostics" Title="OBDVektor Portable Prototype" Level="1"/>
+    <InstallExecuteSequence>
+      <RemoveExistingProducts After="InstallValidate"/>
+    </InstallExecuteSequence>
+  </Product>
+</Wix>

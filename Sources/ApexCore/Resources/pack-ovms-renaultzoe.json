@@ -1,0 +1,244 @@
+{
+ "id": "ovms-renaultzoe",
+ "name": "Renault Zoe (Ph1) / Kangoo Z.E.",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_renaultzoe (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E4",
+   "name": {
+    "en": "Module 7E4"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "odometer",
+     "name": {
+      "en": "Odometer",
+      "de": "Kilometerstand"
+     },
+     "did": "2006",
+     "length": 3,
+     "unit": "km"
+    },
+    {
+     "id": "voltage",
+     "name": {
+      "en": "Battery voltage",
+      "de": "Batteriespannung"
+     },
+     "did": "3203",
+     "length": 2,
+     "scale": 0.5,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "current",
+     "name": {
+      "en": "Battery current",
+      "de": "Batteriestrom"
+     },
+     "did": "3204",
+     "length": 2,
+     "scale": 0.25,
+     "bias": -8192,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "inverter-temp",
+     "name": {
+      "en": "Inverter temperature",
+      "de": "Wechselrichtertemperatur"
+     },
+     "did": "33F6",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "raw-2002",
+     "name": {
+      "en": "SOC"
+     },
+     "did": "2002",
+     "text": true
+    },
+    {
+     "id": "raw-3028",
+     "name": {
+      "en": "12Battery Current"
+     },
+     "did": "3028",
+     "text": true
+    },
+    {
+     "id": "raw-320C",
+     "name": {
+      "en": "Available discharge Energy"
+     },
+     "did": "320C",
+     "text": true
+    },
+    {
+     "id": "raw-3332",
+     "name": {
+      "en": "Inverter Off: 1; Inverter On: 2"
+     },
+     "did": "3332",
+     "text": true
+    },
+    {
+     "id": "raw-2005",
+     "name": {
+      "en": "12Battery Voltage"
+     },
+     "did": "2005",
+     "text": true
+    },
+    {
+     "id": "raw-3206",
+     "name": {
+      "en": "Battery SOH"
+     },
+     "did": "3206",
+     "text": true
+    },
+    {
+     "id": "raw-33DC",
+     "name": {
+      "en": "Consumed Domnestic Engergy"
+     },
+     "did": "33DC",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "75A",
+   "name": {
+    "en": "Module 75A"
+   },
+   "request": "075A",
+   "response": "077E",
+   "parameters": [
+    {
+     "id": "raw-3018",
+     "name": {
+      "en": "DCDC Temp"
+     },
+     "did": "3018",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "792",
+   "name": {
+    "en": "Module 792"
+   },
+   "request": "0792",
+   "response": "0793",
+   "parameters": [
+    {
+     "id": "raw-504A",
+     "name": {
+      "en": "Mains active Power consumed"
+     },
+     "did": "504A",
+     "text": true
+    },
+    {
+     "id": "raw-5063",
+     "name": {
+      "en": "Charging State"
+     },
+     "did": "5063",
+     "text": true
+    },
+    {
+     "id": "raw-5062",
+     "name": {
+      "en": "Ground Resistance"
+     },
+     "did": "5062",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "79B",
+   "name": {
+    "en": "Module 79B"
+   },
+   "request": "079B",
+   "response": "07BB",
+   "parameters": [
+    {
+     "id": "raw-04",
+     "name": {
+      "en": "Temp Bat Module 1"
+     },
+     "did": "04",
+     "text": true
+    },
+    {
+     "id": "raw-41",
+     "name": {
+      "en": "Cell Bat Module 1-62"
+     },
+     "did": "41",
+     "text": true
+    },
+    {
+     "id": "raw-42",
+     "name": {
+      "en": "Cell Bat Module 63-96"
+     },
+     "did": "42",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "79C",
+   "name": {
+    "en": "Module 79C"
+   },
+   "request": "079C",
+   "response": "07BC",
+   "parameters": [
+    {
+     "id": "raw-04",
+     "name": {
+      "en": "Braking Pedal"
+     },
+     "did": "04",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "742",
+   "name": {
+    "en": "Module 742"
+   },
+   "request": "0742",
+   "response": "0762",
+   "parameters": [
+    {
+     "id": "raw-012D",
+     "name": {
+      "en": "Motor temperature (nope)"
+     },
+     "did": "012D",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

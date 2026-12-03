@@ -1,0 +1,286 @@
+{
+ "id": "gm-bolt-ev",
+ "name": "Chevrolet Bolt EV / Opel Ampera-e",
+ "version": 1,
+ "verified": false,
+ "source": "Record numbers and scaling from the Open Vehicle Monitoring System Bolt EV module (MIT licence). Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "hpcm",
+   "name": {
+    "en": "Hybrid powertrain control",
+    "de": "Hybrid-Antriebssteuerung"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "voltage",
+     "name": {
+      "en": "High-voltage battery voltage",
+      "de": "Hochvolt-Batteriespannung"
+     },
+     "did": "432D",
+     "length": 2,
+     "scale": 0.52,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "temperature",
+     "name": {
+      "en": "High-voltage battery temperature",
+      "de": "Hochvolt-Batterietemperatur"
+     },
+     "did": "434F",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "inverter-temp",
+     "name": {
+      "en": "Power electronics temperature",
+      "de": "Temperatur Leistungselektronik"
+     },
+     "did": "1C43",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "soc",
+     "name": {
+      "en": "State of charge",
+      "de": "Ladezustand"
+     },
+     "did": "8334",
+     "length": 1,
+     "scale": 0.3939393939393939,
+     "unit": "%",
+     "decimals": 0
+    },
+    {
+     "id": "obc-voltage",
+     "name": {
+      "en": "On-board charger voltage",
+      "de": "Spannung Bordladegerät"
+     },
+     "did": "4368",
+     "length": 1,
+     "scale": 2,
+     "unit": "V"
+    },
+    {
+     "id": "obc-current",
+     "name": {
+      "en": "On-board charger current",
+      "de": "Strom Bordladegerät"
+     },
+     "did": "4369",
+     "length": 1,
+     "scale": 0.2,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "dc-current",
+     "name": {
+      "en": "DC fast charge current",
+      "de": "Strom DC-Schnellladung"
+     },
+     "did": "4424",
+     "length": 2,
+     "scale": 0.0078125,
+     "bias": -256,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "raw-4531",
+     "name": {
+      "en": "Charging Level (0,1,2,3)"
+     },
+     "did": "4531",
+     "text": true
+    },
+    {
+     "id": "raw-801F",
+     "name": {
+      "en": "Outside temperature (filtered)"
+     },
+     "did": "801F",
+     "text": true
+    },
+    {
+     "id": "raw-801E",
+     "name": {
+      "en": "Outside temperature (raw)"
+     },
+     "did": "801E",
+     "text": true
+    },
+    {
+     "id": "raw-45F9",
+     "name": {
+      "en": "Capacity"
+     },
+     "did": "45F9",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "tcm",
+   "name": {
+    "en": "Drive unit",
+    "de": "Antriebseinheit"
+   },
+   "request": "07E2",
+   "response": "07EA",
+   "parameters": [
+    {
+     "id": "temperature",
+     "name": {
+      "en": "Drive unit temperature",
+      "de": "Temperatur Antriebseinheit"
+     },
+     "did": "1940",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    }
+   ]
+  },
+  {
+   "id": "bms",
+   "name": {
+    "en": "Battery energy control",
+    "de": "Batterie-Energiemanagement"
+   },
+   "request": "07E7",
+   "response": "07EF",
+   "parameters": [
+    {
+     "id": "section-1",
+     "name": {
+      "en": "Battery section 1 temperature",
+      "de": "Temperatur Batteriesektion 1"
+     },
+     "did": "40D7",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-2",
+     "name": {
+      "en": "Battery section 2 temperature",
+      "de": "Temperatur Batteriesektion 2"
+     },
+     "did": "40D9",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-3",
+     "name": {
+      "en": "Battery section 3 temperature",
+      "de": "Temperatur Batteriesektion 3"
+     },
+     "did": "40DB",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-4",
+     "name": {
+      "en": "Battery section 4 temperature",
+      "de": "Temperatur Batteriesektion 4"
+     },
+     "did": "40DD",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-5",
+     "name": {
+      "en": "Battery section 5 temperature",
+      "de": "Temperatur Batteriesektion 5"
+     },
+     "did": "40DF",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "section-6",
+     "name": {
+      "en": "Battery section 6 temperature",
+      "de": "Temperatur Batteriesektion 6"
+     },
+     "did": "40E1",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "raw-4181",
+     "name": {
+      "en": "Cell"
+     },
+     "did": "4181",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E0",
+   "name": {
+    "en": "Module 7E0"
+   },
+   "request": "07E0",
+   "response": "07E8",
+   "parameters": [
+    {
+     "id": "raw-002F",
+     "name": {
+      "en": "Fuel Level"
+     },
+     "did": "002F",
+     "text": true
+    },
+    {
+     "id": "raw-000D",
+     "name": {
+      "en": "Vehicle speed"
+     },
+     "did": "000D",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E1",
+   "name": {
+    "en": "Module 7E1"
+   },
+   "request": "07E1",
+   "response": "07E9",
+   "parameters": [
+    {
+     "id": "raw-2487",
+     "name": {
+      "en": "Distance Traveled on Battery Energy This Drive Cycle"
+     },
+     "did": "2487",
+     "text": true
+    }
+   ]
+  }
+ ],
+ "vehicleSpecific": true
+}

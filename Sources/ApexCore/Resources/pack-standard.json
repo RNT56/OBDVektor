@@ -1,0 +1,24 @@
+{
+  "id": "iso-standard",
+  "name": "ISO 14229 / ISO 27145 standard records",
+  "version": 1,
+  "verified": false,
+  "source": "Record numbers and scaling from ISO 14229-1 and ISO 27145-2 (OBD PIDs mirrored at F400 + PID, SAE J1979 scaling). A module answers only the records it implements.",
+  "modules": [
+    {
+      "id": "any",
+      "name": { "en": "Any module", "de": "Jedes Steuergerät" },
+      "parameters": [
+        { "id": "session", "name": { "en": "Active diagnostic session", "de": "Aktive Diagnosesitzung" }, "did": "F186", "length": 1 },
+        { "id": "load", "name": { "en": "Calculated load", "de": "Berechnete Last" }, "did": "F404", "length": 1, "scale": 0.392156862745098, "unit": "%", "decimals": 1 },
+        { "id": "coolant", "name": { "en": "Coolant temperature", "de": "Kühlmitteltemperatur" }, "did": "F405", "length": 1, "bias": -40, "unit": "°C" },
+        { "id": "rpm", "name": { "en": "Engine speed", "de": "Motordrehzahl" }, "did": "F40C", "length": 2, "scale": 0.25, "unit": "rpm" },
+        { "id": "speed", "name": { "en": "Vehicle speed", "de": "Fahrzeuggeschwindigkeit" }, "did": "F40D", "length": 1, "unit": "km/h" },
+        { "id": "intake", "name": { "en": "Intake air temperature", "de": "Ansauglufttemperatur" }, "did": "F40F", "length": 1, "bias": -40, "unit": "°C" },
+        { "id": "throttle", "name": { "en": "Throttle position", "de": "Drosselklappenstellung" }, "did": "F411", "length": 1, "scale": 0.392156862745098, "unit": "%", "decimals": 1 },
+        { "id": "voltage", "name": { "en": "Control module voltage", "de": "Steuergerätespannung" }, "did": "F442", "length": 2, "scale": 0.001, "unit": "V", "decimals": 2 },
+        { "id": "ambient", "name": { "en": "Ambient air temperature", "de": "Umgebungstemperatur" }, "did": "F446", "length": 1, "bias": -40, "unit": "°C" }
+      ]
+    }
+  ]
+}

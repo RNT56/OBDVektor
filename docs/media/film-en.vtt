@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:04.880
+Live vehicle measurements and repair evidence
+in one native Mac workbench.
+
+00:00:05.100 --> 00:00:09.880
+Connect over USB, Bluetooth or Wi-Fi.
+Supported CAN and DoIP interfaces also work.
+
+00:00:10.100 --> 00:00:13.880
+See vehicle identity, instrument history,
+bus activity and diagnostic status together.
+
+00:00:14.100 --> 00:00:19.880
+Focus reconnects to a saved adapter.
+Read four instruments from across the workshop.
+
+00:00:20.100 --> 00:00:24.880
+Tap a reading to expand its trend,
+range and change between samples.
+
+00:00:25.100 --> 00:00:29.880
+The bench can cycle every 12 seconds.
+A connected display stays awake.
+
+00:00:30.100 --> 00:00:34.880
+Compare up to four signals at a shared instant.
+Pick an ECU and pin a sample.
+
+00:00:35.100 --> 00:00:38.880
+Inspect raw bytes and build a decoder
+for a parameter the vehicle advertises.
+
+00:00:39.100 --> 00:00:43.880
+Map the modules that replied.
+Compare scans before and after the repair.
+
+00:00:44.100 --> 00:00:48.880
+Inspect fault status, emissions readiness,
+freeze frames and supported monitor tests.
+
+00:00:49.100 --> 00:00:52.880
+Look up 9,533 fault codes offline
+in English or German.
+
+00:00:53.100 --> 00:00:57.880
+Keep a baseline, later visits and notes together.
+Explore 19 guided repair paths.
+
+00:00:58.100 --> 00:01:01.880
+The report flags a permanent P0171 and
+a second ECU that could not be rechecked.
+
+00:01:02.100 --> 00:01:06.880
+Browse 56,089 factory configurations offline,
+with 382 model-family photographs.
+
+00:01:07.100 --> 00:01:11.880
+Decode a VIN, inspect variants
+and compare their factory specifications.
+
+00:01:12.100 --> 00:01:15.880
+Road measurements from Ann Arbor, Michigan.
+University of Michigan Vehicle Energy Dataset.
+
+00:01:16.100 --> 00:01:19.880
+At 01:15.400 the car reached 47 km/h at 2,601 rpm.
+Step through samples or export a CSV.
+
+00:01:20.100 --> 00:01:23.880
+Build a vehicle profile. The 557 bundled
+definition packs contain reads.
+
+00:01:24.100 --> 00:01:28.880
+Compatible definitions enable service, coding
+and TPMS relearn. Writes need confirmation.
+
+00:01:29.100 --> 00:01:32.880
+Inspect a scope capture and use two cursors
+to measure the waveform.
+
+00:01:33.100 --> 00:01:36.880
+Read J1939 engine data and faults,
+or scan supported older vehicle networks.
+
+00:01:37.100 --> 00:01:41.880
+Choose a chat provider and review
+the evidence before sending.
+
+00:01:42.100 --> 00:01:45.880
+Share a read-only LAN view or an expiring
+diagnostic snapshot for local MCP tools.
+
+00:01:46.100 --> 00:01:51.880
+OBDVektor for Mac. Open source, in English
+and German. Try the included drive.
+

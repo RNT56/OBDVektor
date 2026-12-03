@@ -1,0 +1,278 @@
+{
+ "id": "ovms-smarted",
+ "name": "Smart Fortwo ED (451)",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_smarted (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E7",
+   "name": {
+    "en": "Module 7E7"
+   },
+   "request": "07E7",
+   "response": "07EF",
+   "parameters": [
+    {
+     "id": "raw-F190",
+     "name": {
+      "en": "rqBattVIN"
+     },
+     "did": "F190",
+     "text": true
+    },
+    {
+     "id": "raw-0208",
+     "name": {
+      "en": "rqBattVolts"
+     },
+     "did": "0208",
+     "text": true
+    },
+    {
+     "id": "raw-0310",
+     "name": {
+      "en": "rqBattCapacity"
+     },
+     "did": "0310",
+     "text": true
+    },
+    {
+     "id": "raw-0203",
+     "name": {
+      "en": "rqBattAmps"
+     },
+     "did": "0203",
+     "text": true
+    },
+    {
+     "id": "raw-0207",
+     "name": {
+      "en": "rqBattADCref"
+     },
+     "did": "0207",
+     "text": true
+    },
+    {
+     "id": "raw-0304",
+     "name": {
+      "en": "rqBattDate"
+     },
+     "did": "0304",
+     "text": true
+    },
+    {
+     "id": "raw-F18C",
+     "name": {
+      "en": "rqBattProdDate"
+     },
+     "did": "F18C",
+     "text": true
+    },
+    {
+     "id": "raw-F150",
+     "name": {
+      "en": "rqBattHWrev"
+     },
+     "did": "F150",
+     "text": true
+    },
+    {
+     "id": "raw-F151",
+     "name": {
+      "en": "rqBattSWrev"
+     },
+     "did": "F151",
+     "text": true
+    },
+    {
+     "id": "raw-0201",
+     "name": {
+      "en": "rqBattTemperatures"
+     },
+     "did": "0201",
+     "text": true
+    },
+    {
+     "id": "raw-0202",
+     "name": {
+      "en": "rqBattModuleTemperatures"
+     },
+     "did": "0202",
+     "text": true
+    },
+    {
+     "id": "raw-030B",
+     "name": {
+      "en": "rqBattHVContactorCyclesLeft"
+     },
+     "did": "030B",
+     "text": true
+    },
+    {
+     "id": "raw-030C",
+     "name": {
+      "en": "rqBattHVContactorMax"
+     },
+     "did": "030C",
+     "text": true
+    },
+    {
+     "id": "raw-D000",
+     "name": {
+      "en": "rqBattHVContactorState"
+     },
+     "did": "D000",
+     "text": true
+    },
+    {
+     "id": "raw-0204",
+     "name": {
+      "en": "rqBattHVstatus"
+     },
+     "did": "0204",
+     "text": true
+    },
+    {
+     "id": "raw-0209",
+     "name": {
+      "en": "rqBattIsolation"
+     },
+     "did": "0209",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E5",
+   "name": {
+    "en": "Module 7E5"
+   },
+   "request": "07E5",
+   "response": "07ED",
+   "parameters": [
+    {
+     "id": "raw-1001",
+     "name": {
+      "en": "Variant coding"
+     },
+     "did": "1001",
+     "text": true
+    },
+    {
+     "id": "raw-2047",
+     "name": {
+      "en": "rqCoolingTemp"
+     },
+     "did": "2047",
+     "text": true
+    },
+    {
+     "id": "raw-230A",
+     "name": {
+      "en": "rqCoolingPumpTemp"
+     },
+     "did": "230A",
+     "text": true
+    },
+    {
+     "id": "raw-2308",
+     "name": {
+      "en": "rqCoolingPumpLV"
+     },
+     "did": "2308",
+     "text": true
+    },
+    {
+     "id": "raw-2309",
+     "name": {
+      "en": "rqCoolingPumpAmps"
+     },
+     "did": "2309",
+     "text": true
+    },
+    {
+     "id": "raw-D032",
+     "name": {
+      "en": "rqCoolingPumpRPM"
+     },
+     "did": "D032",
+     "text": true
+    },
+    {
+     "id": "raw-6309",
+     "name": {
+      "en": "rqCoolingPumpOTR"
+     },
+     "did": "6309",
+     "text": true
+    },
+    {
+     "id": "raw-D041",
+     "name": {
+      "en": "rqCoolingFanRPM"
+     },
+     "did": "D041",
+     "text": true
+    },
+    {
+     "id": "raw-630A",
+     "name": {
+      "en": "rqCoolingFanOTR"
+     },
+     "did": "630A",
+     "text": true
+    },
+    {
+     "id": "raw-6321",
+     "name": {
+      "en": "rqBatteryHeaterOTR"
+     },
+     "did": "6321",
+     "text": true
+    },
+    {
+     "id": "raw-D302",
+     "name": {
+      "en": "rqBatteryHeaterON"
+     },
+     "did": "D302",
+     "text": true
+    },
+    {
+     "id": "raw-6303",
+     "name": {
+      "en": "rqVacuumPumpOTR"
+     },
+     "did": "6303",
+     "text": true
+    },
+    {
+     "id": "raw-2041",
+     "name": {
+      "en": "rqVacuumPumpPress1"
+     },
+     "did": "2041",
+     "text": true
+    },
+    {
+     "id": "raw-2043",
+     "name": {
+      "en": "rqVacuumPumpPress2"
+     },
+     "did": "2043",
+     "text": true
+    },
+    {
+     "id": "raw-6308",
+     "name": {
+      "en": "DT_Batterie_Alterszustand"
+     },
+     "did": "6308",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

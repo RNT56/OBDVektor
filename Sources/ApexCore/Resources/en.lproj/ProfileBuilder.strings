@@ -1,0 +1,210 @@
+"page.title" = "Profile Builder";
+"page.subtitle" = "Fingerprint modules, discover live UDS records, and validate definitions against the vehicle.";
+"nav.title" = "Profile builder";
+
+"banner.new.title" = "New vehicle: %d modules, %d with definitions.";
+"banner.new.subtitle" = "Build a fingerprint-scoped profile by discovering live records and validating them against this car.";
+"banner.new.action" = "Build profile?";
+"banner.matched.title" = "Profile active: %@";
+"banner.matched.subtitle" = "%d modules matched with verified part numbers and software versions.";
+"banner.matched.action" = "Open profile";
+"banner.mismatch.title" = "Software version changed — saved profile held back";
+"banner.mismatch.subtitle" = "Profile “%@” does not match the current firmware on %@. Rebuild or update to avoid wrong decodings.";
+"banner.mismatch.action" = "Rebuild profile";
+"banner.dismiss" = "Dismiss banner";
+
+"header.scan" = "Scan modules";
+"header.aiAnalyze" = "AI analyze";
+"header.save" = "Save profile";
+"header.saved" = "Saved";
+"header.fingerprint" = "Fingerprint";
+"header.noFingerprint" = "No fingerprint yet";
+"saved.banner" = "Saved fingerprint-scoped profile “%@”.";
+
+"rail.modules" = "Control modules";
+"rail.savedProfiles" = "Saved profiles";
+"rail.noProfiles" = "No fingerprint-scoped profiles saved yet.";
+"rail.moduleStats" = "%d defined · %d discovered";
+"rail.changingBadge" = "%d live";
+"rail.pendingBadge" = "%d pending";
+"rail.partLabel" = "PN %@";
+"rail.swLabel" = "SW %@";
+
+"tab.candidates" = "Candidates";
+"tab.records" = "Discovered records";
+"tab.writes" = "Write & probes";
+
+"sweep.quick" = "Quick sweep";
+"sweep.deep" = "Background sweep";
+"sweep.correlate" = "Auto-correlate";
+"sweep.stop" = "Stop";
+"sweep.progress" = "Sweeping %@ · %d / %d records · %d responded";
+"sweep.backgroundHint" = "Background sweep runs gently at read tier without interrupting safety policy.";
+"sweep.empty.title" = "No records discovered on this module yet";
+"sweep.empty.detail" = "Run a prioritised read-only sweep to find responding 0x22 / 0x21 records and track which bytes change over time.";
+
+"filter.all" = "All";
+"filter.validated" = "Validated";
+"filter.pending" = "Pending";
+"filter.accepted" = "Accepted";
+"filter.writes" = "Writes";
+
+"trust.hypothesis" = "Hypothesis";
+"trust.answered" = "Answered";
+"trust.validated" = "Validated";
+"trust.confirmed" = "Confirmed";
+
+"decision.pending" = "Pending";
+"decision.accepted" = "Accepted";
+"decision.rejected" = "Rejected";
+
+"origin.ai" = "AI draft";
+"origin.mcp" = "MCP agent";
+"origin.auto" = "Auto-matched";
+"origin.user" = "Manual";
+"origin.profile" = "Profile";
+
+"candidate.accept" = "Accept";
+"candidate.acceptConfirm" = "Accept & confirm";
+"candidate.reject" = "Reject";
+"candidate.edit" = "Edit decoder";
+"candidate.reset" = "Reset";
+"candidate.confidence" = "Confidence";
+"candidate.empty.title" = "No candidate definitions yet";
+"candidate.empty.detail" = "Run a quick sweep and auto-correlate OBD mirrors, draft from a discovered record, or ask the AI analyst to propose definitions.";
+"candidate.selectPrompt" = "Select a candidate to inspect its overlay plot, validation score, and decoder.";
+"candidate.rawOnlyNotice" = "Below validation threshold — stays raw until validated or confirmed by you.";
+"candidate.writeNotice" = "Write definition — requires explicit confirmation and matching vehicle access tier before execution.";
+"candidate.citedSource" = "Cited source";
+"candidate.unsourcedWarning" = "Unsourced write hypothesis — admitted only because experimental write discovery is enabled.";
+
+"validator.title" = "Validation scorecard";
+"validator.correlation" = "Reference r";
+"validator.nrmse" = "Norm. error";
+"validator.range" = "Observed range";
+"validator.stimulusDelta" = "Stimulus Δ";
+"validator.plausible" = "Plausible";
+"validator.implausible" = "Out of range";
+"validator.evidence" = "Evidence & checks";
+
+"plot.title" = "Candidate vs. reference overlay";
+"plot.candidate" = "Candidate";
+"plot.reference" = "Reference";
+"plot.stimulusWindow" = "Stimulus window";
+"plot.empty" = "Collect live or stimulus samples to render the validation overlay.";
+
+"editor.title" = "Decoder parameters";
+"editor.nameEn" = "Label (EN)";
+"editor.nameDe" = "Label (DE)";
+"editor.did" = "DID (hex)";
+"editor.offset" = "Byte offset";
+"editor.length" = "Byte length";
+"editor.endian" = "Byte order";
+"editor.bigEndian" = "Big-endian";
+"editor.littleEndian" = "Little-endian";
+"editor.bitfield" = "Bitfield";
+"editor.bitOffset" = "Bit offset";
+"editor.bitLength" = "Bit length";
+"editor.signed" = "Signed (two's complement)";
+"editor.scale" = "Scale";
+"editor.bias" = "Bias";
+"editor.unit" = "Unit";
+"editor.decimals" = "Decimals";
+"editor.enums" = "Enumerations (key=label, comma-separated)";
+"editor.reference" = "Reference signal";
+"editor.referenceNone" = "None";
+"editor.apply" = "Apply & re-validate";
+
+"record.bytes" = "%d B";
+"record.samples" = "%d samples";
+"record.changing" = "Dynamic";
+"record.static" = "Static";
+"record.draft" = "Draft";
+"record.stimulus" = "Stimulus";
+
+"stimulus.title" = "Stimulus request";
+"stimulus.start" = "Start capture";
+"stimulus.startDemo" = "Run simulated capture";
+"stimulus.cancel" = "Cancel";
+"stimulus.phase.pending" = "Ready when you are";
+"stimulus.phase.baseline" = "Recording baseline…";
+"stimulus.phase.active" = "Perform action now · %d s left";
+"stimulus.phase.post" = "Recording return to baseline…";
+"stimulus.quickBar" = "Quick stimulus";
+"stimulus.preset.rpm" = "Hold 2500 rpm";
+"stimulus.preset.brake" = "Press the brake";
+"stimulus.preset.headlights" = "Switch on headlights";
+"stimulus.custom" = "Custom…";
+"stimulus.customPrompt" = "Stimulus instruction";
+"stimulus.customDirection" = "Expected reaction";
+"stimulus.dir.increase" = "Increase";
+"stimulus.dir.decrease" = "Decrease";
+"stimulus.dir.toggle" = "Toggle";
+"stimulus.dir.change" = "Any change";
+"stimulus.queue" = "Queue stimulus";
+
+"writes.title" = "Write-side definitions & experimental probes";
+"writes.aiDraftStatus" = "AI write drafts";
+"writes.experimentalStatus" = "Experimental write discovery";
+"writes.enabled" = "Enabled";
+"writes.disabled" = "Off (default)";
+"writes.openSettings" = "Configure in Settings";
+"writes.disclaimerBox" = "Actuator tests, routines, coding, and security access modify module state. Probing write capabilities without OEM documentation can trigger hardware movement, set faults, or increment security lockout counters. OBDVektor keeps this off by default; enable it with disclaimer in Settings if you explicitly opt in.";
+"writes.probeSection" = "Bounded capability probes";
+"writes.probe.extended" = "Check extended session (10 03)";
+"writes.probe.coding" = "Check coding record readable (22 0600)";
+"writes.probe.seed" = "Check security seed level 01 (27 01)";
+"writes.probe.confirmTitle" = "Run experimental write-capability probe on %@?";
+"writes.probe.confirmMessage" = "This sends a bounded diagnostic probe (%@) to %@ under your explicit experimental discovery opt-in. Never run while driving. Every probe above read tier is recorded in the immutable action log.";
+"writes.probe.confirmRun" = "Run probe";
+"writes.probe.supported" = "Supported";
+"writes.probe.refused" = "Refused (0x%02X)";
+"writes.probe.results" = "Probe history";
+
+"save.sheet.title" = "Save vehicle profile";
+"save.sheet.name" = "Profile name";
+"save.sheet.detail" = "Saves %d accepted definitions as standard JSON scoped strictly to fingerprint %@. It will never load on a different software version.";
+"save.sheet.confirm" = "Save profile";
+
+"empty.connect.title" = "Connect a vehicle to build a profile";
+"empty.connect.detail" = "Connect an OBD-II, CAN or DoIP interface to identify vehicle modules.";
+"empty.scan.title" = "Fingerprint your vehicle's control modules";
+"empty.scan.detail" = "Run a read-only module scan to capture VIN make prefix, part numbers, hardware and software versions for every responding control unit.";
+
+"error.aiWriteDisabled" = "AI write-side drafts are switched off. Enable “Allow AI write drafts” under Settings → General → Vehicle access.";
+"error.aiWriteUncited" = "This AI write draft has no cited source. Provide a cited source, or opt into “Experimental write discovery” with disclaimer in Settings.";
+
+"validation.noResponse" = "No positive response recorded on this vehicle.";
+"validation.unanswered" = "Module has not answered this record yet.";
+"validation.length" = "Record length %d B is shorter than required %d B.";
+"validation.short" = "Payload too short (%d bytes vs %d required).";
+"validation.ascii" = "Printable ASCII payload";
+"validation.nonPrintable" = "Non-printable bytes";
+"validation.text" = "Answered with printable text (%@).";
+"validation.notASCII" = "Answered, but bytes are not printable ASCII.";
+"validation.invalid" = "Failed to decode finite values.";
+"validation.noValues" = "Decoder returned no finite numeric values.";
+"validation.positive" = "Module answered positively (%d samples, %d bytes).";
+"validation.strong" = "Strong reference match (r = %.2f, NRMSE = %.1f%%).";
+"validation.high" = "High correlation with reference (r = %.2f, NRMSE = %.1f%%).";
+"validation.shape" = "Tracks reference shape (r = %.2f); check scale/bias.";
+"validation.moderate" = "Moderate correlation with reference (r = %.2f).";
+"validation.weak" = "Weak correlation with reference (r = %.2f).";
+"validation.steady" = "Steady value agrees closely with reference (NRMSE = %.1f%%).";
+"validation.responded" = "Responded to stimulus (%+.2f delta from baseline).";
+"validation.unexpected" = "Did not match expected stimulus reaction (%+.2f delta).";
+"validation.dynamic" = "Signal varies dynamically (%d distinct readings). Add a reference or stimulus to validate.";
+"validation.states" = "Observed states match the enumeration table (%d%%).";
+"validation.fewStates" = "Only %d%% of samples match defined enum states.";
+"validation.inRange" = "Within expected range (%g…%g).";
+"validation.outside" = "Observed %g…%g outside %g…%g.";
+"validation.unit" = "Values plausible for %@.";
+"validation.unitOutside" = "Observed %g…%g implausible for %@.";
+"validation.finite" = "Finite numeric range (%.1f…%.1f).";
+"kind.actuator" = "Actuator test";
+"kind.routine" = "Routine";
+"kind.coding" = "Coding";
+"kind.security" = "Security access";
+"probe.extendedSession" = "extended diagnostic session";
+"probe.securitySeedCheck" = "security seed request";
+"probe.codingReadCheck" = "coding record read";

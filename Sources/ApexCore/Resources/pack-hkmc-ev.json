@@ -1,0 +1,405 @@
+{
+ "id": "hkmc-ev",
+ "name": "Hyundai Kona Electric / Kia e-Niro (64 kWh platform)",
+ "version": 1,
+ "verified": false,
+ "source": "Battery management records 0101 and 0105 with offsets and scaling from the Open Vehicle Monitoring System Kia Niro EV module (MIT licence), cross-checked against the JejuSoul/OBD-PIDs-for-HKMC-EVs community lists. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "bms",
+   "name": {
+    "en": "Battery management",
+    "de": "Batteriemanagement"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "soc-bms",
+     "name": {
+      "en": "State of charge (BMS)",
+      "de": "Ladezustand (BMS)"
+     },
+     "did": "0101",
+     "offset": 4,
+     "length": 1,
+     "scale": 0.5,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "current",
+     "name": {
+      "en": "Battery current",
+      "de": "Batteriestrom"
+     },
+     "did": "0101",
+     "offset": 10,
+     "length": 2,
+     "signed": true,
+     "scale": 0.1,
+     "unit": "A",
+     "decimals": 1
+    },
+    {
+     "id": "voltage",
+     "name": {
+      "en": "Battery voltage",
+      "de": "Batteriespannung"
+     },
+     "did": "0101",
+     "offset": 12,
+     "length": 2,
+     "scale": 0.1,
+     "unit": "V",
+     "decimals": 1
+    },
+    {
+     "id": "temp-max",
+     "name": {
+      "en": "Highest battery temperature",
+      "de": "Höchste Batterietemperatur"
+     },
+     "did": "0101",
+     "offset": 14,
+     "length": 1,
+     "signed": true,
+     "unit": "°C"
+    },
+    {
+     "id": "temp-min",
+     "name": {
+      "en": "Lowest battery temperature",
+      "de": "Niedrigste Batterietemperatur"
+     },
+     "did": "0101",
+     "offset": 15,
+     "length": 1,
+     "signed": true,
+     "unit": "°C"
+    },
+    {
+     "id": "inlet",
+     "name": {
+      "en": "Battery inlet temperature",
+      "de": "Batterie-Einlasstemperatur"
+     },
+     "did": "0101",
+     "offset": 22,
+     "length": 1,
+     "signed": true,
+     "unit": "°C"
+    },
+    {
+     "id": "cell-max",
+     "name": {
+      "en": "Highest cell voltage",
+      "de": "Höchste Zellspannung"
+     },
+     "did": "0101",
+     "offset": 23,
+     "length": 1,
+     "scale": 0.02,
+     "unit": "V",
+     "decimals": 2
+    },
+    {
+     "id": "cell-min",
+     "name": {
+      "en": "Lowest cell voltage",
+      "de": "Niedrigste Zellspannung"
+     },
+     "did": "0101",
+     "offset": 25,
+     "length": 1,
+     "scale": 0.02,
+     "unit": "V",
+     "decimals": 2
+    },
+    {
+     "id": "soh",
+     "name": {
+      "en": "State of health",
+      "de": "Batteriegesundheit"
+     },
+     "did": "0105",
+     "offset": 25,
+     "length": 2,
+     "scale": 0.1,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soc-display",
+     "name": {
+      "en": "State of charge (displayed)",
+      "de": "Ladezustand (angezeigt)"
+     },
+     "did": "0105",
+     "offset": 31,
+     "length": 1,
+     "scale": 0.5,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "raw-0102",
+     "name": {
+      "en": "BMC Diag page 02"
+     },
+     "did": "0102",
+     "text": true
+    },
+    {
+     "id": "raw-0103",
+     "name": {
+      "en": "BMC Diag page 03"
+     },
+     "did": "0103",
+     "text": true
+    },
+    {
+     "id": "raw-0104",
+     "name": {
+      "en": "BMC Diag page 04"
+     },
+     "did": "0104",
+     "text": true
+    },
+    {
+     "id": "raw-0106",
+     "name": {
+      "en": "BMC Diag page 06"
+     },
+     "did": "0106",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7A0",
+   "name": {
+    "en": "Module 7A0"
+   },
+   "request": "07A0",
+   "response": "07A8",
+   "parameters": [
+    {
+     "id": "raw-B00C",
+     "name": {
+      "en": "BCM Heated handle"
+     },
+     "did": "B00C",
+     "text": true
+    },
+    {
+     "id": "raw-B00E",
+     "name": {
+      "en": "BCM Chargeport ++"
+     },
+     "did": "B00E",
+     "text": true
+    },
+    {
+     "id": "raw-C002",
+     "name": {
+      "en": "TMPS - ID's"
+     },
+     "did": "C002",
+     "text": true
+    },
+    {
+     "id": "raw-C00B",
+     "name": {
+      "en": "TMPS - Pressure and Temp"
+     },
+     "did": "C00B",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "770",
+   "name": {
+    "en": "Module 770"
+   },
+   "request": "0770",
+   "response": "0778",
+   "parameters": [
+    {
+     "id": "raw-BC03",
+     "name": {
+      "en": "IGMP Door status + IGN1 & IGN2 - Detects when car is turned on"
+     },
+     "did": "BC03",
+     "text": true
+    },
+    {
+     "id": "raw-BC04",
+     "name": {
+      "en": "IGMP Door status"
+     },
+     "did": "BC04",
+     "text": true
+    },
+    {
+     "id": "raw-BC07",
+     "name": {
+      "en": "IGMP Rear/mirror defogger"
+     },
+     "did": "BC07",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7B3",
+   "name": {
+    "en": "Module 7B3"
+   },
+   "request": "07B3",
+   "response": "07BB",
+   "parameters": [
+    {
+     "id": "raw-0100",
+     "name": {
+      "en": "AirCon"
+     },
+     "did": "0100",
+     "text": true
+    },
+    {
+     "id": "raw-0102",
+     "name": {
+      "en": "AirCon - No usable values found yet"
+     },
+     "did": "0102",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7C6",
+   "name": {
+    "en": "Module 7C6"
+   },
+   "request": "07C6",
+   "response": "07CE",
+   "parameters": [
+    {
+     "id": "raw-A020",
+     "name": {
+      "en": "Cluster. ODO"
+     },
+     "did": "A020",
+     "text": true
+    },
+    {
+     "id": "raw-B002",
+     "name": {
+      "en": "Cluster. ODO · B002"
+     },
+     "did": "B002",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7D1",
+   "name": {
+    "en": "Module 7D1"
+   },
+   "request": "07D1",
+   "response": "07D9",
+   "parameters": [
+    {
+     "id": "raw-C101",
+     "name": {
+      "en": "ABS/ESP - Emergency lights"
+     },
+     "did": "C101",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E5",
+   "name": {
+    "en": "Module 7E5"
+   },
+   "request": "07E5",
+   "response": "07ED",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "OBC - On board charger"
+     },
+     "did": "01",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "OBC"
+     },
+     "did": "02",
+     "text": true
+    },
+    {
+     "id": "raw-03",
+     "name": {
+      "en": "OBC · 03"
+     },
+     "did": "03",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E2",
+   "name": {
+    "en": "Module 7E2"
+   },
+   "request": "07E2",
+   "response": "07EA",
+   "parameters": [
+    {
+     "id": "raw-01",
+     "name": {
+      "en": "VMCU - Shift position"
+     },
+     "did": "01",
+     "text": true
+    },
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "VMCU - Aux Battery data"
+     },
+     "did": "02",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7E3",
+   "name": {
+    "en": "Module 7E3"
+   },
+   "request": "07E3",
+   "response": "07EB",
+   "parameters": [
+    {
+     "id": "raw-02",
+     "name": {
+      "en": "MCU"
+     },
+     "did": "02",
+     "text": true
+    }
+   ]
+  }
+ ],
+ "vehicleSpecific": true
+}

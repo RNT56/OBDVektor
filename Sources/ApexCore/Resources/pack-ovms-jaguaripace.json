@@ -1,0 +1,328 @@
+{
+ "id": "ovms-jaguaripace",
+ "name": "Jaguar I-Pace",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_jaguaripace (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E4",
+   "name": {
+    "en": "Becm"
+   },
+   "request": "07E4",
+   "response": "07EC",
+   "parameters": [
+    {
+     "id": "soc",
+     "name": {
+      "en": "State of charge",
+      "de": "Ladezustand"
+     },
+     "did": "4910",
+     "length": 2,
+     "scale": 0.01,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soh-capacity",
+     "name": {
+      "en": "State of health (capacity)",
+      "de": "Batteriegesundheit (Kapazität)"
+     },
+     "did": "4918",
+     "length": 1,
+     "scale": 0.5,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soh-capacity-min",
+     "name": {
+      "en": "State of health (capacity, minimum)",
+      "de": "Batteriegesundheit (Kapazität, Minimum)"
+     },
+     "did": "4919",
+     "length": 1,
+     "scale": 0.5,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soh-capacity-max",
+     "name": {
+      "en": "State of health (capacity, maximum)",
+      "de": "Batteriegesundheit (Kapazität, Maximum)"
+     },
+     "did": "491A",
+     "length": 1,
+     "scale": 0.5,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "soh-power",
+     "name": {
+      "en": "State of health (power)",
+      "de": "Batteriegesundheit (Leistung)"
+     },
+     "did": "4915",
+     "length": 1,
+     "scale": 0.5,
+     "unit": "%",
+     "decimals": 1
+    },
+    {
+     "id": "odometer",
+     "name": {
+      "en": "Odometer",
+      "de": "Kilometerstand"
+     },
+     "did": "DD01",
+     "length": 3,
+     "unit": "km"
+    },
+    {
+     "id": "cabin",
+     "name": {
+      "en": "Cabin temperature",
+      "de": "Innenraumtemperatur"
+     },
+     "did": "DD04",
+     "length": 1,
+     "bias": -40,
+     "unit": "°C"
+    },
+    {
+     "id": "raw-4916",
+     "name": {
+      "en": "Battery So HPower Min"
+     },
+     "did": "4916",
+     "text": true
+    },
+    {
+     "id": "raw-4917",
+     "name": {
+      "en": "Battery So HPower Max"
+     },
+     "did": "4917",
+     "text": true
+    },
+    {
+     "id": "raw-4904",
+     "name": {
+      "en": "Battery Cell Min Volt"
+     },
+     "did": "4904",
+     "text": true
+    },
+    {
+     "id": "raw-4903",
+     "name": {
+      "en": "Battery Cell Max Volt"
+     },
+     "did": "4903",
+     "text": true
+    },
+    {
+     "id": "raw-490F",
+     "name": {
+      "en": "Battery Volt"
+     },
+     "did": "490F",
+     "text": true
+    },
+    {
+     "id": "raw-4906",
+     "name": {
+      "en": "Battery Temp Min"
+     },
+     "did": "4906",
+     "text": true
+    },
+    {
+     "id": "raw-4905",
+     "name": {
+      "en": "Battery Temp Max"
+     },
+     "did": "4905",
+     "text": true
+    },
+    {
+     "id": "raw-4907",
+     "name": {
+      "en": "Battery Temp Avg"
+     },
+     "did": "4907",
+     "text": true
+    },
+    {
+     "id": "raw-4913",
+     "name": {
+      "en": "Battery Max Regen"
+     },
+     "did": "4913",
+     "text": true
+    },
+    {
+     "id": "raw-F190",
+     "name": {
+      "en": "Vin"
+     },
+     "did": "F190",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "733",
+   "name": {
+    "en": "Hvac"
+   },
+   "request": "0733",
+   "response": "073B",
+   "parameters": [
+    {
+     "id": "ambient",
+     "name": {
+      "en": "Ambient temperature",
+      "de": "Außentemperatur"
+     },
+     "did": "9924",
+     "length": 1,
+     "scale": 0.5,
+     "bias": -40,
+     "unit": "°C",
+     "decimals": 1
+    }
+   ]
+  },
+  {
+   "id": "726",
+   "name": {
+    "en": "Bcm"
+   },
+   "request": "0726",
+   "response": "072E",
+   "parameters": [
+    {
+     "id": "speed",
+     "name": {
+      "en": "Vehicle speed",
+      "de": "Fahrzeuggeschwindigkeit"
+     },
+     "did": "DD09",
+     "length": 1,
+     "unit": "km/h"
+    }
+   ]
+  },
+  {
+   "id": "751",
+   "name": {
+    "en": "Tpms"
+   },
+   "request": "0751",
+   "response": "0759",
+   "parameters": [
+    {
+     "id": "tyre-temp-fl",
+     "name": {
+      "en": "Tyre temperature front left",
+      "de": "Reifentemperatur vorn links"
+     },
+     "did": "2A0A",
+     "length": 1,
+     "bias": -50,
+     "unit": "°C"
+    },
+    {
+     "id": "tyre-temp-fr",
+     "name": {
+      "en": "Tyre temperature front right",
+      "de": "Reifentemperatur vorn rechts"
+     },
+     "did": "2A0B",
+     "length": 1,
+     "bias": -50,
+     "unit": "°C"
+    },
+    {
+     "id": "tyre-temp-rl",
+     "name": {
+      "en": "Tyre temperature rear left",
+      "de": "Reifentemperatur hinten links"
+     },
+     "did": "2A0C",
+     "length": 1,
+     "bias": -50,
+     "unit": "°C"
+    },
+    {
+     "id": "tyre-temp-rr",
+     "name": {
+      "en": "Tyre temperature rear right",
+      "de": "Reifentemperatur hinten rechts"
+     },
+     "did": "2A0D",
+     "length": 1,
+     "bias": -50,
+     "unit": "°C"
+    },
+    {
+     "id": "raw-2076",
+     "name": {
+      "en": "Front Left Tire Pressure"
+     },
+     "did": "2076",
+     "text": true
+    },
+    {
+     "id": "raw-2077",
+     "name": {
+      "en": "Front Right Tire Pressure"
+     },
+     "did": "2077",
+     "text": true
+    },
+    {
+     "id": "raw-2078",
+     "name": {
+      "en": "Rear Left Tire Pressure"
+     },
+     "did": "2078",
+     "text": true
+    },
+    {
+     "id": "raw-2079",
+     "name": {
+      "en": "Rear Right Tire Pressure"
+     },
+     "did": "2079",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "754",
+   "name": {
+    "en": "Tcu"
+   },
+   "request": "0754",
+   "response": "075C",
+   "parameters": [
+    {
+     "id": "raw-A0A6",
+     "name": {
+      "en": "Localization"
+     },
+     "did": "A0A6",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

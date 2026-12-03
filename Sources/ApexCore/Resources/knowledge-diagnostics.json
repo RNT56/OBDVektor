@@ -1,0 +1,494 @@
+{
+ "version": 1,
+ "about": "Reference facts for building read definitions for a vehicle this app has no pack for. 'basis' says where each fact comes from: 'standard' (ISO/SAE text), 'ovms' (taken from Open Vehicle Monitoring System vehicle modules, which run on those cars), 'community' (widely repeated in open documentation, not checked against a vehicle here). Nothing here has been confirmed on a vehicle by this project. Treat every entry as a hypothesis to test with reads.",
+ "app": {
+  "reachable": [
+   "11-bit CAN at 250 or 500 kbit/s through an ELM327 adapter or an SLCAN interface, request identifiers 0x700-0x7FF",
+   "DoIP (ISO 13400) over Ethernet by 16-bit logical address",
+   "Read services: 0x22 with one two-byte record, 0x21 with one local identifier, 0x1A with one identifier, 0x19 02 with a status mask, OBD-II services 01 02 03 06 07 09 0A"
+  ],
+  "notReachable": [
+   "29-bit CAN identifiers (18DAxxF1), used by Honda, Renault Zoe Ph2, Fiat 500e and many others for module diagnostics",
+   "Extended addressing, where the first data byte carries the module address: BMW through tester 0x6F1, Toyota sub-addresses behind 0x750",
+   "Request identifiers outside 0x700-0x7FF: PSA/Stellantis 0x6xx, GM body modules 0x24x, Smart 0x61A",
+   "VW TP 2.0 on CAN and KWP1281/KWP2000 on the K-line (most VW Group modules before about 2009, including the Phaeton)",
+   "CAN FD, single-wire CAN, medium-speed CAN on other connector pins, J1850, and broadcast-only data that is never requested (Tesla, Twizy drive data)",
+   "ELM327 only: requests longer than seven bytes"
+  ],
+  "definitionLimits": [
+   "A value is taken from 1 to 4 adjacent bytes (big- or little-endian), optionally a bit field within them, optionally signed, then scale x raw + bias, or mapped to labels. Printable text is also possible. Values wider than four bytes, spread over non-adjacent bytes, or computed from two records cannot be expressed.",
+   "Offsets count from the first byte after the echoed service and identifier."
+  ]
+ },
+ "method": [
+  "Fingerprint first: read F190 (VIN), F187 (part number), F191 (hardware number), F189 (software version) and F197 (system name) from every module the scan finds. A definition is only as portable as the software version it was made on.",
+  "Find which records exist by reading, never by writing. A positive answer or NRC 0x31/0x33 tells you something; NRC 0x11 or 0x7F on service 0x22 suggests an older module that wants service 0x21.",
+  "Anchor on known signals. Many UDS engine and drive modules mirror OBD-II PIDs at record 0xF400 + PID with SAE J1979 scaling. Use those, or the OBD-II live values, as the reference a candidate must correlate with.",
+  "Identify one value at a time with a stimulus the driver controls: ignition on versus engine running, headlights, brake pedal, steering angle, charging on or off. Compare the raw bytes before and after.",
+  "Derive scaling from two or more known points (for example 12.0 V and 14.2 V on a multimeter), not from one reading.",
+  "State of charge, voltage and temperature usually sit in the battery module and repeat in the charger or drive module with different scaling. Agreement between two modules is good evidence.",
+  "Never infer actuator tests, routines, coding or security keys from reads or from a similar model. Those need a cited source and the user's confirmation."
+ ],
+ "standardRecords": [
+  {
+   "did": "F186",
+   "meaning": "Active diagnostic session",
+   "basis": "standard"
+  },
+  {
+   "did": "F187",
+   "meaning": "Vehicle manufacturer spare part number",
+   "basis": "standard"
+  },
+  {
+   "did": "F188",
+   "meaning": "Vehicle manufacturer ECU software number",
+   "basis": "standard"
+  },
+  {
+   "did": "F189",
+   "meaning": "Vehicle manufacturer ECU software version number",
+   "basis": "standard"
+  },
+  {
+   "did": "F18A",
+   "meaning": "System supplier identifier",
+   "basis": "standard"
+  },
+  {
+   "did": "F18B",
+   "meaning": "ECU manufacturing date",
+   "basis": "standard"
+  },
+  {
+   "did": "F18C",
+   "meaning": "ECU serial number",
+   "basis": "standard"
+  },
+  {
+   "did": "F190",
+   "meaning": "Vehicle identification number",
+   "basis": "standard"
+  },
+  {
+   "did": "F191",
+   "meaning": "Vehicle manufacturer ECU hardware number",
+   "basis": "standard"
+  },
+  {
+   "did": "F192",
+   "meaning": "System supplier ECU hardware number",
+   "basis": "standard"
+  },
+  {
+   "did": "F193",
+   "meaning": "System supplier ECU hardware version number",
+   "basis": "standard"
+  },
+  {
+   "did": "F194",
+   "meaning": "System supplier ECU software number",
+   "basis": "standard"
+  },
+  {
+   "did": "F195",
+   "meaning": "System supplier ECU software version number",
+   "basis": "standard"
+  },
+  {
+   "did": "F197",
+   "meaning": "System name or engine type",
+   "basis": "standard"
+  },
+  {
+   "did": "F198",
+   "meaning": "Repair shop code or tester serial number",
+   "basis": "standard"
+  },
+  {
+   "did": "F199",
+   "meaning": "Programming date",
+   "basis": "standard"
+  },
+  {
+   "did": "F19E",
+   "meaning": "ODX file identifier",
+   "basis": "standard"
+  },
+  {
+   "did": "F400-F4FF",
+   "meaning": "OBD-II PID mirrored at F400 + PID, SAE J1979 scaling (for example F40C engine speed = two bytes / 4)",
+   "basis": "standard"
+  },
+  {
+   "did": "F600-F6FF",
+   "meaning": "OBD monitor identifiers",
+   "basis": "standard"
+  },
+  {
+   "did": "F800-F8FF",
+   "meaning": "OBD info types (F802 is the VIN)",
+   "basis": "standard"
+  }
+ ],
+ "negativeResponses": [
+  {
+   "code": "11",
+   "meaning": "Service not supported. On 0x22 try service 0x21; the module may predate UDS."
+  },
+  {
+   "code": "12",
+   "meaning": "Sub-function not supported."
+  },
+  {
+   "code": "13",
+   "meaning": "Incorrect message length. The identifier width is probably wrong."
+  },
+  {
+   "code": "22",
+   "meaning": "Conditions not correct. Often ignition state, engine running, or vehicle moving."
+  },
+  {
+   "code": "31",
+   "meaning": "Request out of range. The record does not exist in this module or software version."
+  },
+  {
+   "code": "33",
+   "meaning": "Security access denied. The record exists and is protected."
+  },
+  {
+   "code": "78",
+   "meaning": "Response pending. The module needs more time; an ELM327 may give up before the final answer."
+  },
+  {
+   "code": "7E",
+   "meaning": "Sub-function not supported in the active session."
+  },
+  {
+   "code": "7F",
+   "meaning": "Service not supported in the active session. The record may need the extended session, which this app opens only for confirmed actions."
+  }
+ ],
+ "manufacturers": [
+  {
+   "id": "iso",
+   "name": "Any manufacturer (legislated OBD)",
+   "wmiHints": [],
+   "addressing": "11-bit: functional request 0x7DF, physical 0x7E0-0x7E7, responses 0x7E8-0x7EF (request + 8). 29-bit: functional 18DB33F1, physical 18DAxxF1, responses 18DAF1xx.",
+   "notes": [
+    "0x7E0 is the engine or drive control module, 0x7E1 the transmission, on nearly every make."
+   ],
+   "basis": "standard"
+  },
+  {
+   "id": "vag",
+   "name": "Volkswagen Group (VW, Audi, Škoda, SEAT, Cupra, Porsche in part)",
+   "wmiHints": [
+    "WVW",
+    "WV1",
+    "WV2",
+    "WVG",
+    "WAU",
+    "WUA",
+    "TRU",
+    "TMB",
+    "VSS",
+    "3VW",
+    "1VW",
+    "WP0",
+    "WP1"
+   ],
+   "addressing": "See the e-up! vehicle pack for the supported platform.",
+   "services": "The e-up! pack uses UDS reads.",
+   "records": [],
+   "packs": [
+    "vw-eup"
+   ],
+   "notes": [],
+   "basis": "ovms"
+  },
+  {
+   "id": "hkmc",
+   "name": "Hyundai, Kia, Genesis",
+   "wmiHints": [
+    "KMH",
+    "KNA",
+    "KND",
+    "KNC",
+    "KM8",
+    "U5Y",
+    "TMA",
+    "5XY",
+    "KMT"
+   ],
+   "addressing": "11-bit, response = request + 8. Battery management 0x7E4, drive control 0x7E2, on-board charger 0x7E5, body control 0x7A0, integrated gateway 0x770, air conditioning 0x7B3, cluster 0x7C6, tyre pressure through 0x7A0.",
+   "services": "EVs from about 2018: 0x22 with records 0101-0106 on the battery module, long multi-frame answers. Earlier EVs (Soul EV, Ioniq 2016-2019): 0x21 with identifiers 01-05.",
+   "packs": [
+    "hkmc-ev",
+    "ovms-hyundai-ioniq5",
+    "ovms-hyundai-ioniqvfl",
+    "ovms-kiasoulev"
+   ],
+   "notes": [
+    "Record 0101 offsets 4 (charge), 10 (current), 12 (voltage) agree between the Kona/e-Niro and Ioniq 5 sources."
+   ],
+   "basis": "ovms, community"
+  },
+  {
+   "id": "gm",
+   "name": "General Motors (Chevrolet, Opel/Vauxhall until 2017, Cadillac, Buick)",
+   "wmiHints": [
+    "1G1",
+    "1GC",
+    "1G6",
+    "KL1",
+    "W0L",
+    "W0V",
+    "2G1",
+    "3G1"
+   ],
+   "addressing": "Powertrain on 0x7E0-0x7E7 with + 8: engine 0x7E0, transmission or drive unit 0x7E1/0x7E2, hybrid powertrain control 0x7E4, battery energy control 0x7E7. Body modules use 0x24x requests and 0x64x responses, not reachable.",
+   "services": "0x22 with two-byte identifiers; 0x1A with a one-byte identifier for identification.",
+   "packs": [
+    "gm-bolt-ev",
+    "ovms-voltampera"
+   ],
+   "basis": "ovms, community"
+  },
+  {
+   "id": "ford",
+   "name": "Ford, Lincoln",
+   "wmiHints": [
+    "WF0",
+    "1FA",
+    "1FM",
+    "1FT",
+    "3FA",
+    "MAJ",
+    "NM0"
+   ],
+   "addressing": "11-bit, response = request + 8. Commonly documented: powertrain 0x7E0, instrument cluster 0x720, body control 0x726, ABS 0x760, power steering 0x730, restraints 0x737, gateway 0x716, infotainment 0x7D0.",
+   "services": "0x22 with two-byte records.",
+   "notes": [
+    "Many modules sit on medium-speed CAN on connector pins 3 and 11. An adapter without a bus switch reaches only the high-speed bus."
+   ],
+   "basis": "community"
+  },
+  {
+   "id": "toyota",
+   "name": "Toyota, Lexus, Subaru Solterra",
+   "wmiHints": [
+    "JTD",
+    "JTE",
+    "JTH",
+    "JTM",
+    "JTN",
+    "SB1",
+    "VNK",
+    "2T1",
+    "4T1",
+    "5TD",
+    "JF1"
+   ],
+   "addressing": "11-bit, response = request + 8. e-TNGA EVs: plug-in control 0x745, hybrid battery 0x747, hybrid control 0x7D2, air conditioning 0x7C4, brake 0x7B0. Body functions sit behind 0x750 with a sub-address byte, not reachable.",
+   "services": "0x22 on current models, 0x21 on older ones.",
+   "packs": [
+    "ovms-toyota-etnga"
+   ],
+   "basis": "ovms, community"
+  },
+  {
+   "id": "renault-nissan",
+   "name": "Renault, Dacia, Nissan, Smart 453",
+   "wmiHints": [
+    "VF1",
+    "VF6",
+    "UU1",
+    "SJN",
+    "JN1",
+    "1N4",
+    "VNV",
+    "W1A",
+    "WME"
+   ],
+   "addressing": "11-bit. Renault responses are usually request + 0x20 (0x743 -> 0x763, 0x744 -> 0x764, 0x745 -> 0x765, 0x74D -> 0x76D); battery 0x79B -> 0x7BB, charger 0x792 -> 0x793, drive module 0x7E4 -> 0x7EC. Nissan Leaf: battery 0x79B -> 0x7BB, vehicle control 0x797 -> 0x79A.",
+   "services": "0x21 with one-byte identifiers on older modules (long multi-frame answers), 0x22 on newer ones. Zoe Ph2 uses 29-bit identifiers for most modules, not reachable.",
+   "packs": [
+    "ovms-renaultzoe",
+    "ovms-renaultzoe-ph2",
+    "ovms-renaulttwizy",
+    "ovms-nissanleaf",
+    "ovms-smarteq"
+   ],
+   "basis": "ovms"
+  },
+  {
+   "id": "saic",
+   "name": "MG, Maxus (SAIC)",
+   "wmiHints": [
+    "LSJ",
+    "SDP",
+    "LSK",
+    "LSH"
+   ],
+   "addressing": "11-bit, response = request + 8. MG: gateway 0x710, battery 0x781 (0x7E5 on later cars), vehicle control 0x7E3, DC/DC 0x785, charge control 0x784, climate 0x750, tyre pressure 0x724. Maxus: vehicle control 0x7E3, battery 0x748 -> 0x7C8.",
+   "services": "0x22 with two-byte records.",
+   "packs": [
+    "ovms-mgev",
+    "ovms-maxus-edeliver3",
+    "ovms-maxus-euniq56",
+    "ovms-maxus-euniq6",
+    "ovms-maxus-t90"
+   ],
+   "notes": [
+    "Some MG modules answer only after the gateway is woken with tester-present frames, which this app sends only inside confirmed actions."
+   ],
+   "basis": "ovms"
+  },
+  {
+   "id": "jlr",
+   "name": "Jaguar, Land Rover",
+   "wmiHints": [
+    "SAJ",
+    "SAD",
+    "SAL"
+   ],
+   "addressing": "11-bit, response = request + 8. I-Pace: battery energy control 0x7E4, climate 0x733, body control 0x726, tyre pressure 0x751, telematics 0x754.",
+   "services": "0x22 with two-byte records.",
+   "packs": [
+    "ovms-jaguaripace"
+   ],
+   "basis": "ovms"
+  },
+  {
+   "id": "mitsubishi",
+   "name": "Mitsubishi i-MiEV, Citroën C-Zero, Peugeot iOn",
+   "wmiHints": [
+    "JMB",
+    "JA3",
+    "VF3",
+    "VF7"
+   ],
+   "addressing": "11-bit, response = request + 1: battery management 0x761 -> 0x762, on-board charger 0x765 -> 0x766, 0x771 -> 0x772, 0x782 -> 0x783.",
+   "services": "0x21 with one-byte identifiers.",
+   "packs": [
+    "ovms-mitsubishi"
+   ],
+   "basis": "ovms"
+  },
+  {
+   "id": "byd",
+   "name": "BYD",
+   "wmiHints": [
+    "LC0",
+    "LGX"
+   ],
+   "addressing": "Atto 3 battery data on 0x7E7 -> 0x7EF.",
+   "services": "0x22 with two-byte records.",
+   "packs": [
+    "ovms-byd-atto3"
+   ],
+   "basis": "ovms"
+  },
+  {
+   "id": "bmw",
+   "name": "BMW, Mini",
+   "wmiHints": [
+    "WBA",
+    "WBS",
+    "WBY",
+    "WMW",
+    "5UX"
+   ],
+   "addressing": "Tester identifier 0x6F1 with extended addressing: the first data byte is the module address, responses come from 0x600 + address. F and G series also offer DoIP on the Ethernet pins of the OBD connector.",
+   "services": "0x22 with two-byte records.",
+   "notes": [
+    "CAN access is not reachable with this app. DoIP is, when the logical addresses are known."
+   ],
+   "basis": "ovms, community"
+  },
+  {
+   "id": "psa",
+   "name": "Peugeot, Citroën, DS, Opel from 2018, Fiat e-vans (Stellantis)",
+   "wmiHints": [
+    "VF3",
+    "VF7",
+    "VR1",
+    "VR3",
+    "VR7",
+    "W0V",
+    "ZFA"
+   ],
+   "addressing": "Request and response pairs mostly in the 0x6xx range (for example 0x6B4 -> 0x694, 0x6A2 -> 0x682), not reachable. The engine module answers on 0x7E0.",
+   "services": "0x22 on current modules, 0x21 on older ones.",
+   "basis": "ovms, community"
+  },
+  {
+   "id": "honda",
+   "name": "Honda, Acura",
+   "wmiHints": [
+    "JHM",
+    "SHH",
+    "1HG",
+    "2HG",
+    "19X"
+   ],
+   "addressing": "29-bit identifiers (18DAxxF1 requests, 18DAF1xx responses) for module diagnostics, not reachable. Legislated OBD-II works.",
+   "basis": "community"
+  },
+  {
+   "id": "tesla",
+   "name": "Tesla",
+   "wmiHints": [
+    "5YJ",
+    "7SA",
+    "LRW",
+    "XP7"
+   ],
+   "addressing": "Vehicle data is broadcast on CAN and not requested; there is no standard OBD-II port on most models.",
+   "notes": [
+    "Not reachable by request/response reads."
+   ],
+   "basis": "ovms"
+  }
+ ],
+ "sources": [
+  {
+   "name": "OBDb",
+   "url": "https://github.com/OBDb",
+   "licence": "CC BY-SA 4.0",
+   "offers": "Signal sets for about 900 make/model lines: request header, service and record, bit position, length, scaling and enumerations per value. 533 lines with about 198,000 readable values are bundled as packs named obdb-<make>-<model>. They stay on disk until the user switches one on, and the app suggests the ones that match the connected vehicle's make and model.",
+   "conditions": "Credit the OBDb and its licence. The maintainers ask anyone shipping a product with the data to contact support@clutch.engineering first.",
+   "writes": false
+  },
+  {
+   "name": "Open Vehicle Monitoring System",
+   "url": "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3",
+   "licence": "MIT",
+   "offers": "Polled records and decode code for about 30 electric vehicles, run by owners on their cars. Bundled as packs and as knowledge-ovms.json.",
+   "writes": false
+  },
+  {
+   "name": "Torque Pro extended PID lists",
+   "url": "https://github.com/JejuSoul/OBD-PIDs-for-HKMC-EVs",
+   "licence": "varies by list",
+   "offers": "Community CSV lists for most makes. This app converts a .csv placed in the Definitions folder when its equations are plain scaled values.",
+   "writes": false
+  },
+  {
+   "name": "ddt4all",
+   "url": "https://github.com/cedricp/ddt4all",
+   "licence": "GPL-3.0 for the program; the ECU database is distributed separately with no stated licence",
+   "offers": "Renault, Dacia and Nissan module definitions including requests that write. Not imported here: the database's origin and licence are unclear.",
+   "writes": true
+  },
+  {
+   "name": "arduino-psa-diag",
+   "url": "https://github.com/ludwig-v/arduino-psa-diag",
+   "licence": "GPL-3.0",
+   "offers": "Peugeot/Citroën module identifiers, coding zones and unlock keys. Not usable here: the identifiers lie outside 0x700-0x7FF.",
+   "writes": true
+  }
+ ],
+ "writeIdentifiers": "No open source was found that documents actuator-test records, routine numbers or adaptation values with enough provenance to bundle. They exist in manufacturer databases (ODX/PDX), in licensed data products, and in captures of a licensed tester talking to the same module and software version. A definition for a write must cite one of those."
+}

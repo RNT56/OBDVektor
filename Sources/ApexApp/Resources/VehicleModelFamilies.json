@@ -1,0 +1,5039 @@
+[
+  {
+    "make": "Volkswagen",
+    "model": "Phaeton",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Golf",
+    "aliases": [
+      "GTI",
+      "Golf Alltrack",
+      "Golf GTI",
+      "Golf III",
+      "Golf III / GTI",
+      "Golf R",
+      "Golf SportWagen",
+      "Golf SportWagen 4motion",
+      "Golf-R",
+      "Golf/GTI",
+      "Golf/GTI/R",
+      "e-Golf"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Passat",
+    "aliases": [
+      "Passat 4motion",
+      "Passat Syncro",
+      "Passat Wagon",
+      "Passat Wagon 4motion",
+      "Passat Wagon Syncro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Polo",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "aliases": [
+      "GLI",
+      "Jetta GLI",
+      "Jetta GLI 16v",
+      "Jetta GLI/Wolfsburg Edition",
+      "Jetta GLX",
+      "Jetta Hybrid",
+      "Jetta III",
+      "Jetta III GLX",
+      "Jetta SE/SEL",
+      "Jetta Sport/SE/SEL",
+      "Jetta Wagon"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "aliases": [
+      "Tiguan 4motion",
+      "Tiguan Limited",
+      "Tiguan Limited 4motion",
+      "Tiguan R-Line 4motion",
+      "Tiguan S",
+      "Tiguan SEL 4Motion"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Touareg",
+    "aliases": [
+      "Touareg Hybrid"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Touran",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Sharan",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Transporter",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Caddy",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Arteon",
+    "aliases": [
+      "Arteon 4motion"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Scirocco",
+    "aliases": [
+      "Scirocco 16v"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Beetle",
+    "aliases": [
+      "Beetle Convertible",
+      "Beetle Dune",
+      "Beetle Dune Convertible"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Up",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "ID.3",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "ID.4",
+    "aliases": [
+      "ID.4 1st",
+      "ID.4 AWD",
+      "ID.4 AWD Pro",
+      "ID.4 AWD Pro S",
+      "ID.4 Pro",
+      "ID.4 Pro S",
+      "ID.4 S"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "ID.5",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "ID.7",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Atlas",
+    "aliases": [
+      "Atlas 4motion",
+      "Atlas 4motion Peak Edition",
+      "Atlas Cross Sport",
+      "Atlas Cross Sport 4motion",
+      "Atlas SE 4motion",
+      "Atlas SEL 4motion"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Taos",
+    "aliases": [
+      "Taos 4motion"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volkswagen",
+    "model": "T-Roc",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "T-Cross",
+    "aliases": []
+  },
+  {
+    "make": "Audi",
+    "model": "A1",
+    "aliases": []
+  },
+  {
+    "make": "Audi",
+    "model": "A3",
+    "aliases": [
+      "A3 Cabriolet",
+      "A3 Cabriolet quattro",
+      "A3 e-tron",
+      "A3 e-tron ultra",
+      "A3 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "A4",
+    "aliases": [
+      "A4 Avant",
+      "A4 Avant quattro",
+      "A4 Cabriolet",
+      "A4 Cabriolet quattro",
+      "A4 S line quattro",
+      "A4 S-Line quattro",
+      "A4 Ultra",
+      "A4 allroad quattro",
+      "A4 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "A5",
+    "aliases": [
+      "A5 Cabriolet",
+      "A5 Cabriolet quattro",
+      "A5 Coupe quattro",
+      "A5 Sportback S line quattro",
+      "A5 Sportback S-Line quattro",
+      "A5 Sportback quattro",
+      "A5 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "A6",
+    "aliases": [
+      "A6 Allroad",
+      "A6 Allroad quattro",
+      "A6 Avant quattro",
+      "A6 Sedan",
+      "A6 Wagon",
+      "A6 Wagon quattro",
+      "A6 quattro",
+      "A6 quattro Wagon"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "A7",
+    "aliases": [
+      "A7 TFSI e quattro",
+      "A7 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "A8",
+    "aliases": [
+      "A8 L",
+      "A8 L quattro",
+      "A8 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "Q2",
+    "aliases": []
+  },
+  {
+    "make": "Audi",
+    "model": "Q3",
+    "aliases": [
+      "Q3 S line quattro",
+      "Q3 S-Line",
+      "Q3 S-Line quattro",
+      "Q3 S-line quattro",
+      "Q3 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "Q5",
+    "aliases": [
+      "Q5 Hybrid",
+      "Q5 Plug-In Hybrid quattro",
+      "Q5 S line quattro",
+      "Q5 S-Line quattro",
+      "Q5 Sportback",
+      "Q5 Sportback S line quattro",
+      "Q5 Sportback S-line quattro",
+      "Q5 Sportback TFSI quattro",
+      "Q5 TFSI e quattro",
+      "Q5 TFSI quattro",
+      "Q5 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "Q7",
+    "aliases": [
+      "Q7 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "Q8",
+    "aliases": [
+      "Q8 quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "TT",
+    "aliases": [
+      "TT Coupe",
+      "TT Coupe quattro",
+      "TT RS",
+      "TT RS Coupe",
+      "TT Roadster",
+      "TT Roadster quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "R8",
+    "aliases": [
+      "R8 2WD",
+      "R8 AWD",
+      "R8 Coupe",
+      "R8 Coupe RWD",
+      "R8 Coupe quattro",
+      "R8 GT RWD",
+      "R8 RWD",
+      "R8 Spyder",
+      "R8 Spyder 2WD",
+      "R8 Spyder AWD",
+      "R8 Spyder RWD",
+      "R8 Spyder quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Audi",
+    "model": "e-tron",
+    "aliases": [
+      "e-tron S (20 inch wheels)",
+      "e-tron S (20in wheels)",
+      "e-tron S (21/22 inch wheels)",
+      "e-tron S Sportback (20 inch wheels)",
+      "e-tron S Sportback (21/22 inch wheels)",
+      "e-tron Sportback",
+      "e-tron Sportback quattro",
+      "e-tron quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage.",
+    "query": "Audi Q8 e-tron"
+  },
+  {
+    "make": "Audi",
+    "model": "e-tron GT",
+    "aliases": []
+  },
+  {
+    "make": "Audi",
+    "model": "Q4 e-tron",
+    "aliases": [
+      "Q4 40 e-tron",
+      "Q4 45 e-tron",
+      "Q4 50 e-tron quattro",
+      "Q4 55 e-tron quattro",
+      "Q4 Sportback 50 e-tron quattro",
+      "Q4 Sportback 55 e-tron quattro",
+      "Q4 e-tron",
+      "Q4 e-tron Sportback",
+      "Q4 e-tron Sportback quattro",
+      "Q4 e-tron quattro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "1 Series",
+    "aliases": [
+      "128ci Convertible",
+      "128i",
+      "128i Convertible",
+      "135i",
+      "135i Convertible"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "2 Series",
+    "aliases": [
+      "228 Gran Coupe",
+      "228 xDrive Gran Coupe",
+      "228i",
+      "228i Convertible",
+      "228i Gran Coupe",
+      "228i xDrive",
+      "228i xDrive Convertible",
+      "228i xDrive Gran Coupe",
+      "230i Convertible",
+      "230i Coupe",
+      "230i xDrive Convertible",
+      "230i xDrive Coupe"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "3 Series",
+    "aliases": [
+      "318i",
+      "318i Convertible",
+      "318is",
+      "318is Convertible",
+      "318ti",
+      "320i",
+      "320i xDrive",
+      "323ci",
+      "323i",
+      "323i Convertible",
+      "323i Touring",
+      "323is",
+      "325ci",
+      "325ci Convertible",
+      "325i",
+      "325i Convertible",
+      "325i Sport Wagon",
+      "325ic",
+      "325is",
+      "325ix",
+      "325xi",
+      "325xi Sport Wagon",
+      "328ci",
+      "328ci Convertible",
+      "328ci xDrive",
+      "328cxi",
+      "328d",
+      "328d xDrive",
+      "328d xDrive Sports Wagon",
+      "328i",
+      "328i Convertible",
+      "328i Coupe",
+      "328i Coupe xDrive",
+      "328i Sport Wagon",
+      "328i Sport Wagon xDrive",
+      "328i Sports Wagon",
+      "328i xDrive",
+      "328i xDrive Gran Turismo",
+      "328i xDrive Sport Wagon",
+      "328i xDrive Sports Wagon",
+      "328ic",
+      "328is",
+      "328xi",
+      "328xi Sport Wagon",
+      "330 Sedan",
+      "330 xDrive Sedan",
+      "330ci",
+      "330ci Convertible",
+      "330e",
+      "330e Sedan",
+      "330e xDrive",
+      "330e xDrive Sedan",
+      "330i",
+      "330i Sedan",
+      "330i xDrive",
+      "330i xDrive Gran Turismo",
+      "330i xDrive Sedan",
+      "330i xDrive Sports Wagon",
+      "330xi",
+      "335ci",
+      "335ci Convertible",
+      "335ci xDrive",
+      "335cxi",
+      "335d",
+      "335i",
+      "335i Convertible",
+      "335i Coupe",
+      "335i Coupe xDrive",
+      "335i xDrive",
+      "335i xDrive Gran Turismo",
+      "335is Convertible",
+      "335is Coupe",
+      "335xi",
+      "340i",
+      "340i xDrive",
+      "340i xDrive Gran Turismo"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "4 Series",
+    "aliases": [
+      "428i Convertible",
+      "428i Coupe",
+      "428i Gran Coupe",
+      "428i xDrive Convertible",
+      "428i xDrive Coupe",
+      "428i xDrive Gran Coupe",
+      "430i Convertible",
+      "430i Coupe",
+      "430i Gran Coupe",
+      "430i xDrive Convertible",
+      "430i xDrive Coupe",
+      "430i xDrive Gran Coupe",
+      "435i Convertible",
+      "435i Coupe",
+      "435i Gran Coupe",
+      "435i xDrive Convertible",
+      "435i xDrive Coupe",
+      "435i xDrive Gran Coupe",
+      "440i Convertible",
+      "440i Coupe",
+      "440i Gran Coupe",
+      "440i xDrive Convertible",
+      "440i xDrive Coupe",
+      "440i xDrive Gran Coupe"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "5 Series",
+    "aliases": [
+      "525i",
+      "525i Sport Wagon",
+      "525i Touring",
+      "525xi",
+      "528i",
+      "528i Sport Wagon",
+      "528i Touring",
+      "528i xDrive",
+      "528xi",
+      "530e",
+      "530e Sedan",
+      "530e xDrive",
+      "530e xDrive Sedan",
+      "530i",
+      "530i Sedan",
+      "530i Touring",
+      "530i xDrive",
+      "530i xDrive Sedan",
+      "530xi",
+      "530xi Sport Wagon",
+      "535d",
+      "535d xDrive",
+      "535i",
+      "535i Gran Turismo",
+      "535i Sport Wagon xDrive",
+      "535i xDrive",
+      "535i xDrive Gran Turismo",
+      "535xi",
+      "535xi Sport Wagon",
+      "540d xDrive",
+      "540i",
+      "540i Sedan",
+      "540i Sport Wagon",
+      "540i Touring",
+      "540i xDrive",
+      "540i xDrive Sedan",
+      "545i",
+      "550 GT",
+      "550e xDrive Sedan",
+      "550i",
+      "550i Gran Turismo",
+      "550i xDrive",
+      "550i xDrive GT",
+      "550i xDrive Gran Turismo"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "6 Series",
+    "aliases": [
+      "635csi",
+      "640i Convertible",
+      "640i Coupe",
+      "640i Gran Coupe",
+      "640i xDrive Convertible",
+      "640i xDrive Coupe",
+      "640i xDrive Gran Coupe",
+      "640i xDrive Gran Turismo",
+      "645ci",
+      "645ci Convertible",
+      "650ci",
+      "650ci Convertible",
+      "650i Convertible",
+      "650i Convertible xDrive",
+      "650i Coupe",
+      "650i Coupe xDrive",
+      "650i Gran Coupe",
+      "650i xDrive Convertible",
+      "650i xDrive Coupe",
+      "650i xDrive Gran Coupe"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "7 Series",
+    "aliases": [
+      "735i",
+      "735i Luxury",
+      "735il",
+      "740 Sedan",
+      "740 xDrive Sedan",
+      "740Ld xDrive",
+      "740Li",
+      "740Li xDrive",
+      "740e xDrive",
+      "740i",
+      "740i Sedan",
+      "740i xDrive",
+      "740i xDrive Sedan",
+      "740il",
+      "745e xDrive",
+      "745i",
+      "745li",
+      "750 Series",
+      "750Li",
+      "750Li xDrive",
+      "750e xDrive Sedan",
+      "750i",
+      "750i xDrive",
+      "750i xDrive Sedan",
+      "750il",
+      "750li",
+      "760Li",
+      "760i",
+      "760i xDrive Sedan",
+      "760li"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "8 Series",
+    "aliases": [
+      "840ci",
+      "840i Convertible",
+      "840i Coupe",
+      "840i Gran Coupe",
+      "840i xDrive Convertible",
+      "840i xDrive Coupe",
+      "840i xDrive Gran Coupe",
+      "850ci",
+      "850csi",
+      "850i"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "X1",
+    "aliases": [
+      "X1 M35i",
+      "X1 sDrive28i",
+      "X1 xDrive28i",
+      "X1 xDrive35i"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "X2",
+    "aliases": [
+      "X2 M35i",
+      "X2 sDrive28i",
+      "X2 xDrive28i"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "aliases": [
+      "X3 3.0i",
+      "X3 3.0si",
+      "X3 30 xDrive",
+      "X3 M",
+      "X3 M Competition",
+      "X3 M40i",
+      "X3 M50",
+      "X3 M50 xDrive",
+      "X3 M50i xDrive",
+      "X3 sDrive 28i",
+      "X3 sDrive28i",
+      "X3 sDrive30i",
+      "X3 xDrive28d",
+      "X3 xDrive28i",
+      "X3 xDrive30",
+      "X3 xDrive30e",
+      "X3 xDrive30i",
+      "X3 xDrive35i"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "X4",
+    "aliases": [
+      "X4 M",
+      "X4 M Competition",
+      "X4 M40i",
+      "X4 xDrive28i",
+      "X4 xDrive30i",
+      "X4 xDrive35i"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "aliases": [
+      "X5 3.0si",
+      "X5 4.6is",
+      "X5 4.8IS",
+      "X5 4.8i",
+      "X5 4.8is",
+      "X5 40",
+      "X5 40 xDrive",
+      "X5 M",
+      "X5 M Competition",
+      "X5 M50i",
+      "X5 M60i xDrive",
+      "X5 sDrive35i",
+      "X5 sDrive40i",
+      "X5 xDrive 35d",
+      "X5 xDrive30i",
+      "X5 xDrive35d",
+      "X5 xDrive35i",
+      "X5 xDrive40e",
+      "X5 xDrive40i",
+      "X5 xDrive45e",
+      "X5 xDrive48i",
+      "X5 xDrive50e",
+      "X5 xDrive50i",
+      "X5 xDriveM"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "X6",
+    "aliases": [
+      "X6 M",
+      "X6 M Competition",
+      "X6 M50i",
+      "X6 M60i xDrive",
+      "X6 sDrive35i",
+      "X6 sDrive40i",
+      "X6 xDrive35i",
+      "X6 xDrive40i",
+      "X6 xDrive50i",
+      "X6 xDriveM"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "X7",
+    "aliases": [
+      "X7 M50i",
+      "X7 M60i xDrive",
+      "X7 xDrive40i",
+      "X7 xDrive50i"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "i3",
+    "aliases": [
+      "i3 (94Ah)",
+      "i3 (94Ah) with Range Extender",
+      "i3 BEV",
+      "i3 BEV (60  Amp-hour battery)",
+      "i3 BEV (94 Amp-hour battery)",
+      "i3 REX",
+      "i3 REX  (94 Amp-hour battery)",
+      "i3 with Range Extender"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "i4",
+    "aliases": [
+      "i4 M50 Gran Coupe (19 inch wheels)",
+      "i4 M50 Gran Coupe (20 inch wheels)",
+      "i4 M60 xDrive Gran Coupe (19 inch Wheels)",
+      "i4 M60 xDrive Gran Coupe (20 inch Wheels)",
+      "i4 eDrive35 Gran Coupe (18 inch Wheels)",
+      "i4 eDrive35 Gran Coupe (19 inch Wheels)",
+      "i4 eDrive40 Gran Coupe (18 inch Wheels)",
+      "i4 eDrive40 Gran Coupe (18 inch wheels)",
+      "i4 eDrive40 Gran Coupe (19 inch Wheels)",
+      "i4 eDrive40 Gran Coupe (19 inch wheels)",
+      "i4 xDrive40 Gran Coupe (18 inch Wheels)",
+      "i4 xDrive40 Gran Coupe (19 inch Wheels)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "i5",
+    "aliases": [
+      "i5 M60 xDrive Sedan (19 inch Wheels)",
+      "i5 M60 xDrive Sedan (20 inch Wheels)",
+      "i5 M60 xDrive Sedan (21 inch Wheels)",
+      "i5 eDrive40 Sedan (19 inch Wheels)",
+      "i5 eDrive40 Sedan (20 inch Wheels)",
+      "i5 eDrive40 Sedan (21 inch Wheels)",
+      "i5 xDrive40 Sedan (19 inch Wheels)",
+      "i5 xDrive40 Sedan (20 inch Wheels)",
+      "i5 xDrive40 Sedan (21 inch Wheels)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "i7",
+    "aliases": [
+      "i7 M70 xDrive Sedan (20 inch Wheels)",
+      "i7 M70 xDrive Sedan (21 inch Wheels)",
+      "i7 eDrive50 Sedan (19 inch Wheels)",
+      "i7 eDrive50 Sedan (20 inch Wheels)",
+      "i7 eDrive50 Sedan (21 inch Wheels)",
+      "i7 xDrive50 Sedan (20 inch All-Season Tires)",
+      "i7 xDrive50 Sedan (20 inch Summer Tires)",
+      "i7 xDrive50 Sedan (21 inch All-Season Tires)",
+      "i7 xDrive50 Sedan (21 inch Summer Tires)",
+      "i7 xDrive60 Sedan (19 inch Wheels)",
+      "i7 xDrive60 Sedan (19 inch wheels)",
+      "i7 xDrive60 Sedan (20 inch All-Season Tires)",
+      "i7 xDrive60 Sedan (20 inch Summer Tires)",
+      "i7 xDrive60 Sedan (20 inch Wheels)",
+      "i7 xDrive60 Sedan (20 inch wheels)",
+      "i7 xDrive60 Sedan (21 inch All-Season Tires)",
+      "i7 xDrive60 Sedan (21 inch Summer Tires)",
+      "i7 xDrive60 Sedan (21 inch Wheels)",
+      "i7 xDrive60 Sedan (21 inch wheels)",
+      "i7 xDrive60 Sedan (21inch wheels)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "iX",
+    "aliases": [
+      "iX M60 (21 inch Wheels)",
+      "iX M60 (21 inch wheels)",
+      "iX M60 (22 inch Wheels)",
+      "iX M60 (22 inch wheels)",
+      "iX M70 (21 inch Wheels)",
+      "iX M70 (22 inch Wheels)",
+      "iX M70 (23 inch Wheels)",
+      "iX xDrive40 (20 inch Wheels)",
+      "iX xDrive40 (21 inch Wheels)",
+      "iX xDrive40 (22 inch Wheels)",
+      "iX xDrive45 (20 inch Wheels)",
+      "iX xDrive45 (21 inch Wheels)",
+      "iX xDrive45 (22 inch Wheels)",
+      "iX xDrive45 (23 inch Wheels)",
+      "iX xDrive50 (20 inch wheels)",
+      "iX xDrive50 (21 inch wheels)",
+      "iX xDrive50 (22 inch wheels)",
+      "iX xDrive60 (20 inch Wheels)",
+      "iX xDrive60 (21 inch Wheels)",
+      "iX xDrive60 (22 inch Wheels)",
+      "iX xDrive60 (23 inch Wheels)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "iX3",
+    "aliases": [
+      "iX3 50 xDrive (20 inch All-Season Tires)",
+      "iX3 50 xDrive (20 inch Summer Tires)",
+      "iX3 50 xDrive (21 inch All-Season Tires)",
+      "iX3 50 xDrive (21 inch Summer Tires)",
+      "iX3 50 xDrive (22 inch Summer Tires)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "Z3",
+    "aliases": [
+      "Z3 Coupe",
+      "Z3 Roadster"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "BMW",
+    "model": "Z4",
+    "aliases": [
+      "Z4 3.0i",
+      "Z4 3.0si",
+      "Z4 3.0si Coupe",
+      "Z4 Coupe",
+      "Z4 M Coupe",
+      "Z4 M Roadster",
+      "Z4 M40i",
+      "Z4 Roadster",
+      "Z4 sDrive28i",
+      "Z4 sDrive30i",
+      "Z4 sDrive35i",
+      "Z4 sDrive35is"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "A-Class",
+    "aliases": [
+      "A220",
+      "A220 4matic",
+      "AMG A35 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "B-Class",
+    "aliases": [
+      "B250e"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "C-Class",
+    "aliases": [
+      "AMG C43 4matic",
+      "AMG C43 4matic Convertible",
+      "AMG C43 4matic Coupe",
+      "AMG C63",
+      "AMG C63 Convertible",
+      "AMG C63 Coupe",
+      "AMG C63 S",
+      "AMG C63 S Convertible",
+      "AMG C63 S Coupe",
+      "AMG C63 S E Performance",
+      "C220",
+      "C230",
+      "C230 Kompressor",
+      "C230 Kompressor Sports Coupe",
+      "C240",
+      "C240 (Wagon)",
+      "C240 4matic",
+      "C240 4matic (Wagon)",
+      "C240 FFV",
+      "C240 FFV (Wagon)",
+      "C250",
+      "C250 Coupe",
+      "C280",
+      "C280 4matic",
+      "C300",
+      "C300 4matic",
+      "C300 4matic Convertible",
+      "C300 4matic Coupe",
+      "C300 Convertible",
+      "C300 Coupe",
+      "C32 AMG",
+      "C320",
+      "C320 (Wagon)",
+      "C320 4matic",
+      "C320 4matic (Wagon)",
+      "C320 4matic Sedan",
+      "C320 FFV",
+      "C320 FFV (Wagon)",
+      "C320 Sports Coupe",
+      "C320 Sports Coupe FFV",
+      "C350",
+      "C350 4matic",
+      "C350 4matic Coupe",
+      "C350 Coupe",
+      "C350e",
+      "C36",
+      "C36 AMG",
+      "C400 4matic",
+      "C43",
+      "C43 AMG",
+      "C450 AMG",
+      "C55 AMG",
+      "C63 AMG",
+      "C63 AMG Black Series Coupe",
+      "C63 AMG Coupe"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "E-Class",
+    "aliases": [
+      "AMG E43 4matic",
+      "AMG E53 4matic Plus",
+      "AMG E53 4matic Plus Convertible",
+      "AMG E53 4matic Plus Coupe",
+      "AMG E53 Hybrid 4matic Plus",
+      "AMG E53 Hybrid 4matic Plus (station wagon)",
+      "AMG E63 4matic",
+      "AMG E63 S 4matic",
+      "AMG E63 S 4matic (wagon)",
+      "AMG E63 S 4matic Plus",
+      "AMG E63 S 4matic Plus (SW)",
+      "AMG E63 S 4matic Plus (wagon)",
+      "E300",
+      "E300 4matic",
+      "E300 Diesel",
+      "E300 Turbodiesel",
+      "E320",
+      "E320 (Wagon)",
+      "E320 4Matic",
+      "E320 4Matic (Wagon)",
+      "E320 4matic",
+      "E320 4matic (Wagon)",
+      "E320 Bluetec",
+      "E320 Cdi",
+      "E320 Convertible",
+      "E320 Coupe",
+      "E320 Sedan",
+      "E320 Sedan 4Matic",
+      "E320 Wagon",
+      "E320 Wagon 4Matic",
+      "E350",
+      "E350 (wagon)",
+      "E350 4Matic",
+      "E350 4matic",
+      "E350 4matic (wagon)",
+      "E350 4matic Coupe",
+      "E350 Convertible",
+      "E350 Coupe",
+      "E400",
+      "E400 4matic",
+      "E400 4matic (station wagon)",
+      "E400 4matic Convertible",
+      "E400 4matic Coupe",
+      "E400 Convertible",
+      "E400 Coupe",
+      "E400 Hybrid",
+      "E420",
+      "E430",
+      "E430 4Matic",
+      "E450 4matic",
+      "E450 4matic (station wagon)",
+      "E450 4matic All-Terrain (wagon)",
+      "E450 4matic Convertible",
+      "E450 4matic Coupe",
+      "E450 Convertible",
+      "E450 Coupe",
+      "E500",
+      "E500 (Wagon)",
+      "E500 4matic",
+      "E500 4matic (Wagon)",
+      "E500 4matic (wagon)",
+      "E55 AMG",
+      "E55 AMG (Wagon)",
+      "E55 AMG (wagon)",
+      "E550",
+      "E550 4matic",
+      "E550 Convertible",
+      "E550 Coupe",
+      "E63 AMG",
+      "E63 AMG (wagon)",
+      "E63 AMG 4matic",
+      "E63 AMG 4matic (wagon)",
+      "E63 AMG S",
+      "E63 AMG S 4matic",
+      "E63 AMG S 4matic (wagon)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "S-Class",
+    "aliases": [
+      "AMG S63 4matic",
+      "AMG S63 4matic Convertible",
+      "AMG S63 4matic Coupe",
+      "AMG S63 4matic Plus",
+      "AMG S63 4matic Plus Convertible",
+      "AMG S63 4matic Plus Coupe",
+      "AMG S63 E Performance",
+      "AMG S65",
+      "AMG S65 Convertible",
+      "AMG S65 Coupe",
+      "S320",
+      "S350",
+      "S350D",
+      "S400 Hybrid",
+      "S420",
+      "S430",
+      "S430 4matic",
+      "S450",
+      "S450 4matic",
+      "S500",
+      "S500 4matic",
+      "S500 Coupe",
+      "S500 Sedan",
+      "S55 AMG",
+      "S550",
+      "S550 4matic",
+      "S550 4matic Coupe",
+      "S550 Convertible",
+      "S550e",
+      "S560",
+      "S560 4matic",
+      "S560 4matic Coupe",
+      "S560 4matic Maybach",
+      "S560 Convertible",
+      "S560e",
+      "S580 4matic",
+      "S580 4matic Maybach",
+      "S580e 4matic",
+      "S600",
+      "S600 Coupe",
+      "S600 Sedan",
+      "S63 AMG",
+      "S63 AMG 4matic",
+      "S63 AMG 4matic Coupe",
+      "S65 AMG",
+      "S65 AMG Convertible",
+      "S65 AMG Coupe"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "G-Class",
+    "aliases": [
+      "AMG G 63 4x4 Squared",
+      "AMG G63",
+      "AMG G63 4x4 Squared",
+      "AMG G65",
+      "G 580 with EQ Technology",
+      "G500",
+      "G55 AMG",
+      "G550",
+      "G550 4x4",
+      "G550 4x4 (Special Off-Road Model)",
+      "G63 AMG"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "GLA",
+    "aliases": [
+      "AMG GLA35 4matic",
+      "AMG GLA45 4matic",
+      "GLA250",
+      "GLA250 4matic",
+      "GLA45 AMG 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "GLB",
+    "aliases": [
+      "AMG GLB35 4matic",
+      "GLB 250 Plus electric",
+      "GLB 250 Plus electric (83R)",
+      "GLB 350 4matic electric",
+      "GLB250",
+      "GLB250 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "GLC",
+    "aliases": [
+      "AMG GLC43 4matic",
+      "AMG GLC43 4matic Coupe",
+      "AMG GLC53 4matic Plus",
+      "AMG GLC53 4matic Plus (coupe)",
+      "AMG GLC63 4matic",
+      "AMG GLC63 4matic Coupe",
+      "AMG GLC63 4matic Plus",
+      "AMG GLC63 4matic Plus Coupe",
+      "AMG GLC63 S 4matic Coupe",
+      "AMG GLC63 S 4matic Plus Coupe",
+      "AMG GLC63 S E Performance",
+      "AMG GLC63 S E Performance (coupe)",
+      "GLC300",
+      "GLC300 4matic",
+      "GLC300 4matic (coupe)",
+      "GLC300 4matic Coupe",
+      "GLC350e 4matic",
+      "GLC350e 4matic with EQ Hybrid Tech",
+      "GLC400 4matic electric",
+      "GLC400 4matic electric (ST)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "GLE",
+    "aliases": [
+      "AMG GLE43 4matic",
+      "AMG GLE43 4matic Coupe",
+      "AMG GLE53 4matic Plus",
+      "AMG GLE53 4matic Plus Coupe",
+      "AMG GLE63",
+      "AMG GLE63 S",
+      "AMG GLE63 S 4matic Plus",
+      "AMG GLE63 S 4matic Plus Coupe",
+      "AMG GLE63 S Coupe",
+      "GLE300 d 4matic",
+      "GLE350",
+      "GLE350 4matic",
+      "GLE350 d 4matic",
+      "GLE400 4matic",
+      "GLE450 4matic",
+      "GLE450 4matic (coupe)",
+      "GLE450 AMG Coupe",
+      "GLE450e 4matic",
+      "GLE550e 4matic",
+      "GLE580 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "GLS",
+    "aliases": [
+      "AMG GLS63",
+      "AMG GLS63 4matic Plus",
+      "GLS450 4matic",
+      "GLS550 4matic",
+      "GLS580 4matic",
+      "GLS600 4matic Maybach"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "CLA",
+    "aliases": [
+      "AMG CLA35 4matic",
+      "AMG CLA45 4matic",
+      "AMG CLA45 S 4matic",
+      "CLA 220",
+      "CLA250",
+      "CLA250 4matic",
+      "CLA250 Plus with EQ Tech",
+      "CLA250 Plus with EQ Tech (R22)",
+      "CLA350 4matic with EQ Tech",
+      "CLA45 AMG 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "CLS",
+    "aliases": [
+      "AMG CLS53 4matic Plus",
+      "AMG CLS63 S 4matic",
+      "CLS400",
+      "CLS400 4matic",
+      "CLS450",
+      "CLS450 4matic",
+      "CLS500",
+      "CLS55 AMG",
+      "CLS550",
+      "CLS550 4matic",
+      "CLS63 AMG",
+      "CLS63 AMG 4matic",
+      "CLS63 AMG S",
+      "CLS63 AMG S 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "Vito",
+    "aliases": []
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "Sprinter",
+    "aliases": []
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "V-Class",
+    "aliases": []
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "EQE",
+    "aliases": [
+      "EQE 320 4matic",
+      "EQE 320 Plus",
+      "EQE 350 4matic",
+      "EQE 350 Plus",
+      "EQE 500 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mercedes-Benz",
+    "model": "EQS",
+    "aliases": [
+      "EQS 450 4matic",
+      "EQS 450 Plus",
+      "EQS 500 4matic",
+      "EQS 580 4matic"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Porsche",
+    "model": "911",
+    "aliases": [
+      "911 C4 GTS",
+      "911 C4 GTS Cabriolet",
+      "911 Carrera",
+      "911 Carrera 2/4",
+      "911 Carrera 4",
+      "911 Carrera 4 Cabriolet",
+      "911 Carrera 4 GTS",
+      "911 Carrera 4 GTS Cabriolet",
+      "911 Carrera 4 Targa",
+      "911 Carrera 4/2",
+      "911 Carrera 4S",
+      "911 Carrera 4S Cabriolet",
+      "911 Carrera 4S Targa",
+      "911 Carrera Cabriolet",
+      "911 Carrera GTS",
+      "911 Carrera GTS Cabriolet",
+      "911 Carrera S",
+      "911 Carrera S Cabriolet",
+      "911 Carrera T",
+      "911 Carrera T Cabriolet",
+      "911 Dakar",
+      "911 GT2",
+      "911 GT2 RS",
+      "911 GT3",
+      "911 GT3 RS",
+      "911 GT3 S/C",
+      "911 GT3 Touring",
+      "911 GTS",
+      "911 GTS Cabriolet",
+      "911 R",
+      "911 S/T",
+      "911 SC",
+      "911 Speedster",
+      "911 Sport Classic",
+      "911 Targa",
+      "911 Targa 4",
+      "911 Targa 4 GTS",
+      "911 Targa 4S",
+      "911 Turbo",
+      "911 Turbo Cabriolet",
+      "911 Turbo Coupe",
+      "911 Turbo S",
+      "911 Turbo S Cabriolet",
+      "911 Turbo S Coupe",
+      "911 Turbo S Exclusive",
+      "911 Turbo S Exclusive Cabriolet"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Porsche",
+    "model": "Boxster",
+    "aliases": [
+      "Boxster GTS",
+      "Boxster S",
+      "Boxster Spyder",
+      "Boxster T"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Porsche",
+    "model": "Cayman",
+    "aliases": [
+      "Cayman GT4",
+      "Cayman GTS",
+      "Cayman R",
+      "Cayman S",
+      "Cayman T"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Porsche",
+    "model": "Cayenne",
+    "aliases": [
+      "Cayenne / Cayenne Coupe",
+      "Cayenne Coupe",
+      "Cayenne Coupe Electric",
+      "Cayenne Coupe Electric Range Setup",
+      "Cayenne Diesel",
+      "Cayenne Electric",
+      "Cayenne Electric Range Setup",
+      "Cayenne GTS",
+      "Cayenne GTS Coupe",
+      "Cayenne Platinum",
+      "Cayenne S",
+      "Cayenne S Coupe",
+      "Cayenne S Coupe Electric",
+      "Cayenne S Coupe Electric Range Setup",
+      "Cayenne S E-Hybrid",
+      "Cayenne S E-Hybrid Coupe",
+      "Cayenne S Electric",
+      "Cayenne S Electric Range Setup",
+      "Cayenne S Hybrid",
+      "Cayenne S e-Hybrid",
+      "Cayenne TransSiberia",
+      "Cayenne Turbo",
+      "Cayenne Turbo Coupe",
+      "Cayenne Turbo Coupe Electric",
+      "Cayenne Turbo Coupe Electric w/21in All-Season Tires",
+      "Cayenne Turbo E-Hybrid",
+      "Cayenne Turbo E-Hybrid Coupe",
+      "Cayenne Turbo Electric",
+      "Cayenne Turbo Electric w/21in All-Season Tires",
+      "Cayenne Turbo GT",
+      "Cayenne Turbo GT Coupe",
+      "Cayenne Turbo Kit",
+      "Cayenne Turbo S",
+      "Cayenne Turbo S e-Hybrid",
+      "Cayenne Turbo S e-Hybrid Coupe",
+      "Cayenne Turbo S/Coupe E-Hybrid",
+      "Cayenne e-Hybrid",
+      "Cayenne e-Hybrid Coupe"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Porsche",
+    "model": "Macan",
+    "aliases": [
+      "Macan 4 Electric",
+      "Macan 4 Electric 20in Wheels",
+      "Macan 4S Electric",
+      "Macan Electric",
+      "Macan Electric 20in Wheels",
+      "Macan GTS",
+      "Macan GTS Electric",
+      "Macan S",
+      "Macan T",
+      "Macan Turbo",
+      "Macan Turbo Electric",
+      "Macan Turbo Kit"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Porsche",
+    "model": "Panamera",
+    "aliases": [
+      "Panamera 4",
+      "Panamera 4 E-Hybrid/Exec/ST",
+      "Panamera 4 Executive",
+      "Panamera 4 ST",
+      "Panamera 4 e-Hybrid",
+      "Panamera 4 e-Hybrid Executive",
+      "Panamera 4 e-Hybrid ST",
+      "Panamera 4S",
+      "Panamera 4S E-Hybrid",
+      "Panamera 4S E-Hybrid/Exec/ST",
+      "Panamera 4S Executive",
+      "Panamera 4S ST",
+      "Panamera 4S e-Hybrid",
+      "Panamera 4S e-Hybrid Executive",
+      "Panamera 4S e-Hybrid ST",
+      "Panamera GTS",
+      "Panamera GTS ST",
+      "Panamera S",
+      "Panamera S E-Hybrid",
+      "Panamera S Hybrid",
+      "Panamera Turbo",
+      "Panamera Turbo E-Hybrid",
+      "Panamera Turbo Exec",
+      "Panamera Turbo Executive",
+      "Panamera Turbo S",
+      "Panamera Turbo S E-Hybrid",
+      "Panamera Turbo S E-Hybrid/Exec/ST",
+      "Panamera Turbo S Executive",
+      "Panamera Turbo S ST",
+      "Panamera Turbo S e-Hybrid",
+      "Panamera Turbo S e-Hybrid Executive",
+      "Panamera Turbo S e-Hybrid ST",
+      "Panamera Turbo S/Exec/ST",
+      "Panamera Turbo ST"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Porsche",
+    "model": "Taycan",
+    "aliases": [
+      "Taycan 4 Cross Turismo",
+      "Taycan 4 Perf Battery Plus",
+      "Taycan 4 Perf Battery Plus 19in All Season",
+      "Taycan 4 Perf Battery Plus 19in All-Season (M+S)",
+      "Taycan 4 Performance Battery",
+      "Taycan 4S Cross Turismo",
+      "Taycan 4S Perf Battery",
+      "Taycan 4S Perf Battery Plus",
+      "Taycan 4S Perf Battery Plus 19 inch Wheels",
+      "Taycan 4S Perf Battery Plus 19in All Season",
+      "Taycan 4S Perf Battery Plus 19in All-Season (M+S)",
+      "Taycan 4S Performance Battery",
+      "Taycan 4S Performance Battery Plus",
+      "Taycan GTS",
+      "Taycan GTS ST",
+      "Taycan GTS Sport Turismo",
+      "Taycan Perf Battery",
+      "Taycan Perf Battery Plus",
+      "Taycan Performance Battery",
+      "Taycan Performance Battery Plus",
+      "Taycan Turbo",
+      "Taycan Turbo 21in Aero-Design wheel (285/35)",
+      "Taycan Turbo Cross Turismo",
+      "Taycan Turbo GT",
+      "Taycan Turbo GT with Weissach Package",
+      "Taycan Turbo S",
+      "Taycan Turbo S 21in Aero-Design wheel (285/35)",
+      "Taycan Turbo S Cross Turismo"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Corolla",
+    "aliases": [
+      "Corolla (1-mode TM)",
+      "Corolla (1-mode transmission)",
+      "Corolla (3-mode TM)",
+      "Corolla (3-mode transmission)",
+      "Corolla APEX",
+      "Corolla All-Trac Wagon",
+      "Corolla FX",
+      "Corolla Hatchback",
+      "Corolla Hatchback FX",
+      "Corolla Hatchback XSE",
+      "Corolla Hybrid",
+      "Corolla Hybrid (Normal/Eco Modes)",
+      "Corolla Hybrid (Sport/Normal/Eco Modes)",
+      "Corolla Hybrid AWD",
+      "Corolla Hybrid AWD (Normal/Eco Modes)",
+      "Corolla Hybrid AWD (Sport/Normal/Eco Modes)",
+      "Corolla Hybrid SE",
+      "Corolla Hybrid SE AWD",
+      "Corolla LE Eco",
+      "Corolla Sport",
+      "Corolla Wagon",
+      "Corolla XLE",
+      "Corolla XSE"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Camry",
+    "aliases": [
+      "Camry AWD LE/SE",
+      "Camry AWD XLE/XSE",
+      "Camry CNG",
+      "Camry HEV AWD LE",
+      "Camry HEV AWD SE/XLE",
+      "Camry HEV AWD XSE",
+      "Camry HEV FF LE",
+      "Camry HEV FF SE/XLE/XSE",
+      "Camry Hybrid",
+      "Camry Hybrid LE",
+      "Camry Hybrid SE/XLE/XSE",
+      "Camry Hybrid XLE",
+      "Camry Hybrid XLE/SE",
+      "Camry LE/SE",
+      "Camry TRD",
+      "Camry Wagon",
+      "Camry XLE/XSE",
+      "Camry XSE"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Yaris",
+    "aliases": [],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Prius",
+    "aliases": [
+      "Prius AWD",
+      "Prius AWD XLE/LTD",
+      "Prius Eco",
+      "Prius PHEV",
+      "Prius PHEV SE",
+      "Prius Plug-in Hybrid",
+      "Prius Prime",
+      "Prius Prime SE",
+      "Prius XLE/LTD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "RAV4",
+    "aliases": [
+      "RAV4 2WD",
+      "RAV4 4WD",
+      "RAV4 AWD",
+      "RAV4 AWD LE",
+      "RAV4 AWD Limited & XSE",
+      "RAV4 AWD SE & LE",
+      "RAV4 AWD TRD OFFROAD",
+      "RAV4 AWD XLE",
+      "RAV4 EV",
+      "RAV4 Hybrid  AWD",
+      "RAV4 Hybrid AWD",
+      "RAV4 Hybrid AWD Woodland Edition",
+      "RAV4 LE/XLE",
+      "RAV4 Limited AWD",
+      "RAV4 Limited AWD/SE AWD",
+      "RAV4 PHEV AWD",
+      "RAV4 Prime 4WD",
+      "RAV4 Soft Top 2WD",
+      "RAV4 Soft Top 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Highlander",
+    "aliases": [
+      "Highlander 2WD",
+      "Highlander 4WD",
+      "Highlander AWD",
+      "Highlander AWD LE",
+      "Highlander Hybrid",
+      "Highlander Hybrid 2WD",
+      "Highlander Hybrid 4WD",
+      "Highlander Hybrid AWD",
+      "Highlander Hybrid AWD LE Plus",
+      "Highlander Hybrid AWD LTD/PLAT",
+      "Highlander LE/XLE/SE/LTD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Land Cruiser",
+    "aliases": [
+      "Land Cruiser Wagon 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "4Runner",
+    "aliases": [
+      "4Runner 2WD",
+      "4Runner 4WD",
+      "4Runner Hybrid 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Tacoma",
+    "aliases": [
+      "Tacoma 2WD",
+      "Tacoma 2WD 2-mode(Power/Normal) w/SS",
+      "Tacoma 2WD 3-mode(Sport/Normal/Eco) w/SS",
+      "Tacoma 4WD",
+      "Tacoma 4WD 2-mode (Power/Normal)",
+      "Tacoma 4WD 3-mode (Sport/Normal/Eco)",
+      "Tacoma 4WD 3-mode (Sport/Normal/Eco) w/SS",
+      "Tacoma 4WD D-CAB MT TRD-ORP/PRO",
+      "Tacoma 4WD Double Cab",
+      "Tacoma 4WD Double Cab Off-Road",
+      "Tacoma 4WD MT",
+      "Tacoma 4WD TRD PRO",
+      "Tacoma Hybrid 4WD",
+      "Tacoma SR5/Sport/Off-Road/Limited 4WD",
+      "Tacoma SR5/Sport/PreRunner 2WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Tundra",
+    "aliases": [
+      "Tundra 2WD",
+      "Tundra 2WD (1 drive mode)",
+      "Tundra 2WD (3 drive mode)",
+      "Tundra 2WD FFV",
+      "Tundra 2WD TRD Perf",
+      "Tundra 4WD",
+      "Tundra 4WD (1 drive mode)",
+      "Tundra 4WD (3 drive mode)",
+      "Tundra 4WD FFV",
+      "Tundra 4WD PRO",
+      "Tundra 4WD TRD Perf",
+      "Tundra Hybrid 2WD",
+      "Tundra Hybrid 2WD TRD Perf",
+      "Tundra Hybrid 4WD",
+      "Tundra Hybrid 4WD PRO",
+      "Tundra Hybrid 4WD PRO TRD Perf",
+      "Tundra Hybrid 4WD TRD Per"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Supra",
+    "aliases": []
+  },
+  {
+    "make": "Toyota",
+    "model": "Sienna",
+    "aliases": [
+      "Sienna 2WD",
+      "Sienna 4WD",
+      "Sienna AWD",
+      "Sienna Hybrid 2WD",
+      "Sienna Hybrid AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Avensis",
+    "aliases": []
+  },
+  {
+    "make": "Toyota",
+    "model": "Auris",
+    "aliases": []
+  },
+  {
+    "make": "Toyota",
+    "model": "C-HR",
+    "aliases": [
+      "C-HR AWD 18inch",
+      "C-HR AWD 20inch"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Hilux",
+    "aliases": []
+  },
+  {
+    "make": "Toyota",
+    "model": "bZ4X",
+    "aliases": [
+      "bZ4X AWD",
+      "bZ4X AWD (18inch Wheels)",
+      "bZ4X AWD (20inch Wheels)",
+      "bZ4X LIMITED",
+      "bZ4X LIMITED AWD",
+      "bZ4X Limited",
+      "bZ4X Limited AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Venza",
+    "aliases": [
+      "Venza 4WD",
+      "Venza AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Toyota",
+    "model": "Sequoia",
+    "aliases": [
+      "Sequoia 2WD",
+      "Sequoia 4WD",
+      "Sequoia 4WD FFV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "Civic",
+    "aliases": [
+      "Civic 2Dr",
+      "Civic 4Dr",
+      "Civic 5Dr",
+      "Civic 5Dr - Type R",
+      "Civic 5Dr Sport",
+      "Civic CNG",
+      "Civic CRX",
+      "Civic CRX HF",
+      "Civic Del Sol",
+      "Civic HB VX",
+      "Civic HF",
+      "Civic HX",
+      "Civic Hybrid",
+      "Civic Natural Gas",
+      "Civic Si 2Dr",
+      "Civic Si 4Dr",
+      "Civic Wagon",
+      "Civic Wagon 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "Accord",
+    "aliases": [
+      "Accord 2.0T Sport/Touring",
+      "Accord Coupe",
+      "Accord Crosstour 2WD",
+      "Accord Crosstour 4WD",
+      "Accord Hybrid",
+      "Accord Hybrid Sport/Touring",
+      "Accord Plug-in Hybrid",
+      "Accord SE",
+      "Accord Sport/Touring",
+      "Accord Wagon"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "CR-V",
+    "aliases": [
+      "CR-V 2WD",
+      "CR-V 4WD",
+      "CR-V AWD",
+      "CR-V AWD TrailSport",
+      "CR-V FWD",
+      "CR-V Hybrid AWD",
+      "CR-V Hybrid FWD",
+      "CR-V e-FCEV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "HR-V",
+    "aliases": [
+      "HR-V 2WD",
+      "HR-V 4WD",
+      "HR-V AWD",
+      "HR-V FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "Jazz",
+    "aliases": []
+  },
+  {
+    "make": "Honda",
+    "model": "Fit",
+    "aliases": [
+      "Fit EV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "Pilot",
+    "aliases": [
+      "Pilot 2WD",
+      "Pilot 4WD",
+      "Pilot AWD",
+      "Pilot AWD Touring/Elite/Black",
+      "Pilot AWD TrailSport",
+      "Pilot FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "Odyssey",
+    "aliases": []
+  },
+  {
+    "make": "Honda",
+    "model": "Ridgeline",
+    "aliases": [
+      "Ridgeline AWD",
+      "Ridgeline AWD TrailSport",
+      "Ridgeline FWD",
+      "Ridgeline Truck 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Honda",
+    "model": "Insight",
+    "aliases": [
+      "Insight Touring"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Qashqai",
+    "aliases": []
+  },
+  {
+    "make": "Nissan",
+    "model": "X-Trail",
+    "aliases": []
+  },
+  {
+    "make": "Nissan",
+    "model": "Juke",
+    "aliases": [
+      "Juke AWD",
+      "Juke Nismo RS",
+      "Juke Nismo RS AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Leaf",
+    "aliases": [
+      "LEAF",
+      "LEAF 75kWh (18 inch alloy Wheels)",
+      "LEAF 75kWh (18 inch steel Wheels)",
+      "LEAF 75kWh (19 inch Wheels)",
+      "LEAF SV",
+      "Leaf (24 kW-hr battery pack)",
+      "Leaf (30 kW-hr battery pack)",
+      "Leaf (40 kW-hr battery pack)",
+      "Leaf (62 kW-hr battery pack)",
+      "Leaf SV/SL (62 kW-hr battery pack)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Micra",
+    "aliases": []
+  },
+  {
+    "make": "Nissan",
+    "model": "Altima",
+    "aliases": [
+      "Altima / Stanza",
+      "Altima AWD",
+      "Altima AWD SR/Platinum",
+      "Altima Coupe",
+      "Altima Hybrid",
+      "Altima SL/SR",
+      "Altima SR",
+      "Altima SR/Platinum",
+      "Altima SV/SL"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Sentra",
+    "aliases": [
+      "Sentra (2-mode)",
+      "Sentra (3-mode)",
+      "Sentra Classic",
+      "Sentra Coupe",
+      "Sentra FE",
+      "Sentra Honeybee",
+      "Sentra Nismo",
+      "Sentra SL/SR",
+      "Sentra SR",
+      "Sentra Wagon",
+      "Sentra Wagon 4WD",
+      "Sentra with Normal/Eco Modes",
+      "Sentra with Sport/Normal/Eco Modes"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Rogue",
+    "aliases": [
+      "Rogue AWD",
+      "Rogue AWD  SV/SL/Platinum",
+      "Rogue AWD Rock Creek",
+      "Rogue AWD SL/Platinum",
+      "Rogue FWD",
+      "Rogue FWD  SV/SL/Platinum",
+      "Rogue FWD SL/Platinum",
+      "Rogue Hybrid  AWD",
+      "Rogue Hybrid  FWD",
+      "Rogue Select AWD",
+      "Rogue Select FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Pathfinder",
+    "aliases": [
+      "Pathfinder 2WD",
+      "Pathfinder 4WD",
+      "Pathfinder 4WD Platinum",
+      "Pathfinder 4WD Rock Creek",
+      "Pathfinder 4WD SL/Platinum",
+      "Pathfinder Armada 2WD",
+      "Pathfinder Armada 4WD",
+      "Pathfinder FE 2WD",
+      "Pathfinder Hybrid 2WD",
+      "Pathfinder Hybrid 4WD",
+      "Pathfinder Van (cargo)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Murano",
+    "aliases": [
+      "Murano 2WD",
+      "Murano AWD",
+      "Murano CrossCabriolet",
+      "Murano FWD",
+      "Murano Hybrid AWD",
+      "Murano Hybrid FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Nissan",
+    "model": "Navara",
+    "aliases": []
+  },
+  {
+    "make": "Nissan",
+    "model": "Ariya",
+    "aliases": [
+      "ARIYA ENG Plus/EVO Plus e-4ORCE 87kWh",
+      "ARIYA ENGAGE FWD 63kWh",
+      "ARIYA ENGAGE e-4ORCE 63kWh",
+      "ARIYA ENGAGE+/EVOLVE+ e-4ORCE 87kWh",
+      "ARIYA EVO Plus/EMP Plus/PRM FWD 87kWh",
+      "ARIYA EVOLVE+ FWD 87kWh",
+      "ARIYA EVOLVE+/EMPOWER+ FWD 87kWh",
+      "ARIYA FWD 63kWh",
+      "ARIYA FWD 87kWh",
+      "ARIYA PLAT Plus e-4ORCE 87kWh 19",
+      "ARIYA PLAT Plus e-4ORCE 87kWh 20",
+      "ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels",
+      "ARIYA PLATINUM+ e-4ORCE 87kWh 20in. Wheels",
+      "ARIYA VENTURE Plus FWD 87kWh",
+      "ARIYA e-4ORCE 63kWh",
+      "ARIYA e-4ORCE 87kWh"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Fiesta",
+    "aliases": [
+      "Fiesta FWD",
+      "Fiesta SFE",
+      "Fiesta SFE FWD",
+      "Fiesta ST FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Focus",
+    "aliases": [
+      "Focus Electric",
+      "Focus FWD",
+      "Focus FWD FFV",
+      "Focus RS AWD",
+      "Focus SFE FWD",
+      "Focus SFE FWD FFV",
+      "Focus ST FWD",
+      "Focus Station Wagon"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Mondeo",
+    "aliases": []
+  },
+  {
+    "make": "Ford",
+    "model": "Mustang",
+    "aliases": [
+      "Mustang Bullitt",
+      "Mustang Convertible",
+      "Mustang Coupe",
+      "Mustang Dark Horse",
+      "Mustang Dark Horse SC",
+      "Mustang GTD",
+      "Mustang HO Convertible",
+      "Mustang HO Coupe",
+      "Mustang Performance Package"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "F-Series",
+    "aliases": [
+      "F-150",
+      "F-150 Lightning 4WD",
+      "F-150 Lightning 4WD ER1",
+      "F-150 Lightning 4WD ER2",
+      "F-150 Lightning 4WD Extended Range",
+      "F-150 Lightning 4WD PRO ER1",
+      "F-150 Lightning 4WD SR",
+      "F-150 Lightning PRO 4WD Extended Range",
+      "F-150 Lightning Platinum 4WD",
+      "F-250",
+      "F-350",
+      "F150",
+      "F150 2.7L 2WD GVWR>6649 LBS",
+      "F150 2.7L 2WD GVWR>6649 LBS PAYLOAD PACKAGE",
+      "F150 2.7L 4WD GVWR>6799 LBS",
+      "F150 2.7L 4WD GVWR>6799 LBS PAYLOAD PACKAGE",
+      "F150 2WD BASE PAYLOAD LT TIRE",
+      "F150 2WD FFV BASE PAYLOAD LT",
+      "F150 2WD FFV BASE PAYLOAD LT TIRE",
+      "F150 3.5L 2WD GVWR>7599 LBS",
+      "F150 3.5L 2WD GVWR>7599 LBS PAYLOAD PACKAGE",
+      "F150 3.5L 4WD GVWR>7599 LBS",
+      "F150 3.5L 4WD GVWR>7599 LBS PAYLOAD PACKAGE",
+      "F150 4WD BASE PAYLOAD LT TIRE",
+      "F150 4WD FFV BASE PAYLOAD LT",
+      "F150 4WD FFV BASE PAYLOAD LT TIRE",
+      "F150 5.0L 2WD FFV GVWR>7599 LBS",
+      "F150 5.0L 2WD FFV GVWR>7599 LBS PAYLOAD PACKAGE",
+      "F150 5.0L 2WD GVWR>7599 LBS",
+      "F150 5.0L 4WD FFV GVWR>7599 LBS",
+      "F150 5.0L 4WD FFV GVWR>7599 LBS PAYLOAD PACKAGE",
+      "F150 5.0L 4WD GVWR>7599 LBS",
+      "F150 CNG",
+      "F150 Dual-fuel 2WD (CNG)",
+      "F150 Dual-fuel 2WD (LPG)",
+      "F150 Dual-fuel 4WD (CNG)",
+      "F150 Dual-fuel 4WD (LPG)",
+      "F150 Pickup 2WD",
+      "F150 Pickup 2WD CNG",
+      "F150 Pickup 2WD FFV",
+      "F150 Pickup 2WD HEV",
+      "F150 Pickup 2WD Limited",
+      "F150 Pickup 4WD",
+      "F150 Pickup 4WD FFV",
+      "F150 Pickup 4WD HEV",
+      "F150 Pickup 4WD Limited",
+      "F150 Pickup 4WD XL/XLT",
+      "F150 Pickup Tremor 4WD",
+      "F150 Pickup Tremor 4WD FFV",
+      "F150 RAPTOR 37 4WD",
+      "F150 RAPTOR 4WD",
+      "F150 RAPTOR R 4WD",
+      "F150 Raptor Pickup 4WD",
+      "F150 SFE 2WD",
+      "F150 STX SE 2WD",
+      "F150 STX SE 2WD FFV",
+      "F250",
+      "F250 Pickup 2WD",
+      "F250 Pickup 2WD CNG",
+      "F250 Pickup 4WD",
+      "F250 Pickup Cab Chassis 2WD",
+      "F350"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Ranger",
+    "aliases": [
+      "Ranger 2WD",
+      "Ranger 2WD FFV",
+      "Ranger 2WD Incomplete",
+      "Ranger 4WD",
+      "Ranger 4WD FFV",
+      "Ranger Pickup 2WD",
+      "Ranger Pickup 4WD",
+      "Ranger Pickup Cab Chassis",
+      "Ranger Pickup Cab Chassis 2WD",
+      "Ranger RAPTOR 4WD",
+      "Ranger Tremor 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Explorer",
+    "aliases": [
+      "Explorer 2WD",
+      "Explorer 2WD FFV",
+      "Explorer 4WD",
+      "Explorer 4WD FFV",
+      "Explorer AWD",
+      "Explorer AWD FFV",
+      "Explorer FFV AWD",
+      "Explorer FWD",
+      "Explorer HEV AWD",
+      "Explorer HEV RWD",
+      "Explorer Platinum HEV AWD",
+      "Explorer Platinum HEV RWD",
+      "Explorer RWD",
+      "Explorer Sport 2WD",
+      "Explorer Sport 2WD FFV",
+      "Explorer Sport 4WD",
+      "Explorer Sport 4WD FFV",
+      "Explorer Timberline AWD",
+      "Explorer Tremor AWD",
+      "Explorer USPS 2WD",
+      "Explorer USPS 2WD FFV",
+      "Explorer USPS 4WD",
+      "Explorer USPS 4WD FFV",
+      "Explorer USPS Electric"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Escape",
+    "aliases": [
+      "Escape 2WD",
+      "Escape 4WD",
+      "Escape 4WD FFV",
+      "Escape AWD",
+      "Escape AWD FFV",
+      "Escape AWD HEV",
+      "Escape FWD",
+      "Escape FWD FFV",
+      "Escape FWD HEV",
+      "Escape FWD PHEV",
+      "Escape Hybrid 2WD",
+      "Escape Hybrid 4WD",
+      "Escape Hybrid AWD",
+      "Escape Hybrid FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Kuga",
+    "aliases": []
+  },
+  {
+    "make": "Ford",
+    "model": "Edge",
+    "aliases": [
+      "Edge AWD",
+      "Edge FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Bronco",
+    "aliases": [
+      "Bronco 4WD",
+      "Bronco Badlands 4WD",
+      "Bronco Black Diamond 4WD",
+      "Bronco Outer Banks 4WD",
+      "Bronco Raptor 4WD",
+      "Bronco Sasquatch 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Puma",
+    "aliases": []
+  },
+  {
+    "make": "Ford",
+    "model": "Galaxy",
+    "aliases": []
+  },
+  {
+    "make": "Ford",
+    "model": "S-Max",
+    "aliases": []
+  },
+  {
+    "make": "Ford",
+    "model": "Transit",
+    "aliases": [
+      "Transit T150 Wagon",
+      "Transit T150 Wagon 2WD FFV",
+      "Transit T150 Wagon 4WD FFV",
+      "Transit T150 Wagon FFV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Transit Connect",
+    "aliases": [
+      "Transit Connect USPS",
+      "Transit Connect Van",
+      "Transit Connect Van 2WD",
+      "Transit Connect Van FFV",
+      "Transit Connect Van FWD",
+      "Transit Connect Wagon FFV",
+      "Transit Connect Wagon FWD",
+      "Transit Connect Wagon LWB FFV",
+      "Transit Connect Wagon LWB FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Expedition",
+    "aliases": [
+      "Expedition 2WD",
+      "Expedition 2WD FFV",
+      "Expedition 4WD",
+      "Expedition 4WD FFV",
+      "Expedition EL 2WD",
+      "Expedition EL 4WD",
+      "Expedition Limo. 2WD FFV",
+      "Expedition MAX 2WD",
+      "Expedition MAX 4WD",
+      "Expedition Timberline AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Ford",
+    "model": "Fusion",
+    "aliases": [
+      "Fusion AWD",
+      "Fusion AWD FFV",
+      "Fusion Energi Plug-in Hybrid",
+      "Fusion FWD",
+      "Fusion FWD FFV",
+      "Fusion Hybrid FWD",
+      "Fusion Hybrid Taxi",
+      "Fusion S FWD",
+      "Fusion Special Service PHEV",
+      "Fusion Special Service Vehicle PHEV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Silverado",
+    "aliases": [
+      "Silverado (with Sport Mode) 2WD",
+      "Silverado (with Sport Mode) 4WD",
+      "Silverado (with Sport Mode) 4WD M6",
+      "Silverado 15 Hybrid 2WD",
+      "Silverado 15 Hybrid 4WD",
+      "Silverado 1500 2WD",
+      "Silverado 1500 4WD",
+      "Silverado 1500 AWD",
+      "Silverado 2500 2WD",
+      "Silverado 2500 2WD (Bifuel)",
+      "Silverado 2500 HD 2WD",
+      "Silverado 2500 HD 2WD CNG",
+      "Silverado 2500 HD 4WD CNG",
+      "Silverado 2WD",
+      "Silverado 4WD",
+      "Silverado 4WD  (Flex Fuel)",
+      "Silverado 4WD 4M",
+      "Silverado 4WD TrailBoss",
+      "Silverado 4WD ZR2",
+      "Silverado 4WD ZR2 (Sport/Off Road)",
+      "Silverado C10 2WD",
+      "Silverado C10 Cab Chassis 2WD",
+      "Silverado C10 XFE 2WD",
+      "Silverado C15 2WD",
+      "Silverado C15 Cab Chassis 2WD",
+      "Silverado C15 XFE 2WD",
+      "Silverado Cab Chassis 2WD",
+      "Silverado Cab Chassis 4WD",
+      "Silverado Classic 15 Hybrid 2WD",
+      "Silverado Classic 15 Hybrid 4WD",
+      "Silverado Classic 1500 2WD",
+      "Silverado Classic 1500 4WD",
+      "Silverado K10 4WD",
+      "Silverado K10 4WD TrailBoss",
+      "Silverado K10 Cab Chassis 4WD",
+      "Silverado K15 4WD",
+      "Silverado K15 Cab Chassis 4WD",
+      "Silverado LD C15 2WD",
+      "Silverado LD K15 4WD",
+      "Silverado Mud Terrain Tires (Sport Mode) 4WD",
+      "Silverado Mud Terrain Tires (with Sport Mode) 4WD",
+      "Silverado Mud Terrain Tires 4WD",
+      "Silverado Mud Terrain Tires 4WD (Sport/off road)",
+      "Silverado Mud Terrain Tires 4WD 4M",
+      "Silverado Mud Terrain Tires 4WD FFV",
+      "Silverado SS 1500 AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Tahoe",
+    "aliases": [
+      "Tahoe 1500 2WD",
+      "Tahoe 1500 4WD",
+      "Tahoe 1500 AWD",
+      "Tahoe 1500 XFE 2WD",
+      "Tahoe 2WD",
+      "Tahoe 4WD",
+      "Tahoe C10 2WD",
+      "Tahoe C1500 2WD",
+      "Tahoe Hybrid 2WD",
+      "Tahoe Hybrid 4WD",
+      "Tahoe K10 4WD",
+      "Tahoe K1500 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Suburban",
+    "aliases": [
+      "Suburban 1500 2WD",
+      "Suburban 1500 4WD",
+      "Suburban 1500 AWD",
+      "Suburban 2500 2WD",
+      "Suburban 2500 4WD",
+      "Suburban 2WD",
+      "Suburban 4WD",
+      "Suburban C10 2WD",
+      "Suburban C1500 2WD",
+      "Suburban K10 4WD",
+      "Suburban K1500 4WD",
+      "Suburban V1500 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Camaro",
+    "aliases": []
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Corvette",
+    "aliases": [
+      "Corvette Convertible",
+      "Corvette E-RAY",
+      "Corvette E-Ray",
+      "Corvette Grand Sport",
+      "Corvette Grand Sport X Hybrid",
+      "Corvette Z06",
+      "Corvette Z06 Carbon Aero",
+      "Corvette ZR1",
+      "Corvette ZR1X",
+      "Corvette ZR1X Hybrid"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "aliases": [
+      "Malibu Hybrid",
+      "Malibu Limited",
+      "Malibu Maxx",
+      "Malibu eAssist"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Impala",
+    "aliases": [
+      "Impala Bi-Fuel  (CNG)",
+      "Impala Limited",
+      "Impala Police",
+      "Impala eAssist"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Cruze",
+    "aliases": [
+      "Cruze Eco",
+      "Cruze Hatchback",
+      "Cruze Limited",
+      "Cruze Limited  Eco",
+      "Cruze Premier",
+      "Cruze Premier Hatchback"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Equinox",
+    "aliases": [
+      "Equinox AWD",
+      "Equinox EV AWD",
+      "Equinox EV AWD (11 kW Charger)",
+      "Equinox EV AWD (19 kW Charger)",
+      "Equinox EV FWD",
+      "Equinox FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Traverse",
+    "aliases": [
+      "Traverse AWD",
+      "Traverse FWD",
+      "Traverse Limited AWD",
+      "Traverse Limited FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Trax",
+    "aliases": [
+      "Trax AWD",
+      "Trax FFV",
+      "Trax FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Blazer",
+    "aliases": [
+      "Blazer 1500 4WD",
+      "Blazer 2WD",
+      "Blazer 4WD",
+      "Blazer AWD",
+      "Blazer FWD",
+      "Blazer V1500 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Bolt",
+    "query": "Chevrolet Bolt",
+    "aliases": [
+      "BOLT",
+      "Bolt EV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Opel",
+    "model": "Astra",
+    "aliases": []
+  },
+  {
+    "make": "Opel",
+    "model": "Corsa",
+    "aliases": []
+  },
+  {
+    "make": "Opel",
+    "model": "Insignia",
+    "aliases": []
+  },
+  {
+    "make": "Opel",
+    "model": "Zafira",
+    "aliases": []
+  },
+  {
+    "make": "Opel",
+    "model": "Meriva",
+    "aliases": []
+  },
+  {
+    "make": "Opel",
+    "model": "Mokka",
+    "aliases": []
+  },
+  {
+    "make": "Opel",
+    "model": "Vectra",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Clio",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Mégane",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Scénic",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Twingo",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Captur",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Kadjar",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Koleos",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Kangoo",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Zoe",
+    "aliases": []
+  },
+  {
+    "make": "Renault",
+    "model": "Espace",
+    "aliases": []
+  },
+  {
+    "make": "Peugeot",
+    "model": "208",
+    "aliases": []
+  },
+  {
+    "make": "Peugeot",
+    "model": "308",
+    "aliases": []
+  },
+  {
+    "make": "Peugeot",
+    "model": "508",
+    "aliases": []
+  },
+  {
+    "make": "Peugeot",
+    "model": "2008",
+    "aliases": []
+  },
+  {
+    "make": "Peugeot",
+    "model": "3008",
+    "aliases": []
+  },
+  {
+    "make": "Peugeot",
+    "model": "5008",
+    "aliases": []
+  },
+  {
+    "make": "Citroën",
+    "model": "C3",
+    "aliases": []
+  },
+  {
+    "make": "Citroën",
+    "model": "C4",
+    "aliases": []
+  },
+  {
+    "make": "Citroën",
+    "model": "C5",
+    "aliases": []
+  },
+  {
+    "make": "Citroën",
+    "model": "Berlingo",
+    "aliases": []
+  },
+  {
+    "make": "Škoda",
+    "model": "Octavia",
+    "aliases": []
+  },
+  {
+    "make": "Škoda",
+    "model": "Fabia",
+    "aliases": []
+  },
+  {
+    "make": "Škoda",
+    "model": "Superb",
+    "aliases": []
+  },
+  {
+    "make": "Škoda",
+    "model": "Kodiaq",
+    "aliases": []
+  },
+  {
+    "make": "Škoda",
+    "model": "Karoq",
+    "aliases": []
+  },
+  {
+    "make": "Škoda",
+    "model": "Kamiq",
+    "aliases": []
+  },
+  {
+    "make": "Škoda",
+    "model": "Enyaq",
+    "aliases": []
+  },
+  {
+    "make": "SEAT",
+    "model": "Ibiza",
+    "aliases": []
+  },
+  {
+    "make": "SEAT",
+    "model": "León",
+    "aliases": []
+  },
+  {
+    "make": "SEAT",
+    "model": "Alhambra",
+    "aliases": []
+  },
+  {
+    "make": "SEAT",
+    "model": "Ateca",
+    "aliases": []
+  },
+  {
+    "make": "SEAT",
+    "model": "Arona",
+    "aliases": []
+  },
+  {
+    "make": "SEAT",
+    "model": "Tarraco",
+    "aliases": []
+  },
+  {
+    "make": "Hyundai",
+    "model": "i10",
+    "aliases": []
+  },
+  {
+    "make": "Hyundai",
+    "model": "i20",
+    "aliases": []
+  },
+  {
+    "make": "Hyundai",
+    "model": "i30",
+    "aliases": []
+  },
+  {
+    "make": "Hyundai",
+    "model": "Elantra",
+    "aliases": [
+      "Elantra Blue",
+      "Elantra Coupe",
+      "Elantra GT",
+      "Elantra Hatchback",
+      "Elantra Hybrid",
+      "Elantra Hybrid Blue",
+      "Elantra Limited",
+      "Elantra N",
+      "Elantra SE",
+      "Elantra Touring",
+      "Elantra Wagon",
+      "Elantra non-ISG",
+      "Elantra w/Stop-Start"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Sonata",
+    "aliases": [
+      "Sonata (Y-3)",
+      "Sonata AWD",
+      "Sonata FWD",
+      "Sonata FWD w/Stop-Start",
+      "Sonata Hybrid",
+      "Sonata Hybrid Blue",
+      "Sonata Hybrid Limited",
+      "Sonata Hybrid SE",
+      "Sonata Limited",
+      "Sonata Plug-in Hybrid",
+      "Sonata SE",
+      "Sonata Sport Limited"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Tucson",
+    "aliases": [
+      "Tucson 2WD",
+      "Tucson 4WD",
+      "Tucson AWD",
+      "Tucson Eco AWD",
+      "Tucson Eco FWD",
+      "Tucson FWD",
+      "Tucson Fuel Cell",
+      "Tucson Hybrid",
+      "Tucson Hybrid Blue",
+      "Tucson Plug-in Hybrid"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Santa Fe",
+    "aliases": [
+      "Santa Fe 2WD",
+      "Santa Fe 4WD",
+      "Santa Fe AWD",
+      "Santa Fe AWD XRT",
+      "Santa Fe FWD",
+      "Santa Fe Hybrid",
+      "Santa Fe Hybrid AWD",
+      "Santa Fe Hybrid Blue",
+      "Santa Fe Hybrid FWD",
+      "Santa Fe Plug-in Hybrid",
+      "Santa Fe Sport 2WD",
+      "Santa Fe Sport 4WD",
+      "Santa Fe Sport AWD",
+      "Santa Fe Sport FWD",
+      "Santa Fe Sport Ultimate AWD",
+      "Santa Fe Sport Ultimate FWD",
+      "Santa Fe Ultimate 2WD",
+      "Santa Fe Ultimate 4WD",
+      "Santa Fe Ultimate AWD",
+      "Santa Fe Ultimate FWD",
+      "Santa Fe XL AWD",
+      "Santa Fe XL FWD",
+      "Santa Fe XL Ultimate AWD",
+      "Santa Fe XL Ultimate FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Kona",
+    "aliases": [
+      "Kona AWD",
+      "Kona AWD SX2 1.6T 8AT AWD",
+      "Kona AWD w/Stop-Start",
+      "Kona Electric",
+      "Kona Electric (17 inch Wheels)",
+      "Kona Electric (19 inch Wheels)",
+      "Kona Electric Long Range",
+      "Kona Electric Standard Range",
+      "Kona FWD",
+      "Kona FWD SX2 1.6T 8AT FWD",
+      "Kona FWD w/Stop-Start",
+      "Kona N"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Ioniq",
+    "aliases": [
+      "Ioniq Blue",
+      "Ioniq Electric",
+      "Ioniq Plug-in Hybrid"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Ioniq 5",
+    "aliases": [
+      "Ioniq 5 AWD (19 inch Wheels)",
+      "Ioniq 5 AWD (19inch Wheels)",
+      "Ioniq 5 AWD (20 inch Wheels)",
+      "Ioniq 5 AWD (20inch Wheels)",
+      "Ioniq 5 AWD (Long Range)",
+      "Ioniq 5 AWD XRT",
+      "Ioniq 5 Long range AWD",
+      "Ioniq 5 Long range RWD",
+      "Ioniq 5 N",
+      "Ioniq 5 RWD",
+      "Ioniq 5 RWD (Long Range)",
+      "Ioniq 5 RWD (Standard Range)",
+      "Ioniq 5 Robo taxi",
+      "Ioniq 5 Standard range",
+      "Ioniq 5 Standard range RWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Ioniq 6",
+    "aliases": [
+      "Ioniq 6 AWD (18 inch Wheels)",
+      "Ioniq 6 AWD (20 inch Wheels)",
+      "Ioniq 6 Long range AWD (18 inch Wheels)",
+      "Ioniq 6 Long range AWD (20 inch Wheels)",
+      "Ioniq 6 Long range RWD (18 inch Wheels)",
+      "Ioniq 6 Long range RWD (20 inch Wheels)",
+      "Ioniq 6 N",
+      "Ioniq 6 RWD (18 inch Wheels)",
+      "Ioniq 6 RWD (20 inch Wheels)",
+      "Ioniq 6 Standard Range",
+      "Ioniq 6 Standard Range RWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Hyundai",
+    "model": "Palisade",
+    "aliases": [
+      "Palisade AWD",
+      "Palisade FWD",
+      "Palisade Hybrid AWD",
+      "Palisade Hybrid FWD",
+      "Palisade Hybrid FWD Blue",
+      "Palisade XRT Pro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "Picanto",
+    "aliases": []
+  },
+  {
+    "make": "Kia",
+    "model": "Rio",
+    "aliases": [
+      "Rio Eco"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "Ceed",
+    "aliases": [
+      "Cee'D"
+    ]
+  },
+  {
+    "make": "Kia",
+    "model": "Sportage",
+    "aliases": [
+      "Sportage 2WD",
+      "Sportage 4WD",
+      "Sportage AWD",
+      "Sportage FE AWD",
+      "Sportage FE FWD",
+      "Sportage FWD",
+      "Sportage Hybrid AWD",
+      "Sportage Hybrid FWD",
+      "Sportage Plug-in Hybrid",
+      "Sportage SX AWD",
+      "Sportage SX FWD",
+      "Sportage X-pro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "Sorento",
+    "aliases": [
+      "Sorento 2WD",
+      "Sorento 4WD",
+      "Sorento AWD",
+      "Sorento FE AWD",
+      "Sorento FWD",
+      "Sorento Hybrid",
+      "Sorento Hybrid AWD",
+      "Sorento Hybrid FWD",
+      "Sorento Plug-in Hybrid"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "Soul",
+    "aliases": [
+      "Soul ECO dynamics",
+      "Soul Eco",
+      "Soul Eco dynamics",
+      "Soul Electric"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "Niro",
+    "aliases": [
+      "Niro Electric",
+      "Niro FE",
+      "Niro Plug-in Hybrid",
+      "Niro Touring"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "Stinger",
+    "aliases": [
+      "Stinger AWD",
+      "Stinger RWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "Telluride",
+    "aliases": [
+      "Telluride AWD",
+      "Telluride FE Hybrid",
+      "Telluride FWD",
+      "Telluride Hybrid AWD",
+      "Telluride Hybrid FWD",
+      "Telluride X-Pro"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "EV6",
+    "aliases": [
+      "EV6 AWD (Long Range)",
+      "EV6 AWD GT",
+      "EV6 Long Range AWD (19 inch Wheels)",
+      "EV6 Long Range AWD (19 inch tires)",
+      "EV6 Long Range AWD (20 inch Wheels)",
+      "EV6 Long Range AWD (20 inch tires)",
+      "EV6 Long Range RWD",
+      "EV6 RWD (Long Range)",
+      "EV6 RWD (Standard Range)",
+      "EV6 Standard Range RWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Kia",
+    "model": "EV9",
+    "aliases": [
+      "EV9 GT",
+      "EV9 Long Range AWD",
+      "EV9 Long Range AWD GT-Line",
+      "EV9 Long Range RWD",
+      "EV9 Standard Range RWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mazda",
+    "model": "Mazda2",
+    "query": "Mazda2",
+    "aliases": [
+      "2",
+      "Mazda 2"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mazda",
+    "model": "Mazda3",
+    "query": "Mazda3",
+    "aliases": [
+      "3",
+      "3 4-Door",
+      "3 4-Door 2WD",
+      "3 4-Door 4WD",
+      "3 5-Door",
+      "3 5-Door 2WD",
+      "3 5-Door 4WD",
+      "3 DI 4-Door",
+      "3 DI 5-Door",
+      "Mazda 3"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mazda",
+    "model": "Mazda6",
+    "query": "Mazda6",
+    "aliases": [
+      "6",
+      "6 Sport Wagon",
+      "Mazda 6"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mazda",
+    "model": "CX-3",
+    "aliases": [
+      "CX-3 2WD",
+      "CX-3 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mazda",
+    "model": "CX-5",
+    "aliases": [
+      "CX-5 2WD",
+      "CX-5 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mazda",
+    "model": "CX-30",
+    "aliases": [
+      "CX-30 2WD",
+      "CX-30 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mazda",
+    "model": "MX-5",
+    "aliases": [
+      "MX-5 Miata",
+      "MX-5 Miata RF",
+      "MX-5 RF",
+      "Miata"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Subaru",
+    "model": "Impreza",
+    "aliases": [
+      "Impreza 4-Door",
+      "Impreza 5-Door",
+      "Impreza AWD",
+      "Impreza Sport 4-Door",
+      "Impreza Sport 5-Door",
+      "Impreza Sport AWD",
+      "Impreza Wagon",
+      "Impreza Wagon AWD",
+      "Impreza Wagon/Outback SPT AWD",
+      "Impreza Wagon/Outback Sport",
+      "Impreza Wagon/Outback Sport AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Subaru",
+    "model": "Legacy",
+    "aliases": [
+      "Legacy 4WD",
+      "Legacy 4WD Turbo",
+      "Legacy AWD",
+      "Legacy AWD (incl. Outback)",
+      "Legacy AWD Turbo",
+      "Legacy Turbo",
+      "Legacy Wagon",
+      "Legacy Wagon 4WD",
+      "Legacy Wagon AWD",
+      "Legacy Wagon AWD (incl. Outback)",
+      "Legacy Wagon AWD Turbo"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Subaru",
+    "model": "Outback",
+    "aliases": [
+      "Outback AWD",
+      "Outback Wagon AWD",
+      "Outback Wilderness AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Subaru",
+    "model": "Forester",
+    "aliases": [
+      "Forester AWD",
+      "Forester Hybrid AWD",
+      "Forester Sport/Touring AWD",
+      "Forester Wilderness AWD",
+      "Forester Wilderness Hybrid AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Subaru",
+    "model": "Crosstrek",
+    "aliases": [
+      "Crosstrek AWD",
+      "Crosstrek Hybrid AWD",
+      "Crosstrek Wilderness AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Subaru",
+    "model": "BRZ",
+    "aliases": [
+      "BRZ tS"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Lancer",
+    "aliases": [
+      "Lancer 4WD",
+      "Lancer AWD",
+      "Lancer Evolution",
+      "Lancer Sportback"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Outlander",
+    "aliases": [
+      "Outlander 2WD",
+      "Outlander 4WD",
+      "Outlander PHEV",
+      "Outlander Sport 2WD",
+      "Outlander Sport 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Pajero",
+    "aliases": []
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "ASX",
+    "aliases": []
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Eclipse Cross",
+    "aliases": [
+      "Eclipse Cross 2WD",
+      "Eclipse Cross 4WD",
+      "Eclipse Cross ES 2WD",
+      "Eclipse Cross ES 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "L200",
+    "aliases": []
+  },
+  {
+    "make": "Volvo",
+    "model": "S60",
+    "aliases": [
+      "S60 AWD",
+      "S60 AWD PHEV",
+      "S60 B5",
+      "S60 B5 AWD",
+      "S60 CC AWD",
+      "S60 FWD",
+      "S60 Inscription AWD",
+      "S60 Inscription FWD",
+      "S60 PoleStar AWD",
+      "S60 Polestar AWD",
+      "S60 R AWD",
+      "S60 T8 AWD",
+      "S60 T8 AWD Recharge",
+      "S60 T8 AWD Recharge ext. Range"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "S80",
+    "aliases": [
+      "S80 AWD",
+      "S80 FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "S90",
+    "aliases": [
+      "S90 AWD",
+      "S90 AWD PHEV",
+      "S90 B5",
+      "S90 B6 AWD",
+      "S90 FWD",
+      "S90 T8 AWD",
+      "S90 T8 AWD Recharge",
+      "S90 T8 AWD Recharge ext. Range"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "V40",
+    "aliases": []
+  },
+  {
+    "make": "Volvo",
+    "model": "V60",
+    "aliases": [
+      "V60 AWD",
+      "V60 AWD PHEV",
+      "V60 CC AWD",
+      "V60 CC FWD",
+      "V60 FWD",
+      "V60 PoleStar AWD",
+      "V60 Polestar AWD",
+      "V60 T8 AWD",
+      "V60 T8 AWD Recharge",
+      "V60 T8 AWD Recharge ext. Range"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "V70",
+    "aliases": [
+      "V70 AWD",
+      "V70 FWD",
+      "V70 R AWD",
+      "V70 XC AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "V90",
+    "aliases": [
+      "V90 AWD",
+      "V90 CC AWD",
+      "V90 FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "XC40",
+    "aliases": [
+      "XC40 AWD",
+      "XC40 AWD BEV",
+      "XC40 B4",
+      "XC40 B5 AWD",
+      "XC40 FWD",
+      "XC40 Recharge",
+      "XC40 Recharge twin",
+      "XC40 T4",
+      "XC40 T5 AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "XC60",
+    "aliases": [
+      "XC60 AWD",
+      "XC60 AWD PHEV",
+      "XC60 B5",
+      "XC60 B5 AWD",
+      "XC60 B6 AWD",
+      "XC60 FWD",
+      "XC60 T8 AWD",
+      "XC60 T8 AWD Recharge",
+      "XC60 T8 AWD Recharge ext. Range"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Volvo",
+    "model": "XC90",
+    "aliases": [
+      "XC90 AWD",
+      "XC90 AWD PHEV",
+      "XC90 B5 AWD",
+      "XC90 B6 AWD",
+      "XC90 FWD",
+      "XC90 T5",
+      "XC90 T5 AWD",
+      "XC90 T6 AWD",
+      "XC90 T8 AWD",
+      "XC90 T8 AWD Recharge",
+      "XC90 T8 AWD Recharge ext. Range"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Tesla",
+    "model": "Model 3",
+    "aliases": [
+      "Model 3 AWD",
+      "Model 3 Long Range",
+      "Model 3 Long Range  AWD",
+      "Model 3 Long Range  AWD Performance",
+      "Model 3 Long Range AWD",
+      "Model 3 Long Range AWD Performance",
+      "Model 3 Long Range AWD-E",
+      "Model 3 Long Range Performance AWD (18in)",
+      "Model 3 Long Range Performance AWD (19in)",
+      "Model 3 Long Range Performance AWD (20in)",
+      "Model 3 Long Range RWD",
+      "Model 3 Long Range RWD-I (19in wheels)",
+      "Model 3 Mid Range",
+      "Model 3 Performance",
+      "Model 3 Performance AWD",
+      "Model 3 Premium AWD",
+      "Model 3 Premium RWD",
+      "Model 3 RWD",
+      "Model 3 Standard RWD",
+      "Model 3 Standard Range",
+      "Model 3 Standard Range Plus",
+      "Model 3 Standard Range Plus RWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Tesla",
+    "model": "Model Y",
+    "aliases": [
+      "Model Y AWD",
+      "Model Y L (20in Wheels)",
+      "Model Y Long Range",
+      "Model Y Long Range AWD",
+      "Model Y Long Range AWD-I",
+      "Model Y Long Range RWD",
+      "Model Y Performance",
+      "Model Y Performance AWD",
+      "Model Y Performance AWD (21in Wheels)",
+      "Model Y Premium AWD",
+      "Model Y Premium RWD",
+      "Model Y RWD",
+      "Model Y Standard AWD",
+      "Model Y Standard RWD (18in Wheels)",
+      "Model Y Standard RWD (19in Wheels)",
+      "Model Y Standard Range RWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Tesla",
+    "model": "Model S",
+    "aliases": [
+      "Model S (40 kW-hr battery pack)",
+      "Model S (60 kW-hr battery pack)",
+      "Model S (70 kW-hr battery pack)",
+      "Model S (75 kW-hr battery pack)",
+      "Model S (85 kW-hr battery pack)",
+      "Model S (90 kW-hr battery pack)",
+      "Model S 100D",
+      "Model S 75D",
+      "Model S 75kWh",
+      "Model S AWD",
+      "Model S AWD (85 kW-hr battery pack)",
+      "Model S AWD - 100D",
+      "Model S AWD - 60D",
+      "Model S AWD - 70D",
+      "Model S AWD - 75D",
+      "Model S AWD - 85D",
+      "Model S AWD - 90D",
+      "Model S AWD - P100D",
+      "Model S AWD - P85D",
+      "Model S AWD - P90D",
+      "Model S Long Range",
+      "Model S Long Range Plus",
+      "Model S P100D",
+      "Model S Performance",
+      "Model S Performance (19in Wheels)",
+      "Model S Performance (21in Wheels)",
+      "Model S Plaid",
+      "Model S Plaid (19 inch wheels)",
+      "Model S Plaid (19in wheels)",
+      "Model S Plaid (21 inch wheels)",
+      "Model S Plaid (21in wheels)",
+      "Model S Plaid (21inch wheels)",
+      "Model S RWD",
+      "Model S Standard Range"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Tesla",
+    "model": "Model X",
+    "aliases": [
+      "Model X 100D",
+      "Model X 75D",
+      "Model X AWD",
+      "Model X AWD - 100D",
+      "Model X AWD - 60D",
+      "Model X AWD - 75D",
+      "Model X AWD - 90D",
+      "Model X AWD - P100D",
+      "Model X AWD - P90D",
+      "Model X Long Range",
+      "Model X Long Range Plus",
+      "Model X P100D",
+      "Model X Performance",
+      "Model X Performance (20in Wheels)",
+      "Model X Performance (22in Wheels)",
+      "Model X Plaid",
+      "Model X Plaid (20 inch wheels)",
+      "Model X Plaid (20in wheels)",
+      "Model X Plaid (22 inch wheels)",
+      "Model X Plaid (22in wheels)",
+      "Model X RWD",
+      "Model X Standard Range"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Tesla",
+    "model": "Cybertruck",
+    "aliases": [
+      "Cybertruck AWD",
+      "Cybertruck Dual Motor AWD",
+      "Cybertruck Long Range",
+      "Cybertruck Long Range (20in Cyber wheels)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "IS",
+    "aliases": [
+      "IS 200t",
+      "IS 250",
+      "IS 250 AWD",
+      "IS 250 C",
+      "IS 250/IS 250C",
+      "IS 300",
+      "IS 300 AWD",
+      "IS 350",
+      "IS 350 AWD",
+      "IS 350 C",
+      "IS 350/IS 350C",
+      "IS 500",
+      "IS F"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "ES",
+    "aliases": [
+      "ES 250",
+      "ES 250 AWD",
+      "ES 300",
+      "ES 300h",
+      "ES 330",
+      "ES 350",
+      "ES 350 F Sport",
+      "ES 350e (19 inch Wheels)",
+      "ES 350e (21 inch Wheels)",
+      "ES 350h",
+      "ES 350h AWD",
+      "ES 500e AWD (19 inch Wheels)",
+      "ES 500e AWD (21 inch Wheels)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "GS",
+    "aliases": [
+      "GS 200t",
+      "GS 200t F Sport",
+      "GS 300",
+      "GS 300 4WD",
+      "GS 300 F Sport",
+      "GS 300/GS 400",
+      "GS 300/GS 430",
+      "GS 350",
+      "GS 350 AWD",
+      "GS 350 F Sport",
+      "GS 430",
+      "GS 450h",
+      "GS 460",
+      "GS F",
+      "GS300"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "LS",
+    "aliases": [
+      "LS 400",
+      "LS 430",
+      "LS 460",
+      "LS 460 AWD",
+      "LS 460 L",
+      "LS 460 L AWD",
+      "LS 500",
+      "LS 500 AWD",
+      "LS 500h",
+      "LS 500h AWD",
+      "LS 600h L"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "NX",
+    "aliases": [
+      "NX 200t",
+      "NX 200t AWD",
+      "NX 200t AWD F Sport",
+      "NX 250",
+      "NX 250 AWD",
+      "NX 300",
+      "NX 300 AWD",
+      "NX 300 AWD F Sport",
+      "NX 300h",
+      "NX 300h AWD",
+      "NX 350 AWD",
+      "NX 350 AWD F Sport",
+      "NX 350h",
+      "NX 350h AWD",
+      "NX 450h Plus AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "RX",
+    "aliases": [
+      "RX 300",
+      "RX 300 4WD",
+      "RX 330 2WD",
+      "RX 330 4WD",
+      "RX 350",
+      "RX 350 2WD",
+      "RX 350 4WD",
+      "RX 350 AWD",
+      "RX 350 L",
+      "RX 350 L AWD",
+      "RX 350h AWD",
+      "RX 400h 2WD",
+      "RX 400h 4WD",
+      "RX 450h",
+      "RX 450h AWD",
+      "RX 450h L AWD",
+      "RX 450h Plus AWD",
+      "RX 500h AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "UX",
+    "aliases": [
+      "UX 200",
+      "UX 250h",
+      "UX 250h AWD",
+      "UX 300h",
+      "UX 300h AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Lexus",
+    "model": "LX",
+    "aliases": [
+      "LX 450",
+      "LX 470",
+      "LX 570",
+      "LX 600",
+      "LX 700h"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Suzuki",
+    "model": "Swift",
+    "aliases": [
+      "Swift GA",
+      "Swift GT",
+      "Swift GTI",
+      "Swift x"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Suzuki",
+    "model": "Vitara",
+    "aliases": [
+      "Vitara 2 Door",
+      "Vitara 2 Door 4WD",
+      "Vitara 2Door",
+      "Vitara 2Door 2WD",
+      "Vitara 2Door 4WD",
+      "Vitara 4 Door",
+      "Vitara 4 Door 4WD",
+      "Vitara 4Door",
+      "Vitara 4Door 2WD",
+      "Vitara 4Door 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Suzuki",
+    "model": "Jimny",
+    "aliases": []
+  },
+  {
+    "make": "Suzuki",
+    "model": "SX4",
+    "aliases": [
+      "SX4 AWD",
+      "SX4 Sedan",
+      "SX4 Sport",
+      "SX4 Sport/Anniversary Edition"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Suzuki",
+    "model": "Ignis",
+    "aliases": []
+  },
+  {
+    "make": "Dacia",
+    "model": "Duster",
+    "aliases": []
+  },
+  {
+    "make": "Dacia",
+    "model": "Sandero",
+    "aliases": []
+  },
+  {
+    "make": "Dacia",
+    "model": "Logan",
+    "aliases": []
+  },
+  {
+    "make": "Dacia",
+    "model": "Jogger",
+    "aliases": []
+  },
+  {
+    "make": "Fiat",
+    "model": "500",
+    "aliases": [
+      "500 Abarth",
+      "500 Cabrio",
+      "500C",
+      "500C Abarth"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Fiat",
+    "model": "Panda",
+    "aliases": []
+  },
+  {
+    "make": "Fiat",
+    "model": "Punto",
+    "aliases": []
+  },
+  {
+    "make": "Fiat",
+    "model": "Tipo",
+    "aliases": []
+  },
+  {
+    "make": "Fiat",
+    "model": "Ducato",
+    "aliases": []
+  },
+  {
+    "make": "Fiat",
+    "model": "Doblò",
+    "aliases": []
+  },
+  {
+    "make": "Jeep",
+    "model": "Wrangler",
+    "aliases": [
+      "Wrangler 2WD",
+      "Wrangler 2dr 4WD",
+      "Wrangler 4WD",
+      "Wrangler 4dr 4WD",
+      "Wrangler 4dr 4xe",
+      "Wrangler 4dr EcoDiesel 4WD",
+      "Wrangler Rubic 4dr EcoDiesel 4WD",
+      "Wrangler Rubicon 2dr 4WD",
+      "Wrangler Rubicon 4dr 4WD",
+      "Wrangler Unlimited 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jeep",
+    "model": "Grand Cherokee",
+    "aliases": [
+      "Grand Cherokee 2WD",
+      "Grand Cherokee 4WD",
+      "Grand Cherokee 4xe",
+      "Grand Cherokee L 2WD",
+      "Grand Cherokee L 4WD",
+      "Grand Cherokee SRT 4WD",
+      "Grand Cherokee SRT8",
+      "Grand Cherokee SRT8 4WD",
+      "Grand Cherokee SRT8 AWD",
+      "Grand Cherokee TrackHawk 4WD",
+      "Grand Cherokee Trackhawk 4WD",
+      "Grand Cherokee WK 2WD",
+      "Grand Cherokee WK 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jeep",
+    "model": "Cherokee",
+    "aliases": [
+      "Cherokee 2WD",
+      "Cherokee 4WD",
+      "Cherokee 4WD Active Drive II",
+      "Cherokee AWD",
+      "Cherokee FWD",
+      "Cherokee Trailhawk 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jeep",
+    "model": "Compass",
+    "aliases": [
+      "Compass 2WD",
+      "Compass 4WD",
+      "Compass FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jeep",
+    "model": "Renegade",
+    "aliases": [
+      "Renegade 2WD",
+      "Renegade 4WD",
+      "Renegade Trailhawk 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jeep",
+    "model": "Gladiator",
+    "aliases": [
+      "Gladiator 4WD",
+      "Gladiator EcoDiesel 4WD",
+      "Gladiator Pickup 4WD",
+      "Gladiator Rubic EcoDiesel 4WD",
+      "Gladiator Rubicon EcoDiesel 4WD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Dodge",
+    "model": "Charger",
+    "aliases": [
+      "Charger 2-Dr Daytona R/T AWD 18in",
+      "Charger 2-Dr Daytona R/T AWD 20in Goodyear",
+      "Charger 2-Dr Daytona R/T AWD 20in Nexen",
+      "Charger 2-Dr Daytona Scat Pack Track Pack AWD",
+      "Charger 2-Dr Daytona Scat Pack Track Pack AWD A/S",
+      "Charger AWD",
+      "Charger Daytona R/T AWD 245/55ZR18",
+      "Charger Daytona R/T AWD 255/45R20",
+      "Charger Daytona R/T AWD 275/40R20",
+      "Charger Daytona R/T AWD 305/35ZR20",
+      "Charger Daytona Scat Pack AWD 305/35ZR20",
+      "Charger Daytona Scat Pack AWD 325/35ZR20 Rear",
+      "Charger Daytona Scat Pack AWD 325/35ZR20 Rear A/S",
+      "Charger GLH-S",
+      "Charger R/T AWD",
+      "Charger SRT",
+      "Charger SRT Widebody",
+      "Charger SRT8",
+      "Charger Scat Pack AWD",
+      "Charger Widebody"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Dodge",
+    "model": "Challenger",
+    "aliases": [
+      "Challenger AWD",
+      "Challenger GT",
+      "Challenger SRT",
+      "Challenger SRT Demon 170",
+      "Challenger SRT Widebody",
+      "Challenger SRT8",
+      "Challenger Widebody"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Dodge",
+    "model": "Durango",
+    "aliases": [
+      "Durango 2WD",
+      "Durango 4WD",
+      "Durango AWD",
+      "Durango HEV",
+      "Durango RWD",
+      "Durango SRT AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "GMC",
+    "model": "Sierra",
+    "aliases": [
+      "SIERRA EV Ext Range (11kW Charger)",
+      "SIERRA EV Ext Range (19kW Charger)",
+      "SIERRA EV Std Range (11kW Charger)",
+      "Sierra 15 Hybrid 2WD",
+      "Sierra 15 Hybrid 4WD",
+      "Sierra 1500 2WD",
+      "Sierra 1500 4WD",
+      "Sierra 1500 AWD",
+      "Sierra 2500 2WD",
+      "Sierra 2500 4WD",
+      "Sierra 2500 HD 2WD CNG",
+      "Sierra 2500 HD 4WD CNG",
+      "Sierra 2500 Hd 2WD",
+      "Sierra 2WD",
+      "Sierra 2WD with Sport Mode",
+      "Sierra 4WD",
+      "Sierra 4WD (Municipal)",
+      "Sierra 4WD AT4",
+      "Sierra 4WD AT4X",
+      "Sierra 4WD AT4X with Sport Mode",
+      "Sierra 4WD FFV",
+      "Sierra 4WD with Sport Mode",
+      "Sierra C10 2WD",
+      "Sierra C10 Cab Chassis 2WD",
+      "Sierra C10 XFE 2WD",
+      "Sierra C15 2WD",
+      "Sierra C15 Cab Chassis 2WD",
+      "Sierra C15 XFE 2WD",
+      "Sierra Cab Chassis 2WD",
+      "Sierra Cab Chassis 4WD",
+      "Sierra Classic 15 Hybrid 2WD",
+      "Sierra Classic 15 Hybrid 4WD",
+      "Sierra Classic 1500 2WD",
+      "Sierra Classic 1500 4WD",
+      "Sierra Classic 1500 AWD",
+      "Sierra Denali 1500 AWD",
+      "Sierra EV",
+      "Sierra EV Ext Range (11kW Chgr)",
+      "Sierra K10 4WD",
+      "Sierra K10 4WD AT4",
+      "Sierra K10 Cab Chassis 4WD",
+      "Sierra K15 4WD",
+      "Sierra K15 AWD",
+      "Sierra K15 Cab Chassis 4WD",
+      "Sierra LTD C15 2WD",
+      "Sierra LTD K15 4WD",
+      "Sierra Mud Terrain Tires 4WD",
+      "Sierra Mud Terrain Tires 4WD (Municipal)",
+      "Sierra Mud Terrain Tires 4WD (Sport Mode)",
+      "Sierra Mud Terrain Tires 4WD FFV",
+      "Sierra Mud Terrain Tires with Sport Mode"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "GMC",
+    "model": "Yukon",
+    "aliases": [
+      "Yukon 1500 2WD",
+      "Yukon 1500 4WD",
+      "Yukon 1500 AWD",
+      "Yukon 1500 Hybrid 2WD",
+      "Yukon 1500 Hybrid 4WD",
+      "Yukon 1500 XFE 2WD",
+      "Yukon 2WD",
+      "Yukon 4WD",
+      "Yukon C10 2WD",
+      "Yukon C1500 2WD",
+      "Yukon C1500 XL 2WD",
+      "Yukon Denali 1500 AWD",
+      "Yukon Denali 1500 Hybrid 4WD",
+      "Yukon Denali K10 AWD",
+      "Yukon Denali XL 1500 AWD",
+      "Yukon K10 4WD",
+      "Yukon K1500 4WD",
+      "Yukon K1500 XL 4WD",
+      "Yukon XL 1500 2WD",
+      "Yukon XL 1500 4WD",
+      "Yukon XL 1500 AWD",
+      "Yukon XL 2500 2WD",
+      "Yukon XL 2500 4WD",
+      "Yukon XL 2WD",
+      "Yukon XL 4WD",
+      "Yukon XL C10 2WD",
+      "Yukon XL K10 4WD",
+      "Yukon XL K10 AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "GMC",
+    "model": "Terrain",
+    "aliases": [
+      "Terrain AWD",
+      "Terrain AWD  Denali/AT4",
+      "Terrain AWD Denali/AT4",
+      "Terrain FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "GMC",
+    "model": "Acadia",
+    "aliases": [
+      "Acadia AWD",
+      "Acadia FWD",
+      "Acadia Limited AWD",
+      "Acadia Limited FWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "MINI",
+    "model": "Cooper",
+    "query": "Mini Hatch",
+    "aliases": [
+      "Cooper Hardtop",
+      "Cooper S",
+      "Cooper S Hardtop",
+      "Cooper SE",
+      "Hardtop"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "MINI",
+    "model": "Countryman",
+    "query": "Mini Countryman",
+    "aliases": [
+      "Cooper Countryman",
+      "Cooper S Countryman",
+      "Cooper SE Countryman"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jaguar",
+    "model": "XE",
+    "aliases": [
+      "XE (296 Hp)",
+      "XE 30t",
+      "XE AWD",
+      "XE AWD (296 Hp)",
+      "XE AWD 30t",
+      "XE P250",
+      "XE P250 AWD",
+      "XE P300 AWD"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jaguar",
+    "model": "XF",
+    "aliases": [
+      "XF (296 Hp)",
+      "XF 30t",
+      "XF AWD",
+      "XF AWD (296 Hp)",
+      "XF AWD 30t",
+      "XF FFV",
+      "XF P250",
+      "XF P250 AWD",
+      "XF P300 AWD",
+      "XF Sportbrake AWD",
+      "XF Supercharged"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jaguar",
+    "model": "F-Pace",
+    "aliases": [
+      "F-Pace (296 Hp)",
+      "F-Pace 30t",
+      "F-Pace MHEV",
+      "F-Pace P340 MHEV",
+      "F-Pace P400 MHEV",
+      "F-Pace SVR"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Jaguar",
+    "model": "I-Pace",
+    "aliases": [
+      "I-Pace EV400",
+      "I-Pace EV400 (20 inch tires)",
+      "I-Pace EV400 (22 inch tires)"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Land Rover",
+    "model": "Defender",
+    "aliases": [
+      "Defender 110",
+      "Defender 110 MHEV",
+      "Defender 110 P300 MHEV",
+      "Defender 110 Trophy MHEV",
+      "Defender 130",
+      "Defender 130 Outbound",
+      "Defender 130 P300 MHEV",
+      "Defender 130 P400 MHEV",
+      "Defender 90",
+      "Defender 90 MHEV",
+      "Defender 90 P300 MHEV",
+      "Defender 90 P400 MHEV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Land Rover",
+    "model": "Discovery",
+    "aliases": [
+      "Discovery MHEV",
+      "Discovery Series II"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage."
+  },
+  {
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "aliases": [
+      "Range Rover 4.0",
+      "Range Rover 4.6",
+      "Range Rover County",
+      "Range Rover County Classic",
+      "Range Rover County LWB",
+      "Range Rover FFV",
+      "Range Rover L FFV",
+      "Range Rover LWB",
+      "Range Rover LWB MHEV",
+      "Range Rover LWB SVA",
+      "Range Rover MHEV",
+      "Range Rover P360 LWB MHEV",
+      "Range Rover P360 MHEV",
+      "Range Rover P400 LWB MHEV",
+      "Range Rover P400 MHEV",
+      "Range Rover P550 PHEV",
+      "Range Rover PHEV",
+      "Range Rover SV Coupe",
+      "Range Rover SV LWB MHEV",
+      "Range Rover SV MHEV",
+      "Range Rover SVA",
+      "Range Rover TDV6"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage.",
+    "query": "Range Rover"
+  },
+  {
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "aliases": [
+      "Range Rover Sport FFV",
+      "Range Rover Sport MHEV",
+      "Range Rover Sport P360 MHEV",
+      "Range Rover Sport P400 MHEV",
+      "Range Rover Sport P460 PHEV",
+      "Range Rover Sport PHEV",
+      "Range Rover Sport SVR",
+      "Range Rover Sport SVR MHEV",
+      "Range Rover Sport TDV6"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage.",
+    "query": "Range Rover Sport"
+  },
+  {
+    "make": "Land Rover",
+    "model": "Range Rover Evoque",
+    "aliases": [
+      "Range Rover Evoque (286 Hp)",
+      "Range Rover Evoque 237HP",
+      "Range Rover Evoque 286HP",
+      "Range Rover Evoque Cabriolet",
+      "Range Rover Evoque Convertible",
+      "Range Rover Evoque MHEV"
+    ],
+    "aliasesSource": "Curated exact model labels from the bundled official EPA/NHTSA catalog; family association reviewed by make and name lineage.",
+    "query": "Range Rover Evoque"
+  },
+  {
+    "make": "BYD",
+    "model": "Atto 3",
+    "aliases": []
+  },
+  {
+    "make": "BYD",
+    "model": "Dolphin",
+    "aliases": []
+  },
+  {
+    "make": "BYD",
+    "model": "Seal",
+    "aliases": []
+  },
+  {
+    "make": "MG",
+    "model": "MG4",
+    "query": "MG4 EV",
+    "aliases": []
+  },
+  {
+    "make": "MG",
+    "model": "ZS",
+    "query": "MG ZS",
+    "aliases": []
+  },
+  {
+    "make": "MG",
+    "model": "HS",
+    "query": "MG HS",
+    "aliases": []
+  },
+  {
+    "make": "Volkswagen",
+    "model": "CC",
+    "aliases": [
+      "CC 4motion"
+    ]
+  },
+  {
+    "make": "Volkswagen",
+    "model": "Eos"
+  },
+  {
+    "make": "Volkswagen",
+    "model": "ID. Buzz",
+    "aliases": [
+      "ID. Buzz 4motion"
+    ]
+  },
+  {
+    "make": "Land Rover",
+    "model": "Discovery Sport",
+    "aliases": [
+      "Discovery Sport (286 Hp)",
+      "Discovery Sport Si4",
+      "Discovery Sport MHEV"
+    ]
+  },
+  {
+    "make": "Land Rover",
+    "model": "Range Rover Velar",
+    "aliases": [
+      "Range Rover Velar P300",
+      "Range Rover Velar P380",
+      "Range Rover Velar P340 MHEV",
+      "Range Rover Velar P400 MHEV"
+    ],
+    "query": "Range Rover Velar"
+  },
+  {
+    "make": "Lexus",
+    "model": "GX",
+    "aliases": [
+      "GX 470",
+      "GX 460",
+      "GX 550"
+    ]
+  },
+  {
+    "make": "Lexus",
+    "model": "RC",
+    "aliases": [
+      "RC 350 AWD",
+      "RC 350",
+      "RC F",
+      "RC 200t",
+      "RC 300 AWD",
+      "RC 300"
+    ]
+  },
+  {
+    "make": "Lexus",
+    "model": "CT",
+    "aliases": [
+      "CT 200h"
+    ]
+  },
+  {
+    "make": "Lexus",
+    "model": "LC",
+    "aliases": [
+      "LC 500h",
+      "LC 500",
+      "LC 500 Convertible"
+    ]
+  },
+  {
+    "make": "Mazda",
+    "model": "CX-50",
+    "aliases": [
+      "CX-50 4WD"
+    ]
+  },
+  {
+    "make": "Mazda",
+    "model": "CX-9",
+    "aliases": [
+      "CX-9 2WD",
+      "CX-9 4WD"
+    ]
+  },
+  {
+    "make": "Mazda",
+    "model": "CX-90",
+    "aliases": [
+      "CX-90 4WD",
+      "CX-90 4WD PHEV"
+    ]
+  },
+  {
+    "make": "Toyota",
+    "model": "Corolla Cross",
+    "aliases": [
+      "Corolla Cross 4WD",
+      "Corolla Cross Hybrid AWD",
+      "Corolla Cross AWD"
+    ]
+  },
+  {
+    "make": "Ford",
+    "model": "Mustang Mach-E",
+    "aliases": [
+      "Mustang Mach-E AWD",
+      "Mustang Mach-E AWD Extended",
+      "Mustang Mach-E RWD",
+      "Mustang Mach-E RWD Extended",
+      "Mustang Mach-E RWD California Route 1",
+      "Mustang Mach-E GT",
+      "Mustang Mach-E GT Performance",
+      "Mustang Mach-E CAL RT 1 ER AWD",
+      "Mustang Mach-E CAL RT 1 ER RWD",
+      "MUSTANG MACH-E CAL RT 1 ER AWD",
+      "Mustang Mach-E RWD LFP",
+      "Mustang Mach-E Rally"
+    ]
+  },
+  {
+    "make": "Ford",
+    "model": "Bronco Sport",
+    "aliases": [
+      "Bronco Sport 4WD",
+      "Bronco Sport Sasquatch 4WD"
+    ]
+  },
+  {
+    "make": "Kia",
+    "model": "Seltos",
+    "aliases": [
+      "Seltos FWD",
+      "Seltos AWD",
+      "Seltos Hybrid FWD",
+      "Seltos Hybrid AWD"
+    ]
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Silverado EV",
+    "aliases": [
+      "Silverado EV 8WT",
+      "Silverado EV 5WT (11 kW Charger)",
+      "Silverado EV (11 kW Charger)",
+      "Silverado EV (19 kW Charger)",
+      "Silverado EV 5WT (19 kW Charger)",
+      "Silverado EV 2WT",
+      "Silverado EV Ext Range WT",
+      "Silverado EV Max Range WT (19kW Charger)",
+      "Silverado EV Ext Range (11kW Charger)",
+      "Silverado EV Ext Range (19kW Charger)",
+      "Silverado EV Std Range WT (11kW Charger)",
+      "Silverado EV Std Range (11kW Charger)",
+      "Silverado EV Ext Range (11kW Chgr)",
+      "Silverado EV Ext Range WT (19kW Chgr)",
+      "Silverado EV Max Range WT (19kW Chgr)",
+      "Silverado EV Std Range WT (11kW Chgr)"
+    ]
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Bolt EUV"
+  },
+  {
+    "make": "Renault",
+    "model": "Arkana"
+  },
+  {
+    "make": "Renault",
+    "model": "Austral"
+  },
+  {
+    "make": "Cupra",
+    "model": "Formentor"
+  },
+  {
+    "make": "Cupra",
+    "model": "Born"
+  },
+  {
+    "make": "Polestar",
+    "model": "2",
+    "aliases": [
+      "2 Dual Motor",
+      "2 Single Motor",
+      "2 BST edition",
+      "2 Dual Motor Perf Pack",
+      "2 Dual Motor (19 Inch Wheels)",
+      "2 Dual Motor (20 Inch Wheels)",
+      "2 Dual Motor Performance Pack",
+      "2 Single Motor (19 Inch Wheels)",
+      "2 Single Motor (20 Inch Wheels)"
+    ]
+  },
+  {
+    "make": "Alfa Romeo",
+    "model": "Giulia",
+    "aliases": [
+      "Giulia AWD"
+    ],
+    "query": "Alfa Romeo Giulia (2015)"
+  },
+  {
+    "make": "Alfa Romeo",
+    "model": "Stelvio",
+    "aliases": [
+      "Stelvio AWD"
+    ]
+  },
+  {
+    "make": "Alfa Romeo",
+    "model": "Giulietta",
+    "query": "Alfa Romeo Giulietta (2010)"
+  },
+  {
+    "make": "Alfa Romeo",
+    "model": "159"
+  },
+  {
+    "make": "Alfa Romeo",
+    "model": "164"
+  },
+  {
+    "make": "Alfa Romeo",
+    "model": "4C",
+    "aliases": [
+      "4C Spider"
+    ]
+  },
+  {
+    "make": "Polestar",
+    "model": "1",
+    "aliases": []
+  },
+  {
+    "make": "Polestar",
+    "model": "3",
+    "aliases": [
+      "3 Long Range Dual Motor (20 Inch Wheels)",
+      "3 Long Range Dual Motor (21 Inch Wheels)",
+      "3 Long Range Dual Motor (22 Inch Wheels)",
+      "3 Long Range Dual Motor Performance Pack",
+      "3 Long Range Single Motor (20 Inch Wheels)",
+      "3 Long Range Single Motor (21 Inch Wheels)",
+      "3 Long Range Single Motor (22 Inch Wheels)"
+    ]
+  },
+  {
+    "make": "Polestar",
+    "model": "4",
+    "aliases": [
+      "4 Long Range Dual Motor",
+      "4 Long Range Dual Motor Performance",
+      "4 Long Range Single Motor"
+    ]
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Eclipse",
+    "aliases": []
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Mirage",
+    "aliases": []
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Cavalier",
+    "aliases": []
+  },
+  {
+    "make": "Toyota",
+    "model": "Celica",
+    "aliases": []
+  },
+  {
+    "make": "Buick",
+    "model": "Regal",
+    "aliases": []
+  },
+  {
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "aliases": []
+  },
+  {
+    "make": "Dodge",
+    "model": "Dakota",
+    "aliases": [
+      "Dakota Pickup 2WD",
+      "Dakota Pickup 4WD",
+      "Dakota Cab Chassis 2WD"
+    ]
+  },
+  {
+    "make": "Chevrolet",
+    "model": "S-10",
+    "aliases": [
+      "S10 Pickup 2WD",
+      "S10 Pickup 4WD",
+      "S10 Electric",
+      "S10 Pickup 2WD FFV"
+    ],
+    "importPhoto": false
+  },
+  {
+    "make": "Ford",
+    "model": "E-Series",
+    "aliases": [
+      "E150 Econoline 2WD",
+      "E250 Econoline 2WD",
+      "E250 Econoline 2WD CNG"
+    ],
+    "importPhoto": false
+  },
+  {
+    "make": "Dodge",
+    "model": "Grand Caravan",
+    "aliases": []
+  },
+  {
+    "make": "Ford",
+    "model": "Probe",
+    "aliases": []
+  },
+  {
+    "make": "Mazda",
+    "model": "626",
+    "aliases": []
+  },
+  {
+    "make": "Honda",
+    "model": "Prelude",
+    "aliases": []
+  },
+  {
+    "make": "Acura",
+    "model": "Integra",
+    "aliases": []
+  },
+  {
+    "make": "Buick",
+    "model": "LeSabre",
+    "aliases": []
+  },
+  {
+    "make": "Fiat",
+    "model": "500L",
+    "aliases": [
+      "500 L"
+    ]
+  },
+  {
+    "make": "Fiat",
+    "model": "500X",
+    "aliases": [
+      "500 X",
+      "500 X AWD",
+      "500X AWD"
+    ]
+  },
+  {
+    "make": "Ford",
+    "model": "Bronco II",
+    "aliases": [
+      "Bronco II 2WD",
+      "Bronco II 4WD"
+    ]
+  },
+  {
+    "make": "Ford",
+    "model": "Explorer Sport Trac",
+    "aliases": [
+      "Explorer Sport Trac 2WD",
+      "Explorer Sport Trac 2WD FFV",
+      "Explorer Sport Trac 4WD",
+      "Explorer Sport Trac 4WD FFV"
+    ]
+  },
+  {
+    "make": "BMW",
+    "model": "i3 Sedan",
+    "aliases": [
+      "i3 50 xDrive Sedan (19 inch All-Season Tires)",
+      "i3 50 xDrive Sedan (20 inch All-Season Tires)",
+      "i3 50 xDrive Sedan (20 inch Summer Tires)",
+      "i3 50 xDrive Sedan (21 inch Summer Tires)"
+    ],
+    "importPhoto": false
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Colorado",
+    "aliases": [
+      "Colorado 2WD",
+      "Colorado 4WD",
+      "Colorado Cab Chassis 2WD",
+      "Colorado Crew Cab 2WD",
+      "Colorado Crew Cab 4WD"
+    ]
+  },
+  {
+    "make": "Chevrolet",
+    "model": "Astro",
+    "aliases": [
+      "Astro 2WD (cargo)",
+      "Astro 2WD (passenger)",
+      "Astro AWD (cargo)",
+      "Astro AWD (passenger)"
+    ]
+  },
+  {
+    "make": "GMC",
+    "model": "Canyon",
+    "aliases": [
+      "Canyon 2WD",
+      "Canyon 4WD",
+      "Canyon Cab Chassis 2WD",
+      "Canyon Crew Cab 2WD",
+      "Canyon Crew Cab 4WD"
+    ]
+  },
+  {
+    "make": "GMC",
+    "model": "Sonoma",
+    "aliases": [
+      "Sonoma 2WD",
+      "Sonoma 4WD"
+    ]
+  },
+  {
+    "make": "GMC",
+    "model": "Safari",
+    "aliases": [
+      "Safari 2WD (Passenger)",
+      "Safari 2WD (cargo)",
+      "Safari 2WD (passenger)",
+      "Safari AWD (Passenger)",
+      "Safari AWD (cargo)",
+      "Safari AWD (passenger)"
+    ]
+  },
+  {
+    "make": "Nissan",
+    "model": "Frontier",
+    "aliases": [
+      "Frontier 2WD",
+      "Frontier 2WD FFV",
+      "Frontier 4WD",
+      "Frontier 4WD FFV"
+    ]
+  },
+  {
+    "make": "Nissan",
+    "model": "Maxima",
+    "aliases": [
+      "Maxima Wagon"
+    ]
+  },
+  {
+    "make": "Nissan",
+    "model": "Armada",
+    "aliases": [
+      "Armada 2WD",
+      "Armada 2WD FFV",
+      "Armada 4WD",
+      "Armada 4WD FFV"
+    ]
+  },
+  {
+    "make": "Nissan",
+    "model": "300ZX",
+    "aliases": []
+  },
+  {
+    "make": "Nissan",
+    "model": "Titan",
+    "aliases": [
+      "Titan 2WD",
+      "Titan 2WD FFV",
+      "Titan 4WD",
+      "Titan 4WD FFV"
+    ]
+  },
+  {
+    "make": "Nissan",
+    "model": "Versa",
+    "aliases": []
+  },
+  {
+    "make": "Ford",
+    "model": "Taurus",
+    "aliases": [
+      "Taurus AWD",
+      "Taurus AWD FFV",
+      "Taurus FFV",
+      "Taurus FWD",
+      "Taurus FWD FFV",
+      "Taurus Wagon",
+      "Taurus Wagon FFV"
+    ],
+    "importPhoto": false
+  },
+  {
+    "make": "Ford",
+    "model": "Escort",
+    "aliases": [
+      "Escort Wagon"
+    ]
+  },
+  {
+    "make": "Ford",
+    "model": "Thunderbird",
+    "aliases": [],
+    "importPhoto": false
+  },
+  {
+    "make": "Ford",
+    "model": "Tempo",
+    "aliases": [
+      "Tempo AWD"
+    ]
+  },
+  {
+    "make": "Cadillac",
+    "model": "CTS",
+    "aliases": [
+      "CTS AWD",
+      "CTS Sedan",
+      "CTS Sedan AWD",
+      "CTS Wagon",
+      "CTS Wagon AWD"
+    ]
+  },
+  {
+    "make": "Cadillac",
+    "model": "Escalade",
+    "aliases": [
+      "Escalade 2WD",
+      "Escalade 4WD",
+      "Escalade AWD",
+      "Escalade Hybrid 2WD",
+      "Escalade Hybrid 4WD"
+    ]
+  },
+  {
+    "make": "Cadillac",
+    "model": "ATS",
+    "aliases": [
+      "ATS AWD"
+    ]
+  },
+  {
+    "make": "Pontiac",
+    "model": "Grand Am",
+    "aliases": []
+  },
+  {
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "aliases": []
+  },
+  {
+    "make": "Jeep",
+    "model": "Patriot",
+    "aliases": [
+      "Patriot 2WD",
+      "Patriot 4WD",
+      "Patriot FWD"
+    ]
+  },
+  {
+    "make": "Jeep",
+    "model": "Comanche",
+    "aliases": [
+      "Comanche 2WD",
+      "Comanche 4WD",
+      "Comanche Pickup 2WD",
+      "Comanche Pickup 4WD"
+    ]
+  },
+  {
+    "make": "Saab",
+    "model": "900",
+    "aliases": [
+      "900 Convertible"
+    ]
+  },
+  {
+    "make": "Saab",
+    "model": "9000",
+    "aliases": []
+  },
+  {
+    "make": "Isuzu",
+    "model": "Rodeo",
+    "aliases": [
+      "Rodeo 2WD",
+      "Rodeo 4WD"
+    ]
+  },
+  {
+    "make": "Isuzu",
+    "model": "Trooper",
+    "aliases": [
+      "Trooper 2WD",
+      "Trooper 4WD"
+    ]
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Galant",
+    "aliases": []
+  },
+  {
+    "make": "Mitsubishi",
+    "model": "Montero",
+    "aliases": [
+      "Montero 4WD"
+    ]
+  },
+  {
+    "make": "Chrysler",
+    "model": "300",
+    "aliases": [
+      "300 AWD"
+    ]
+  },
+  {
+    "make": "Chrysler",
+    "model": "Sebring",
+    "aliases": [
+      "Sebring AWD",
+      "Sebring Convertible"
+    ]
+  },
+  {
+    "make": "Chrysler",
+    "model": "LeBaron",
+    "aliases": [
+      "LeBaron Convertible"
+    ]
+  },
+  {
+    "make": "Eagle",
+    "model": "Talon",
+    "aliases": []
+  },
+  {
+    "make": "Kia",
+    "model": "Optima",
+    "aliases": [
+      "Optima Hybrid"
+    ]
+  },
+  {
+    "make": "Kia",
+    "model": "Forte",
+    "aliases": [],
+    "importPhoto": false
+  },
+  {
+    "make": "Volkswagen",
+    "model": "New Beetle",
+    "aliases": [
+      "New Beetle Convertible"
+    ]
+  },
+  {
+    "make": "Buick",
+    "model": "Century",
+    "aliases": [
+      "Century Wagon"
+    ],
+    "importPhoto": false
+  },
+  {
+    "make": "Dodge",
+    "model": "Daytona",
+    "aliases": []
+  },
+  {
+    "make": "Dodge",
+    "model": "Colt",
+    "aliases": [
+      "Colt Wagon",
+      "Colt Wagon 4WD"
+    ]
+  },
+  {
+    "make": "Dodge",
+    "model": "Shadow",
+    "aliases": [
+      "Shadow Convertible"
+    ]
+  },
+  {
+    "make": "Dodge",
+    "model": "Stratus",
+    "aliases": []
+  },
+  {
+    "make": "Mercury",
+    "model": "Cougar",
+    "aliases": []
+  },
+  {
+    "make": "Mercury",
+    "model": "Mountaineer",
+    "aliases": [
+      "Mountaineer 2WD",
+      "Mountaineer 2WD FFV",
+      "Mountaineer 4WD",
+      "Mountaineer 4WD FFV",
+      "Mountaineer AWD",
+      "Mountaineer FFV 2WD",
+      "Mountaineer FFV 4WD"
+    ]
+  },
+  {
+    "make": "Mercury",
+    "model": "Topaz",
+    "aliases": [
+      "Topaz AWD"
+    ]
+  },
+  {
+    "make": "Toyota",
+    "model": "Tercel",
+    "aliases": [
+      "Tercel Wagon",
+      "Tercel Wagon 2WD",
+      "Tercel Wagon 4WD"
+    ]
+  },
+  {
+    "make": "Honda",
+    "model": "Passport",
+    "aliases": [
+      "Passport 2WD",
+      "Passport 4WD",
+      "Passport AWD",
+      "Passport FWD"
+    ]
+  },
+  {
+    "make": "Oldsmobile",
+    "model": "Cutlass Supreme",
+    "aliases": [],
+    "importPhoto": false
+  },
+  {
+    "make": "Suzuki",
+    "model": "Grand Vitara",
+    "aliases": [
+      "Grand Vitara 4WD",
+      "Grand Vitara AWD"
+    ]
+  }
+]

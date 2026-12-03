@@ -1,0 +1,17 @@
+"catalog.unavailable" = "Der Offline-Fahrzeugkatalog ist nicht verfügbar.";
+"vin.invalid" = "Die vollständige 17-stellige FIN mit den Buchstaben und Ziffern am Fahrzeug eingeben.";
+"vin.invalidYear" = "Die FIN enthält keinen bekannten Modelljahrescode.";
+"vin.checksumMismatch" = "Die FIN-Prüfziffer stimmt nicht überein. Die eingegebenen Zeichen prüfen.";
+"vin.checksumNotEncoded" = "Keine Prüfziffer in dieser europäischen FIN codiert";
+"vin.checksumValid" = "Prüfziffer bestätigt";
+"vin.checksumNotVerified" = "Prüfziffer für diesen Markt nicht bestätigt";
+"vin.wmiUnknown" = "Die Herstellerkennung ist in diesem Offline-Datenbestand nicht enthalten.";
+"vin.yearAmbiguous" = "Der Modelljahrescode wiederholt sich alle 30 Jahre. Das Modelljahr des Fahrzeugs auswählen.";
+"vin.chooseModel" = "Hersteller erkannt. Modell und Motor im Katalog auswählen.";
+"vin.modelAmbiguous" = "Mehrere Herstellerdatensätze passen. Das genaue Modell und Jahr auswählen.";
+"vin.phaetonVariant" = "Typ 3D kennzeichnet den Phaeton. Motor, Radstand und Modellpflege benötigen die Bauinformationen des Fahrzeugs.";
+"vin.engineUnresolved" = "Die passenden FIN-Datensätze bestimmen den Motor nicht eindeutig.";
+
+"yearBasis.modelYear" = "Modelljahr";
+"yearBasis.productionYear" = "Produktionsjahr";
+"yearBasis.marketListing" = "Marktangebot";

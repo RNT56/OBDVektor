@@ -1,0 +1,992 @@
+[
+  {
+    "pid": 1,
+    "name": "Monitor status since DTCs cleared",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 2,
+    "name": "DTC that caused freeze frame to be stored",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 3,
+    "name": "Fuel system status",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 4,
+    "name": "Engine load",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 5,
+    "name": "Coolant temp.",
+    "unit": "°C",
+    "formula": "A - 40"
+  },
+  {
+    "pid": 6,
+    "name": "Short term fuel trim (Bank 1)",
+    "unit": "%",
+    "formula": "(100/128 * A) - 100"
+  },
+  {
+    "pid": 7,
+    "name": "Long term fuel trim (Bank 1)",
+    "unit": "%",
+    "formula": "(100/128 * A) - 100"
+  },
+  {
+    "pid": 8,
+    "name": "Short term fuel trim (Bank 2)",
+    "unit": "%",
+    "formula": "(100/128 * A) - 100"
+  },
+  {
+    "pid": 9,
+    "name": "Long term fuel trim (Bank 2)",
+    "unit": "%",
+    "formula": "(100/128 * A) - 100"
+  },
+  {
+    "pid": 10,
+    "name": "Fuel pressure",
+    "unit": "kPa",
+    "formula": "3 * A"
+  },
+  {
+    "pid": 11,
+    "name": "Intake manifold abs. pressure",
+    "unit": "kPa",
+    "formula": "A"
+  },
+  {
+    "pid": 12,
+    "name": "Engine speed",
+    "unit": "RPM",
+    "formula": "((256 * A)+B) / 4"
+  },
+  {
+    "pid": 13,
+    "name": "Vehicle speed",
+    "unit": "km/h",
+    "formula": "A"
+  },
+  {
+    "pid": 14,
+    "name": "Timing advance",
+    "unit": "°",
+    "formula": "A/2 - 64"
+  },
+  {
+    "pid": 15,
+    "name": "Intake air temp.",
+    "unit": "°C",
+    "formula": "A - 40"
+  },
+  {
+    "pid": 16,
+    "name": "MAF airflow rate",
+    "unit": "g/s",
+    "formula": "((256 * A)+B) / 100"
+  },
+  {
+    "pid": 17,
+    "name": "Throttle pos.",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 18,
+    "name": "Commanded secondary air status",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 19,
+    "name": "Oxygen sensors present (in 2 banks)",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 20,
+    "name": "Oxygen Sensor 1 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 21,
+    "name": "Oxygen Sensor 2 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 22,
+    "name": "Oxygen Sensor 3 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 23,
+    "name": "Oxygen Sensor 4 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 24,
+    "name": "Oxygen Sensor 5 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 25,
+    "name": "Oxygen Sensor 6 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 26,
+    "name": "Oxygen Sensor 7 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 27,
+    "name": "Oxygen Sensor 8 (A: Voltage B: STFT)",
+    "unit": "(V, %)",
+    "formula": "V: A / 200 %: 100/128B - 100"
+  },
+  {
+    "pid": 28,
+    "name": "OBD standards this vehicle conforms to",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 29,
+    "name": "Oxygen sensors present (in 4 banks)",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 30,
+    "name": "Aux input status",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 31,
+    "name": "Engine runtime (Session)",
+    "unit": "s",
+    "formula": "(256 * A) + B"
+  },
+  {
+    "pid": 33,
+    "name": "Dist. with check engine light",
+    "unit": "km",
+    "formula": "(256 * A) + B"
+  },
+  {
+    "pid": 34,
+    "name": "Fuel Rail Pressure",
+    "unit": "kPa",
+    "formula": "0.079(256A + B)"
+  },
+  {
+    "pid": 35,
+    "name": "Fuel Rail Gauge Pressure",
+    "unit": "kPa",
+    "formula": "10(256A + B)"
+  },
+  {
+    "pid": 36,
+    "name": "O2 Sensor (1) AFR",
+    "unit": "ratio",
+    "formula": "2/65536(256A+B)"
+  },
+  {
+    "pid": 36,
+    "name": "O2 Sensor (1) Voltage (2)",
+    "unit": "ratio",
+    "formula": "8/65536(256C+D)"
+  },
+  {
+    "pid": 37,
+    "name": "O2 Sensor (2) AFR",
+    "unit": "ratio",
+    "formula": "ratio: 2/65536(256A+B)"
+  },
+  {
+    "pid": 37,
+    "name": "O2 Sensor (2) Voltage (2)",
+    "unit": "V",
+    "formula": " 8/65536(256C+D"
+  },
+  {
+    "pid": 38,
+    "name": "O2 Sensor (3) AFR",
+    "unit": "ratio",
+    "formula": "2/65536(256A+B)"
+  },
+  {
+    "pid": 38,
+    "name": "O2 Sensor (3) Voltage (2)",
+    "unit": "V",
+    "formula": "8/65536(256C+D)"
+  },
+  {
+    "pid": 39,
+    "name": "O2 Sensor (4) AFR",
+    "unit": "ratio",
+    "formula": "2/65536(256A+B)"
+  },
+  {
+    "pid": 39,
+    "name": "O2 Sensor (4) Voltage (2)",
+    "unit": "V",
+    "formula": "8/65536(256C+D)"
+  },
+  {
+    "pid": 40,
+    "name": "O2 Sensor (5) AFR (2)",
+    "unit": "ratio",
+    "formula": "2/65536(256A+B)"
+  },
+  {
+    "pid": 40,
+    "name": "O2 Sensor (5) Voltage (2)",
+    "unit": "V",
+    "formula": "8/65536(256C+D)"
+  },
+  {
+    "pid": 41,
+    "name": "O2 Sensor (6) AFR",
+    "unit": "ratio",
+    "formula": "2/65536(256A+B)"
+  },
+  {
+    "pid": 41,
+    "name": "O2 Sensor (6) Voltage (2)",
+    "unit": "V",
+    "formula": "8/65536(256C+D)"
+  },
+  {
+    "pid": 42,
+    "name": "O2 Sensor (7) AFR",
+    "unit": "ratio",
+    "formula": "2/65536(256A+B)"
+  },
+  {
+    "pid": 42,
+    "name": "O2 Sensor (7) Voltage (2)",
+    "unit": "V",
+    "formula": "8/65536(256C+D)"
+  },
+  {
+    "pid": 43,
+    "name": "O2 Sensor (8) AFR",
+    "unit": "ratio",
+    "formula": "2/65536(256A+B)"
+  },
+  {
+    "pid": 43,
+    "name": "O2 Sensor (8) Voltage (2)",
+    "unit": "V",
+    "formula": "8/65536(256C+D)"
+  },
+  {
+    "pid": 44,
+    "name": "Commanded EGR",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 45,
+    "name": "EGR Error",
+    "unit": "%",
+    "formula": "(100/128 * A) - 100"
+  },
+  {
+    "pid": 46,
+    "name": "Commanded EVAP purge",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 47,
+    "name": "Fuel Tank Level Input",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 48,
+    "name": "Warm-ups since codes cleared",
+    "unit": "",
+    "formula": "A"
+  },
+  {
+    "pid": 49,
+    "name": "Dist. since codes cleared",
+    "unit": "km",
+    "formula": "(256 * A)+B"
+  },
+  {
+    "pid": 50,
+    "name": "EVAP System Vapor Pressure",
+    "unit": "Pa",
+    "formula": "((256 * A)+B) / 4"
+  },
+  {
+    "pid": 51,
+    "name": "Absolute Barometric Pressure",
+    "unit": "kPa",
+    "formula": "A"
+  },
+  {
+    "pid": 52,
+    "name": "Oxygen Sensor 1 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 53,
+    "name": "Oxygen Sensor 2 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 54,
+    "name": "Oxygen Sensor 3 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 55,
+    "name": "Oxygen Sensor 4 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 56,
+    "name": "Oxygen Sensor 5 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 57,
+    "name": "Oxygen Sensor 6 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 58,
+    "name": "Oxygen Sensor 7 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 59,
+    "name": "Oxygen Sensor 8 (AB: AFR CD: Current)",
+    "unit": "(ratio, mA)",
+    "formula": "(ratio: 2/65536(256A+B) mA: ((256C + D) / 256) - 128"
+  },
+  {
+    "pid": 60,
+    "name": "Catalyst Temp. (Bank 1: Sensor 1)",
+    "unit": "°C",
+    "formula": "(((256 * A)+B) / 10) - 40"
+  },
+  {
+    "pid": 61,
+    "name": "Catalyst Temp. (Bank 2: Sensor 1)",
+    "unit": "°C",
+    "formula": "(((256 * A)+B) / 10) - 40"
+  },
+  {
+    "pid": 62,
+    "name": "Catalyst Temp. (Bank 1: Sensor 2)",
+    "unit": "°C",
+    "formula": "(((256 * A)+B) / 10) - 40"
+  },
+  {
+    "pid": 63,
+    "name": "Catalyst Temp. (Bank 2: Sensor 2)",
+    "unit": "°C",
+    "formula": "(((256 * A)+B) / 10) - 40"
+  },
+  {
+    "pid": 65,
+    "name": "Monitor status this drive cycle",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 66,
+    "name": "Control module voltage",
+    "unit": "V",
+    "formula": "((256 * A)+B) / 1000"
+  },
+  {
+    "pid": 67,
+    "name": "Absolute load value",
+    "unit": "%",
+    "formula": "(100/255) * (256A + B)"
+  },
+  {
+    "pid": 68,
+    "name": "Commanded Air-Fuel Equivalence Ratio",
+    "unit": "ratio",
+    "formula": "(2/65536) * (256A + B)"
+  },
+  {
+    "pid": 69,
+    "name": "Relative throttle pos.",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 70,
+    "name": "Ambient air temp.",
+    "unit": "°C",
+    "formula": "A - 40"
+  },
+  {
+    "pid": 71,
+    "name": "Abs. throttle pos. (B)",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 77,
+    "name": "Time with check engine light",
+    "unit": "mins",
+    "formula": "256A + B"
+  },
+  {
+    "pid": 79,
+    "name": "Max. value for AFR, O2 sensor voltage and current, and intake manifold abs. pressure",
+    "unit": "ratio, V, mA, kPa",
+    "formula": "A, B, C, D * 10"
+  },
+  {
+    "pid": 80,
+    "name": "MAF maximum airflow rate",
+    "unit": "g/s",
+    "formula": "A * 10"
+  },
+  {
+    "pid": 81,
+    "name": "Fuel Type",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 82,
+    "name": "Ethanol fuel percentage",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 83,
+    "name": "Absolute Evap system Vapor Pressure",
+    "unit": "kPa",
+    "formula": "((256 * A)+B) / 200"
+  },
+  {
+    "pid": 84,
+    "name": "Evap system vapor pressure",
+    "unit": "Pa",
+    "formula": "(256 * A) + B"
+  },
+  {
+    "pid": 85,
+    "name": "Short term secondary oxygen sensor trim, A: bank 1, B: bank 3",
+    "unit": "%",
+    "formula": "100/128(A OR B) - 100"
+  },
+  {
+    "pid": 86,
+    "name": "Long term secondary oxygen sensor trim, A: bank 1, B: bank 3",
+    "unit": "%",
+    "formula": "100/128(A OR B) - 100"
+  },
+  {
+    "pid": 87,
+    "name": "Short term secondary oxygen sensor trim, A: bank 2, B: bank 4",
+    "unit": "%",
+    "formula": "100/128(A OR B) - 100"
+  },
+  {
+    "pid": 88,
+    "name": "Long term secondary oxygen sensor trim, A: bank 2, B: bank 4",
+    "unit": "%",
+    "formula": "100/128(A OR B) - 100"
+  },
+  {
+    "pid": 89,
+    "name": "Fuel rail absolute pressure",
+    "unit": "kPa",
+    "formula": "10(256A + B)"
+  },
+  {
+    "pid": 90,
+    "name": "Relative accelerator pedal position",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 91,
+    "name": "Hybrid battery pack remaining life",
+    "unit": "%",
+    "formula": "100/255 * A"
+  },
+  {
+    "pid": 92,
+    "name": "Engine oil temp. (mode 01)",
+    "unit": "°C",
+    "formula": "A - 40"
+  },
+  {
+    "pid": 93,
+    "name": "Fuel injection timing",
+    "unit": "°",
+    "formula": "(((256 * A)+B) / 128) - 210"
+  },
+  {
+    "pid": 94,
+    "name": "Engine fuel rate",
+    "unit": "L/h",
+    "formula": "((256 * A)+B) / 20"
+  },
+  {
+    "pid": 95,
+    "name": "Emission requirements to which vehicle is designed",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 97,
+    "name": "Drivers demand engine torque",
+    "unit": "%",
+    "formula": "A - 125"
+  },
+  {
+    "pid": 98,
+    "name": "Actual engine torque",
+    "unit": "%",
+    "formula": "A - 125"
+  },
+  {
+    "pid": 99,
+    "name": "Reference engine torque",
+    "unit": "Nm",
+    "formula": "256A + B"
+  },
+  {
+    "pid": 100,
+    "name": "Engine percent torque data",
+    "unit": "%",
+    "formula": "Subtract 125 from A - E"
+  },
+  {
+    "pid": 101,
+    "name": "Auxiliary input / output supported",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 102,
+    "name": "Mass air flow sensor",
+    "unit": "g/s",
+    "formula": "{A0}== Sensor A Supported"
+  },
+  {
+    "pid": 103,
+    "name": "Engine coolant temperature",
+    "unit": "°C",
+    "formula": "{A0}== Sensor 1 Supported"
+  },
+  {
+    "pid": 104,
+    "name": "Intake air temperature sensor",
+    "unit": "°C",
+    "formula": "{A0}== Sensor 1 Supported"
+  },
+  {
+    "pid": 106,
+    "name": "Commanded Diesel intake air flow control and relative intake air flow position",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 107,
+    "name": "Exhaust gas recirculation temperature",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 108,
+    "name": "Commanded throttle actuator control and relative throttle position",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 109,
+    "name": "Fuel pressure control system",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 110,
+    "name": "Injection pressure control system",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 111,
+    "name": "Turbocharger compressor inlet pressure",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 112,
+    "name": "Boost pressure control",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 113,
+    "name": "Variable Geometry turbo (VGT) control",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 114,
+    "name": "Wastegate control",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 115,
+    "name": "Exhaust pressure",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 116,
+    "name": "Turbocharger RPM",
+    "unit": "RPM",
+    "formula": ""
+  },
+  {
+    "pid": 117,
+    "name": "Turbocharger temperature",
+    "unit": "°C",
+    "formula": ""
+  },
+  {
+    "pid": 118,
+    "name": "Turbocharger temperature",
+    "unit": "°C",
+    "formula": ""
+  },
+  {
+    "pid": 119,
+    "name": "Charge air cooler temperature (CACT)",
+    "unit": "°C",
+    "formula": ""
+  },
+  {
+    "pid": 120,
+    "name": "Exhaust Gas temperature (EGT) Bank 1",
+    "unit": "°C",
+    "formula": ""
+  },
+  {
+    "pid": 121,
+    "name": "Exhaust Gas temperature (EGT) Bank 2",
+    "unit": "°C",
+    "formula": ""
+  },
+  {
+    "pid": 122,
+    "name": "Diesel particulate filter (DPF)",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 123,
+    "name": "Diesel particulate filter (DPF)",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 124,
+    "name": "Diesel Particulate filter (DPF) temperature",
+    "unit": "°C",
+    "formula": "(((256 * A)+B) / 10) - 40"
+  },
+  {
+    "pid": 125,
+    "name": "NOx NTE",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 126,
+    "name": "PM NTE",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 127,
+    "name": "Engine runtime",
+    "unit": "s",
+    "formula": "B(2^24) + C(2^16) + D(2^8) + E"
+  },
+  {
+    "pid": 129,
+    "name": "Engine runtime for Auxiliary Emissions Control Device(AECD)",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 130,
+    "name": "Engine runtime for Auxiliary Emissions Control Device(AECD)",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 131,
+    "name": "NOx sensor",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 132,
+    "name": "Manifold surface temperature",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 133,
+    "name": "NOx reagent system",
+    "unit": "%",
+    "formula": "100/255 * F"
+  },
+  {
+    "pid": 134,
+    "name": "Particulate matter (PM) sensor",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 136,
+    "name": "SCR Induce System",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 137,
+    "name": "Run Time for AECD #11-#15",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 138,
+    "name": "Run Time for AECD #16-#20",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 139,
+    "name": "Diesel Aftertreatment",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 140,
+    "name": "O2 Sensor (Wide Range)",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 141,
+    "name": "Throttle Position G",
+    "unit": "%",
+    "formula": ""
+  },
+  {
+    "pid": 142,
+    "name": "Engine Friction - Percent Torque",
+    "unit": "%",
+    "formula": "A - 125"
+  },
+  {
+    "pid": 143,
+    "name": "PM Sensor Bank 1 & 2",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 144,
+    "name": "WWH-OBD Vehicle OBD System Information",
+    "unit": "h",
+    "formula": ""
+  },
+  {
+    "pid": 145,
+    "name": "WWH-OBD Vehicle OBD System Information",
+    "unit": "h",
+    "formula": ""
+  },
+  {
+    "pid": 146,
+    "name": "Fuel System Control",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 147,
+    "name": "WWH-OBD Vehicle OBD Counters support",
+    "unit": "h",
+    "formula": ""
+  },
+  {
+    "pid": 148,
+    "name": "NOx Warning And Inducement System",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 152,
+    "name": "Exhaust Gas Temperature Sensor",
+    "unit": "°C",
+    "formula": ""
+  },
+  {
+    "pid": 153,
+    "name": "Exhaust Gas Temperature Sensor",
+    "unit": "°C",
+    "formula": ""
+  },
+  {
+    "pid": 154,
+    "name": "Hybrid/EV Vehicle System Data, Battery, Voltage",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 155,
+    "name": "Diesel Exhaust Fluid Sensor Data",
+    "unit": "%",
+    "formula": "100/255 * D"
+  },
+  {
+    "pid": 156,
+    "name": "O2 Sensor Data",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 157,
+    "name": "Engine Fuel Rate",
+    "unit": "g/s",
+    "formula": ""
+  },
+  {
+    "pid": 158,
+    "name": "Engine Exhaust Flow Rate",
+    "unit": "kg/h",
+    "formula": ""
+  },
+  {
+    "pid": 159,
+    "name": "Fuel System Percentage Use",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 161,
+    "name": "NOx Sensor Corrected Data",
+    "unit": "ppm",
+    "formula": ""
+  },
+  {
+    "pid": 162,
+    "name": "Cylinder Fuel Rate",
+    "unit": "mg/stroke",
+    "formula": "((256 * A)+B) / 32"
+  },
+  {
+    "pid": 163,
+    "name": "Evap System Vapor Pressure",
+    "unit": "Pa",
+    "formula": ""
+  },
+  {
+    "pid": 164,
+    "name": "Transmission Actual Gear",
+    "unit": "ratio",
+    "formula": "((256 * C) + D) / 1000"
+  },
+  {
+    "pid": 165,
+    "name": "Commanded Diesel Exhaust Fluid Dosing",
+    "unit": "%",
+    "formula": "B / 2"
+  },
+  {
+    "pid": 166,
+    "name": "Odometer",
+    "unit": "",
+    "formula": "(A(2^24) + B(2^16) + C(2^8) + D) / 10"
+  },
+  {
+    "pid": 167,
+    "name": "NOx Sensor Concentration Sensors 3 and 4",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 168,
+    "name": "NOx Sensor Corrected Concentration Sensors 3 and 4",
+    "unit": "",
+    "formula": ""
+  },
+  {
+    "pid": 169,
+    "name": "ABS Disable Switch State",
+    "unit": "",
+    "formula": "{A0}= 1:Supported; 0:Unsupported"
+  },
+  {
+    "pid": 195,
+    "name": "Fuel Level Input A/B",
+    "unit": "%",
+    "formula": ""
+  },
+  {
+    "pid": 196,
+    "name": "Exhaust Particulate Control System Diagnostic Time/Count",
+    "unit": "seconds / Count",
+    "formula": ""
+  },
+  {
+    "pid": 197,
+    "name": "Fuel Pressure A and B",
+    "unit": "kPa",
+    "formula": ""
+  },
+  {
+    "pid": 199,
+    "name": "Distance Since Reflash or Module Replacement",
+    "unit": "km",
+    "formula": ""
+  }
+]

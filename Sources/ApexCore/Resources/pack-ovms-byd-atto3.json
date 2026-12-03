@@ -1,0 +1,68 @@
+{
+ "id": "ovms-byd-atto3",
+ "name": "BYD Atto 3",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_byd_atto3 (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "7E7",
+   "name": {
+    "en": "Module 7E7"
+   },
+   "request": "07E7",
+   "response": "07EF",
+   "parameters": [
+    {
+     "id": "raw-0008",
+     "name": {
+      "en": "Poll for battery voltage"
+     },
+     "did": "0008",
+     "text": true
+    },
+    {
+     "id": "raw-0009",
+     "name": {
+      "en": "Poll for battery current"
+     },
+     "did": "0009",
+     "text": true
+    },
+    {
+     "id": "raw-0005",
+     "name": {
+      "en": "Poll for battery soc"
+     },
+     "did": "0005",
+     "text": true
+    },
+    {
+     "id": "raw-002F",
+     "name": {
+      "en": "Poll for lowest temp cell"
+     },
+     "did": "002F",
+     "text": true
+    },
+    {
+     "id": "raw-0031",
+     "name": {
+      "en": "Poll for highest temp cell"
+     },
+     "did": "0031",
+     "text": true
+    },
+    {
+     "id": "raw-0032",
+     "name": {
+      "en": "Poll for battery pack avg temp"
+     },
+     "did": "0032",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

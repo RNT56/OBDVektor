@@ -1,0 +1,2 @@
+"NSLocalNetworkUsageDescription" = "OBDVektor verbindet sich im lokalen Netzwerk mit dem ausgewählten Fahrzeugadapter oder Oszilloskop und stellt eine geteilte Sitzung für Zuschauer bereit, sobald du sie startest.";
+"NSBluetoothAlwaysUsageDescription" = "OBDVektor verbindet sich mit ausgewählten kompatiblen Fahrzeugadaptern, um Diagnosedaten auszulesen.";

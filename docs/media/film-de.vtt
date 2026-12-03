@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:00.100 --> 00:00:04.880
+Live-Messwerte und Reparaturnachweise
+in einer nativen Mac-App.
+
+00:00:05.100 --> 00:00:09.880
+Verbinde den Adapter per USB, Bluetooth
+oder WLAN. Auch CAN und DoIP sind möglich.
+
+00:00:10.100 --> 00:00:13.880
+Die Übersicht zeigt Fahrzeugidentität,
+Messverläufe, Busaktivität und Diagnose.
+
+00:00:14.100 --> 00:00:19.880
+Fokus verbindet den gespeicherten Adapter.
+Vier große Werte sind aus der Ferne lesbar.
+
+00:00:20.100 --> 00:00:24.880
+Ein Klick vergrößert Verlauf, Wertebereich
+und Änderung zum vorigen Messpunkt.
+
+00:00:25.100 --> 00:00:29.880
+Die Anzeige kann alle zwölf Sekunden wechseln.
+Bei Verbindung bleibt das Display wach.
+
+00:00:30.100 --> 00:00:34.880
+Vergleiche bis zu vier Kurven zeitgleich.
+Wähle die Quelle und fixiere einen Messpunkt.
+
+00:00:35.100 --> 00:00:38.880
+Prüfe Rohbytes und erstelle einen Decoder
+für einen vom Fahrzeug gemeldeten Parameter.
+
+00:00:39.100 --> 00:00:43.880
+Die Karte zeigt die antwortenden Steuergeräte.
+Vergleiche Vorher- und Nachher-Scan.
+
+00:00:44.100 --> 00:00:48.880
+Prüfe Fehlerstatus, Abgasbereitschaft,
+Freeze Frames und verfügbare Monitortests.
+
+00:00:49.100 --> 00:00:52.880
+Schlage 9.533 Fehlercodes offline nach,
+auf Deutsch oder Englisch.
+
+00:00:53.100 --> 00:00:57.880
+Sichere Ausgangswerte, Folgeprüfungen
+und Notizen. Nutze 19 geführte Reparaturpfade.
+
+00:00:58.100 --> 00:01:01.880
+Der Bericht zeigt den permanenten P0171
+und die fehlende Antwort des zweiten Geräts.
+
+00:01:02.100 --> 00:01:06.880
+Durchsuche offline 56.089 Werksvarianten
+mit 382 Fotos von Modellfamilien.
+
+00:01:07.100 --> 00:01:11.880
+Entschlüssele eine FIN und vergleiche
+die Werksdaten der passenden Varianten.
+
+00:01:12.100 --> 00:01:15.880
+Echte Fahrdaten aus Ann Arbor, Michigan.
+Vehicle Energy Dataset der University of Michigan.
+
+00:01:16.100 --> 00:01:19.880
+Bei 01:15,400 fuhr das Auto 47 km/h bei 2.601 U/min.
+Prüfe Messpunkte oder exportiere CSV.
+
+00:01:20.100 --> 00:01:23.880
+Erstelle Fahrzeugprofile. Die 557 Pakete
+enthalten Definitionen für Lesezugriffe.
+
+00:01:24.100 --> 00:01:28.880
+Passende Definitionen ermöglichen Service,
+Codierung und RDKS. Du bestätigst Schreibzugriffe.
+
+00:01:29.100 --> 00:01:32.880
+Prüfe eine Oszilloskopaufnahme und miss
+die Signalform mit zwei Cursorn.
+
+00:01:33.100 --> 00:01:36.880
+Lies J1939-Motordaten und Fehler oder
+scanne unterstützte ältere Fahrzeugbusse.
+
+00:01:37.100 --> 00:01:41.880
+Wähle einen Chatanbieter und prüfe vor dem
+Senden, welche Fahrzeugdaten er erhält.
+
+00:01:42.100 --> 00:01:45.880
+Teile eine Leseansicht im LAN oder befristete
+Diagnosedaten mit lokalen MCP-Werkzeugen.
+
+00:01:46.100 --> 00:01:51.880
+OBDVektor für den Mac. Quelloffen, auf Deutsch
+und Englisch. Eine Beispielfahrt ist dabei.
+

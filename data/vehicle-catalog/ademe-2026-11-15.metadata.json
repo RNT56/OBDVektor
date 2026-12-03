@@ -1,0 +1,21 @@
+{
+  "id": "ademe-car-labelling",
+  "title": "ADEME - Car Labelling",
+  "dataUpdatedAt": "2026-11-15T00:00:32.326Z",
+  "count": 3604,
+  "license": {
+    "title": "Licence Ouverte / Open Licence",
+    "href": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+  },
+  "originalFile": {
+    "md5": "6f7902273fec24728f2c58d3d69a5394",
+    "name": "ADEME-CarLabelling.csv",
+    "size": 1133403,
+    "mimetype": "text/csv",
+    "encoding": "UTF-8"
+  },
+  "owner": {
+    "name": "ADEME"
+  },
+  "publisherMetadataSHA256": "ad23e2a9dbd8dd72998edd9d748b3a5918fc46ad2f40c45bcac0040c62b16562"
+}

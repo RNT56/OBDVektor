@@ -1,0 +1,460 @@
+{
+ "id": "ovms-toyota-etnga",
+ "name": "Toyota bZ4X / Subaru Solterra / Lexus RZ (e-TNGA)",
+ "version": 1,
+ "verified": false,
+ "vehicleSpecific": true,
+ "source": "Module addresses and record numbers from the Open Vehicle Monitoring System module vehicle_toyota_etnga (openvehicles/Open-Vehicle-Monitoring-System-3, MIT licence). Named values with units were transcribed from its decode code; entries shown as bytes are identified there but not yet decoded here. Not confirmed on a vehicle by this project. Reads only.",
+ "modules": [
+  {
+   "id": "745",
+   "name": {
+    "en": "Plug in control system"
+   },
+   "request": "0745",
+   "response": "074D",
+   "parameters": [
+    {
+     "id": "raw-10D1",
+     "name": {
+      "en": "0x10D1 ctrl-mode: AWAKE+DRIVING @1s (also block B)"
+     },
+     "did": "10D1",
+     "text": true
+    },
+    {
+     "id": "raw-1625",
+     "name": {
+      "en": "0x1625 charge lid: AWAKE+DRIVING only"
+     },
+     "did": "1625",
+     "text": true
+    },
+    {
+     "id": "raw-1738",
+     "name": {
+      "en": "0x1738 SOC: DRIVING @1s"
+     },
+     "did": "1738",
+     "text": true
+    },
+    {
+     "id": "raw-1669",
+     "name": {
+      "en": "0x1669 PISW: AWAKE @5s"
+     },
+     "did": "1669",
+     "text": true
+    },
+    {
+     "id": "raw-10D4",
+     "name": {
+      "en": "0x10D4 batt power: AC+DC @1s (handler gated on charge-in-progress)"
+     },
+     "did": "10D4",
+     "text": true
+    },
+    {
+     "id": "raw-16A1",
+     "name": {
+      "en": "0x16A1 perm power (curve): AC+DC @1s"
+     },
+     "did": "16A1",
+     "text": true
+    },
+    {
+     "id": "raw-166D",
+     "name": {
+      "en": "0x166D target current: AC+DC @1s"
+     },
+     "did": "166D",
+     "text": true
+    },
+    {
+     "id": "raw-166C",
+     "name": {
+      "en": "0x166C DC station A: DC @1s"
+     },
+     "did": "166C",
+     "text": true
+    },
+    {
+     "id": "raw-166B",
+     "name": {
+      "en": "0x166B DC station V: DC @1s"
+     },
+     "did": "166B",
+     "text": true
+    },
+    {
+     "id": "raw-1684",
+     "name": {
+      "en": "0x1684 AC op: WAIT slowed to 10s (was 1s); AC engage caught within 10s"
+     },
+     "did": "1684",
+     "text": true
+    },
+    {
+     "id": "raw-1666",
+     "name": {
+      "en": "0x1666 HLC: WAIT slowed to 10s (was 1s); DC re-engage caught within 10"
+     },
+     "did": "1666",
+     "text": true
+    },
+    {
+     "id": "raw-161C",
+     "name": {
+      "en": "0x161C VTYPE: HS=5s only"
+     },
+     "did": "161C",
+     "text": true
+    },
+    {
+     "id": "raw-161D",
+     "name": {
+      "en": "0x161D grid power: AC+DC @5s (handler gated on AC charge)"
+     },
+     "did": "161D",
+     "text": true
+    },
+    {
+     "id": "raw-166A",
+     "name": {
+      "en": "0x166A station max power: DC @5s"
+     },
+     "did": "166A",
+     "text": true
+    },
+    {
+     "id": "raw-1679",
+     "name": {
+      "en": "0x1679 station max current: DC @5s"
+     },
+     "did": "1679",
+     "text": true
+    },
+    {
+     "id": "raw-1681",
+     "name": {
+      "en": "0x1681 station max voltage: DC @5s"
+     },
+     "did": "1681",
+     "text": true
+    },
+    {
+     "id": "raw-1619",
+     "name": {
+      "en": "0x1619 charger state cluster: AC @1s"
+     },
+     "did": "1619",
+     "text": true
+    },
+    {
+     "id": "raw-161E",
+     "name": {
+      "en": "0x161E charger output cluster: AC @5s"
+     },
+     "did": "161E",
+     "text": true
+    },
+    {
+     "id": "raw-1665",
+     "name": {
+      "en": "0x1665 A/C useable power: AC @5s"
+     },
+     "did": "1665",
+     "text": true
+    },
+    {
+     "id": "raw-1692",
+     "name": {
+      "en": "0x1692 My Room flag: AC+DC @5s"
+     },
+     "did": "1692",
+     "text": true
+    },
+    {
+     "id": "raw-106E",
+     "name": {
+      "en": "0x106E A/C consumption power (PICS): AC+DC @2s"
+     },
+     "did": "106E",
+     "text": true
+    },
+    {
+     "id": "raw-1688",
+     "name": {
+      "en": "0x1688 outcome/history: HS=5,WAIT=10,AC=5,DC=5"
+     },
+     "did": "1688",
+     "text": true
+    },
+    {
+     "id": "raw-1667",
+     "name": {
+      "en": "0x1667 stop-request: HS=1,WAIT=30,AC=5,DC=5"
+     },
+     "did": "1667",
+     "text": true
+    },
+    {
+     "id": "raw-1689",
+     "name": {
+      "en": "0x1689 deferred"
+     },
+     "did": "1689",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "747",
+   "name": {
+    "en": "Hybrid battery system"
+   },
+   "request": "0747",
+   "response": "074F",
+   "parameters": [
+    {
+     "id": "raw-1F5B",
+     "name": {
+      "en": "0x1F5B BMS SOC: DRIVING @1s"
+     },
+     "did": "1F5B",
+     "text": true
+    },
+    {
+     "id": "raw-1814",
+     "name": {
+      "en": "0x1814 cell-temp array: DRIVING @10s"
+     },
+     "did": "1814",
+     "text": true
+    },
+    {
+     "id": "raw-182E",
+     "name": {
+      "en": "0x182E cell voltages: DRIVING @5s"
+     },
+     "did": "182E",
+     "text": true
+    },
+    {
+     "id": "raw-1D3E",
+     "name": {
+      "en": "0x1D3E 8x full-charge capacity (Ah) -> v.b.cac/soh/capacity"
+     },
+     "did": "1D3E",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7D2",
+   "name": {
+    "en": "Hybrid control system"
+   },
+   "request": "07D2",
+   "response": "07DA",
+   "parameters": [
+    {
+     "id": "raw-1076",
+     "name": {
+      "en": "0x1076 ready signal: DRIVING only"
+     },
+     "did": "1076",
+     "text": true
+    },
+    {
+     "id": "raw-1F9A",
+     "name": {
+      "en": "0x1F9A pack I: DRIVING @1s"
+     },
+     "did": "1F9A",
+     "text": true
+    },
+    {
+     "id": "raw-1F0D",
+     "name": {
+      "en": "0x1F0D speed: DRIVING only"
+     },
+     "did": "1F0D",
+     "text": true
+    },
+    {
+     "id": "raw-1061",
+     "name": {
+      "en": "0x1061 gear: DRIVING only"
+     },
+     "did": "1061",
+     "text": true
+    },
+    {
+     "id": "raw-1FA6",
+     "name": {
+      "en": "0x1FA6 odometer: DRIVING only"
+     },
+     "did": "1FA6",
+     "text": true
+    },
+    {
+     "id": "raw-106E",
+     "name": {
+      "en": "0x106E HVAC power (hybrid control): DRIVING @1s (cabin-energy integrat"
+     },
+     "did": "106E",
+     "text": true
+    },
+    {
+     "id": "raw-1060",
+     "name": {
+      "en": "0x1060 b1 accelerator position: DRIVING @1s (v.e.throttle)"
+     },
+     "did": "1060",
+     "text": true
+    },
+    {
+     "id": "raw-1004",
+     "name": {
+      "en": "0x1004 b1 drive mode (Eco/Normal/Power): DRIVING @5s (v.e.drivemode)"
+     },
+     "did": "1004",
+     "text": true
+    },
+    {
+     "id": "raw-1087",
+     "name": {
+      "en": "0x1087 b2 AWD/X-MODE status: DRIVING @5s (xte.v.e.awd)"
+     },
+     "did": "1087",
+     "text": true
+    },
+    {
+     "id": "raw-15F7",
+     "name": {
+      "en": "0x15F7 12V aux current (EV ECU): DRIVING @10s"
+     },
+     "did": "15F7",
+     "text": true
+    },
+    {
+     "id": "raw-15EE",
+     "name": {
+      "en": "0x15EE 12V aux voltage (EV ECU, hi-res): DRIVING @30s"
+     },
+     "did": "15EE",
+     "text": true
+    },
+    {
+     "id": "raw-15F8",
+     "name": {
+      "en": "0x15F8 12V aux temp (EV ECU): DRIVING @120s"
+     },
+     "did": "15F8",
+     "text": true
+    },
+    {
+     "id": "raw-15E5",
+     "name": {
+      "en": "0x15E5 12V aux CAC (EV ECU): DRIVING @120s"
+     },
+     "did": "15E5",
+     "text": true
+    },
+    {
+     "id": "raw-15E8",
+     "name": {
+      "en": "0x15E8 12V lifetime integrators: DRIVING @120s"
+     },
+     "did": "15E8",
+     "text": true
+    },
+    {
+     "id": "raw-1F46",
+     "name": {
+      "en": "0x1F46 ambient via HCS: all charge @30s (A/C ambient is DRIVING-only)"
+     },
+     "did": "1F46",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7C4",
+   "name": {
+    "en": "Air conditioner"
+   },
+   "request": "07C4",
+   "response": "07CC",
+   "parameters": [
+    {
+     "id": "raw-1002",
+     "name": {
+      "en": "0x1002 ambient temp: DRIVING only"
+     },
+     "did": "1002",
+     "text": true
+    },
+    {
+     "id": "raw-1001",
+     "name": {
+      "en": "0x1001 cabin temp: DRIVING only"
+     },
+     "did": "1001",
+     "text": true
+    },
+    {
+     "id": "raw-1036",
+     "name": {
+      "en": "0x1036 HVAC setpoint: DRIVING only"
+     },
+     "did": "1036",
+     "text": true
+    },
+    {
+     "id": "raw-1086",
+     "name": {
+      "en": "0x1086 HV heater power: DRIVING only (>0 => v.e.heating)"
+     },
+     "did": "1086",
+     "text": true
+    },
+    {
+     "id": "raw-2801",
+     "name": {
+      "en": "0x2801 blower level 1-7: DRIVING only (=> v.e.cabinfan %)"
+     },
+     "did": "2801",
+     "text": true
+    }
+   ]
+  },
+  {
+   "id": "7B0",
+   "name": {
+    "en": "Brake epb"
+   },
+   "request": "07B0",
+   "response": "07B8",
+   "parameters": [
+    {
+     "id": "raw-104C",
+     "name": {
+      "en": "0x104C b1 brake pedal stroke: DRIVING @1s (v.e.footbrake)"
+     },
+     "did": "104C",
+     "text": true
+    },
+    {
+     "id": "raw-1045",
+     "name": {
+      "en": "0x1045 b1 EPB actuator status: AWAKE+DRIVING @5s (v.e.handbrake)"
+     },
+     "did": "1045",
+     "text": true
+    }
+   ]
+  }
+ ]
+}

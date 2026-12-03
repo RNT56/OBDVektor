@@ -1,0 +1,17 @@
+"catalog.unavailable" = "The offline vehicle catalog is unavailable.";
+"vin.invalid" = "Enter a complete 17-character VIN using the letters and digits printed on the vehicle.";
+"vin.invalidYear" = "The VIN does not contain a recognized model-year code.";
+"vin.checksumMismatch" = "The VIN check digit does not match. Check the entered characters.";
+"vin.checksumNotEncoded" = "Check digit not encoded in this European VIN";
+"vin.checksumValid" = "Check digit verified";
+"vin.checksumNotVerified" = "Check digit not verified for this market";
+"vin.wmiUnknown" = "The manufacturer identifier is outside this offline snapshot.";
+"vin.yearAmbiguous" = "The model-year code repeats every 30 years. Select the vehicle's model year.";
+"vin.chooseModel" = "Manufacturer identified. Choose the model and engine from the catalog.";
+"vin.modelAmbiguous" = "Several manufacturer records match. Choose the exact model and year.";
+"vin.phaetonVariant" = "Typ 3D identifies Phaeton. Engine, wheelbase and update version require the vehicle's build information.";
+"vin.engineUnresolved" = "The matching VIN records do not uniquely identify the engine.";
+
+"yearBasis.modelYear" = "model year";
+"yearBasis.productionYear" = "production year";
+"yearBasis.marketListing" = "market listing";

@@ -1,0 +1,2 @@
+"The module scan requires an ISO 15765 CAN connection." = "Der Steuergeräte-Scan benötigt eine CAN-Verbindung nach ISO 15765.";
+"This connection cannot reach the module. Its transport needs a CAN or K-line interface." = "Über diese Verbindung ist das Steuergerät nicht erreichbar. Sein Übertragungsweg erfordert ein CAN- oder K-Leitungs-Interface.";

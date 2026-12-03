@@ -1,0 +1,16 @@
+"title" = "Request preview";
+"copy" = "Copy complete request preview";
+"contents" = "Request contents";
+"capture.saved" = "Saved visit";
+"capture.send" = "Vehicle data refreshes when you send.";
+"vehicle" = "Vehicle data";
+"conversation" = "Messages";
+"recipient" = "Recipient";
+"noModel" = "Model selection pending";
+"vin.on" = "VIN sharing on";
+"vin.off" = "VIN sharing off";
+"emptyConversation" = "No messages in this request";
+"unavailable" = "Request preview unavailable";
+"role.user" = "You";
+"role.assistant" = "Assistant";
+"role.system" = "System";

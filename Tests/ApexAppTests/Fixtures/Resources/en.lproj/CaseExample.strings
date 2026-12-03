@@ -1,0 +1,10 @@
+"title" = "Simulated example · a lean-mixture warning";
+"symptom" = "Simulated owner observation: the engine idles unevenly and the warning light is on. This example contains generated evidence for learning the investigation workflow.";
+"vehicle" = "Simulated petrol vehicle";
+"identity" = "Worked example · simulated identity";
+"baseline" = "Simulated baseline";
+"followUp" = "Simulated follow-up";
+"marker.idle" = "Simulated stable idle";
+"marker.load" = "Simulated steady-load interval";
+"missingECU" = "The simulated follow-up contains no response from ECU 7E9. Its earlier voltage fault could not be rechecked.";
+"note" = "All values and observations in this case are simulated. The follow-up has lower bank-one fuel trims and no stored P0171 response from ECU 7E8. A permanent P0171 remains reported. ECU 7E9 did not answer the follow-up. These observations leave the cause and repair outcome unverified. The marked intervals demonstrate confirmed warm, stable operating conditions in the example.";

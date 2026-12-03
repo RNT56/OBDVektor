@@ -1,0 +1,10 @@
+"title" = "Simuliertes Beispiel · Gemischwarnung";
+"symptom" = "Simulierte Beobachtung: Der Motor läuft im Leerlauf unruhig und die Motorkontrollleuchte ist an. Dieses Beispiel enthält erzeugte Messdaten zum Kennenlernen des Diagnoseablaufs.";
+"vehicle" = "Simuliertes Benzinfahrzeug";
+"identity" = "Anwendungsbeispiel · simulierte Identität";
+"baseline" = "Simulierte Ausgangsmessung";
+"followUp" = "Simulierte Nachkontrolle";
+"marker.idle" = "Simulierter stabiler Leerlauf";
+"marker.load" = "Simulierter Abschnitt bei gleichmäßiger Last";
+"missingECU" = "Bei der simulierten Nachkontrolle antwortet Steuergerät 7E9 nicht. Sein zuvor gemeldeter Spannungsfehler konnte nicht erneut geprüft werden.";
+"note" = "Alle Werte und Beobachtungen in diesem Fall sind simuliert. Die Nachkontrolle zeigt niedrigere Kraftstoffkorrekturen für Bank 1 und keine gespeicherte P0171-Meldung von Steuergerät 7E8. Ein permanenter P0171 wird weiterhin gemeldet. Steuergerät 7E9 hat bei der Nachkontrolle nicht geantwortet. Ursache und Reparaturergebnis bleiben damit ungeklärt. Die markierten Abschnitte veranschaulichen bestätigte warme und stabile Betriebsbedingungen im Beispiel.";
