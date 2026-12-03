@@ -118,7 +118,7 @@ Original code and documentation are licensed under GPL-3.0-only. Imported defini
 [adapter-reports]: https://github.com/RNT56/OBDVektor/issues?q=is%3Aissue%20in%3Atitle%20adapter
 [adapter-report]: https://github.com/RNT56/OBDVektor/issues/new?title=Adapter%20%E2%80%93%20&body=Adapter%20model%20and%20firmware%3A%20%0AConnection%20method%3A%20%0AVehicle%20year%2C%20make%20and%20model%3A%20%0AMac%20chip%20and%20macOS%20version%3A%20%0AOBDVektor%20version%3A%20%0AWhat%20I%20tried%20and%20what%20I%20could%20read%3A%20
 
-[badge-release]: https://img.shields.io/github/v/release/RNT56/OBDVektor?label=release&color=187367
+[badge-release]: https://img.shields.io/github/v/release/RNT56/OBDVektor?display_name=tag&label=release&color=187367
 [badge-macos]: https://img.shields.io/badge/macOS-14%2B-343d49?logo=apple&logoColor=white
 [badge-obd]: https://img.shields.io/badge/OBD--II-ELM327-226857
 [badge-can]: https://img.shields.io/badge/CAN%20bus-UDS-345a7a

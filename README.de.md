@@ -118,7 +118,7 @@ Der ursprüngliche Code und die Dokumentation stehen unter GPL-3.0-only. Für im
 [adapter-reports]: https://github.com/RNT56/OBDVektor/issues?q=is%3Aissue%20in%3Atitle%20adapter
 [adapter-report]: https://github.com/RNT56/OBDVektor/issues/new?title=Adapter%20%E2%80%93%20&body=Adaptermodell%20und%20Firmware%3A%20%0AVerbindungsart%3A%20%0ABaujahr%2C%20Marke%20und%20Modell%3A%20%0AMac-Chip%20und%20macOS-Version%3A%20%0AOBDVektor-Version%3A%20%0AWas%20ich%20ausprobiert%20habe%20und%20was%20ich%20auslesen%20konnte%3A%20
 
-[badge-release]: https://img.shields.io/github/v/release/RNT56/OBDVektor?label=release&color=187367
+[badge-release]: https://img.shields.io/github/v/release/RNT56/OBDVektor?display_name=tag&label=release&color=187367
 [badge-macos]: https://img.shields.io/badge/macOS-14%2B-343d49?logo=apple&logoColor=white
 [badge-obd]: https://img.shields.io/badge/OBD--II-ELM327-226857
 [badge-can]: https://img.shields.io/badge/CAN%20bus-UDS-345a7a
