@@ -41,13 +41,37 @@ final class AgentAccessControllerTests: XCTestCase {
         XCTAssertThrowsError(try store.read())
     }
 
+    func testFreshScanIsPublishedBeforeTheClientReceivesCompletion() async throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        let controller = AgentAccessController(directory: directory, helperURL: URL(fileURLWithPath: "/usr/bin/true"))
+        defer {
+            controller.stopAccess()
+            try? FileManager.default.removeItem(at: directory)
+        }
+        var observed = false
+        controller.setProvider { _ in observed ? #"{"code":"P0301"}"# : "{}" }
+        controller.setInboxHandler { request, _ in
+            observed = true
+            return .init(id: request.id, ok: true, payload: .object([:]))
+        }
+        controller.setEnabled(true)
+        let store = try AgentSnapshotStore(directory: directory)
+        let before = try store.read()
+        XCTAssertEqual(before.context["code"], .null)
+        let request = AgentInboxRequest(sessionID: before.sessionID, client: "Workshop", tool: "vector_scan_faults")
+        try store.enqueueRequest(request)
+        await controller.pollInbox()
+        XCTAssertEqual(try store.readResponse(id: request.id)?.ok, true)
+        XCTAssertEqual(try store.read().context["code"], .string("P0301"))
+    }
+
     func testClientConfigurationPreservesAbsolutePathsAndDoesNotEnableSharing() async throws {
         let helper = URL(fileURLWithPath: "/Applications/OBDVektor App.app/Contents/Helpers/OBDVektorAgentBridge")
         let controller = AgentAccessController(helperURL: helper)
-        for client in [AgentClient.claude, .cursor] {
+        for client in [AgentClient.claude, .claudeCode, .cursor, .vscode, .gemini] {
             controller.selectedClient = client
             let config = try XCTUnwrap(JSONSerialization.jsonObject(with: Data(controller.configuration.utf8)) as? [String: Any])
-            let server = try XCTUnwrap((config["mcpServers"] as? [String: Any])?["vector"] as? [String: Any])
+            let server = try XCTUnwrap((config[client == .vscode ? "servers" : "mcpServers"] as? [String: Any])?["vector"] as? [String: Any])
             XCTAssertEqual(server["command"] as? String, helper.path)
             XCTAssertEqual((server["args"] as? [String])?.first, "--snapshot-directory")
         }

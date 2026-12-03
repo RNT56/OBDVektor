@@ -24,3 +24,6 @@
 "permissions_error" = "Der Agent-Zugriff benötigt einen privaten Ordner deines macOS-Kontos.";
 "snapshot_error" = "Die Freigabe wurde beendet, weil der aktuelle Kontext nicht veröffentlicht werden konnte.";
 "revoke_error" = "Die zuvor freigegebenen Daten verfallen innerhalb von vier Sekunden.";
+"instructions_claudeCode" = "Diesen Eintrag in die .mcp.json des Projekts übernehmen. Anschließend Claude Code im Projekt öffnen und den Server bestätigen.";
+"instructions_vscode" = "Diesen Eintrag in .vscode/mcp.json übernehmen und den Server über MCP: List Servers starten.";
+"instructions_gemini" = "Diesen Eintrag in ~/.gemini/settings.json übernehmen und Gemini CLI neu starten.";

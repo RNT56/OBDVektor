@@ -384,7 +384,7 @@ final class AssistantController: ObservableObject {
         \(snapshot.json)
         """
         let schema = finding == nil ? "" : """
-        Return a single JSON object with the string fields summary, severity and drivingAdvice and two string arrays possibleCauses and nextChecks.
+        Return a single JSON object with the string fields summary, severity and drivingAdvice and two string arrays possibleCauses and nextChecks. Include a short confidence assessment and, when supported by the evidence, vehicleNotes as strings.
         Base severity on the supplied evidence. State when a diagnosis or driving assessment remains uncertain.
         """
         let messages = [AIMessage(role: .system, text: instruction + "\n" + schema)] + conversation

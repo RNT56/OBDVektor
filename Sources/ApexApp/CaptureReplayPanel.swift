@@ -14,6 +14,8 @@ struct CaptureReplayPanel: View {
     @State private var format = AdapterCaptureFormat.vector
     @State private var imported: AdapterCaptureDocument?
     @State private var importedName = ""
+    @State private var transcript: RecordedTranscript?
+    @State private var importID = UUID()
     @State private var replayMode = AdapterReplayMode.looping
     @State private var isBusy = false
     @State private var messageKey: String?
@@ -36,6 +38,10 @@ struct CaptureReplayPanel: View {
                 captureControls
                 Rectangle().fill(Palette.line).frame(width: 1)
                 replayControls
+            }
+            if let transcript {
+                RecordedTranscriptView(transcript: transcript)
+                    .id(importID)
             }
             if let error {
                 Label(L10n.error(error), systemImage: "exclamationmark.circle").font(.system(size: 12)).foregroundStyle(Palette.amber)
@@ -136,7 +142,7 @@ struct CaptureReplayPanel: View {
             }.buttonStyle(ControlSurface()).disabled(isBusy)
             if let imported {
                 Text(importedName).font(.system(size: 12, weight: .medium)).lineLimit(2)
-                Text(L10n.format("%d exchanges · %d requests", table: "CaptureReplay", imported.entries.count, imported.readableRequestCount))
+                Text(L10n.format("%d exchanges · %d requests", table: "CaptureReplay", imported.entries.count, transcript?.requests.count ?? 0))
                     .font(.system(size: 11, design: .monospaced)).foregroundStyle(Palette.muted)
                 if imported.includesIdentifiers {
                     Label(captureLabel("Contains vehicle or adapter identifiers"), systemImage: "person.text.rectangle")
@@ -186,6 +192,8 @@ struct CaptureReplayPanel: View {
             let document = try await Task.detached(priority: .userInitiated) {
                 try AdapterCaptureDocument.importData(CaptureReplayFileIO.read(url))
             }.value
+            transcript = RecordedTranscript(document)
+            importID = UUID()
             imported = document
             replayMode = document.version >= 2 ? .ordered : .looping
             importedName = url.lastPathComponent
@@ -250,6 +258,59 @@ enum CaptureReplayFileIO {
         }
         guard fsync(descriptor) == 0, Darwin.rename(temporary.path, url.path) == 0 else {
             throw POSIXError(POSIXErrorCode(rawValue: errno) ?? .EIO)
+        }
+    }
+}
+
+private struct RecordedTranscriptView: View {
+    let transcript: RecordedTranscript
+    @State private var query = ""
+    @State private var index = 0
+
+    var body: some View {
+        let matches = transcript.occurrences(of: query)
+        VStack(alignment: .leading, spacing: 10) {
+            Divider()
+            Label(captureLabel("Recorded exchange lookup"), systemImage: "doc.text.magnifyingglass")
+                .font(.headline)
+            Text(captureLabel("Search the imported file by request. Each occurrence shows the response as recorded."))
+                .font(.caption).foregroundStyle(Palette.muted)
+            HStack {
+                TextField(captureLabel("Request or prefix"), text: $query)
+                    .font(.system(.body, design: .monospaced))
+                    .onChange(of: query) { _, _ in index = 0 }
+                VectorActionMenu(captureLabel("Matching requests"), items: transcript.matching(query, limit: 50).map { command in
+                    VectorMenuAction(command) { query = command; index = 0 }
+                }).fixedSize()
+            }
+            if matches.indices.contains(index) {
+                let entry = matches[index]
+                HStack {
+                    Button { index -= 1 } label: { Image(systemName: "chevron.left") }
+                        .accessibilityLabel(captureLabel("Previous occurrence")).disabled(index == 0)
+                    Text(L10n.format("Occurrence %d of %d", table: "CaptureReplay", index + 1, matches.count))
+                    Button { index += 1 } label: { Image(systemName: "chevron.right") }
+                        .accessibilityLabel(captureLabel("Next occurrence")).disabled(index + 1 >= matches.count)
+                    Spacer()
+                    Text(verbatim: entry.requestType)
+                    if let date = entry.timestamp { Text(date.formatted(date: .abbreviated, time: .standard)) }
+                    if let duration = entry.duration { Text(verbatim: L10n.number(duration * 1000, decimals: 0) + " ms") }
+                }.font(.caption).foregroundStyle(Palette.muted)
+                if let failure = entry.failure {
+                    Label(captureLabel("Recorded failure") + " · " + L10n.error(failure.transportError), systemImage: "exclamationmark.triangle")
+                        .foregroundStyle(Palette.amber)
+                } else if entry.response.isEmpty {
+                    Text(captureLabel("Empty response")).foregroundStyle(Palette.muted)
+                } else {
+                    ScrollView([.vertical, .horizontal]) {
+                        Text(verbatim: entry.response)
+                            .font(.system(.body, design: .monospaced)).textSelection(.enabled)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                    }.frame(maxHeight: 140)
+                }
+            } else if !query.isEmpty {
+                Text(captureLabel("No exact request in this file.")).font(.caption).foregroundStyle(Palette.muted)
+            }
         }
     }
 }

@@ -43,3 +43,13 @@
 "This capture starts after connection setup. Choose looping replay to explore its signals." = "This capture starts after connection setup. Choose looping replay to explore its signals.";
 "Record to file…" = "Record to file…";
 "Choose Record to file to save each exchange as it arrives." = "Choose Record to file to save each exchange as it arrives.";
+"Recorded exchange lookup" = "Recorded exchange lookup";
+"Search the imported file by request. Each occurrence shows the response as recorded." = "Search the imported file by request. Each occurrence shows the response as recorded.";
+"Request or prefix" = "Request or prefix";
+"Matching requests" = "Matching requests";
+"Previous occurrence" = "Previous occurrence";
+"Next occurrence" = "Next occurrence";
+"Occurrence %d of %d" = "Occurrence %d of %d";
+"Recorded failure" = "Recorded failure";
+"Empty response" = "Empty response";
+"No exact request in this file." = "No exact request in this file.";

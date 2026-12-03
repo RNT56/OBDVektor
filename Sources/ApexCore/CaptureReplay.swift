@@ -27,7 +27,7 @@ public enum AdapterCaptureError: LocalizedError, Sendable {
 public enum AdapterExchangeFailure: String, Codable, Sendable {
     case timedOut, disconnected, notConnected, responseTooLarge, unavailable
 
-    var transportError: TransportError {
+    public var transportError: TransportError {
         switch self {
         case .timedOut: .timedOut
         case .disconnected: .disconnected
@@ -89,7 +89,8 @@ public struct AdapterExchange: Codable, Sendable, Equatable {
     /// Vehicle information and adapter identity may contain VINs, serials, or
     /// calibration identifiers. The default capture policy omits these replies.
     public var containsIdentifiers: Bool {
-        request.hasPrefix("09") || request.hasPrefix("22F1") || ["ATI", "ATZ", "ATWS"].contains(request)
+        request.hasPrefix("09") || request.hasPrefix("1A") || request.hasPrefix("22F1") ||
+            ["ATI", "ATZ", "ATWS", "STI", "AT@1", "AT@2"].contains(request)
     }
 }
 
@@ -224,9 +225,8 @@ public struct AdapterCaptureDocument: Codable, Sendable {
         for entry in entries {
             let request = entry.request
             guard !request.isEmpty, request.utf8.count <= 64,
-                  request.unicodeScalars.allSatisfy({ $0.isASCII && CharacterSet.alphanumerics.contains($0) }),
+                  request.utf8.allSatisfy({ (33...126).contains($0) }),
                   request == request.uppercased(),
-                  request.hasPrefix("AT") || (request.count.isMultiple(of: 2) && request.allSatisfy(\.isHexDigit)),
                   !entry.requestType.isEmpty, entry.requestType.utf8.count <= 64,
                   entry.requestType.unicodeScalars.allSatisfy({ $0.isASCII && $0.value >= 32 }),
                   entry.response.unicodeScalars.allSatisfy({ $0.isASCII && ($0.value >= 32 || [9, 10, 13].contains($0.value)) }),

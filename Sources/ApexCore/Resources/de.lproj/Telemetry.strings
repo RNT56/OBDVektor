@@ -106,7 +106,7 @@
 "sensor.empty" = "Einen festen Bytebereich eines vom Fahrzeug unterstützten Parameters dekodieren.";
 "sensor.error.extraction" = "1–4 Bytes innerhalb der ersten 32 Antwortbytes wählen. Höchstens 64 Sensoren können gespeichert werden.";
 "sensor.error.name" = "Einen Namen mit 1–64 sichtbaren Zeichen eingeben.";
-"sensor.error.pid" = "Einen Standardparameter aus Modus 01 auswählen.";
+"sensor.error.pid" = "Eine gemeldete Modus-01-Kennung oder eine unterstützte Diagnoseabfrage auswählen.";
 "sensor.error.scale" = "Endliche numerische Skalierungswerte mit einem Multiplikator ungleich null eingeben.";
 "sensor.error.unit" = "Für die Einheit bis zu 16 sichtbare Zeichen verwenden.";
 "sensor.error.unsupported" = "Das Fahrzeug meldet diesen Parameter nicht als unterstützt.";
@@ -145,6 +145,11 @@
 "metric.9D" = "Kraftstoffmassenstrom des Motors";
 "metric.A2" = "Kraftstoffmenge je Zylinderhub";
 "metric.A6" = "Kilometerzähler";
-"sensor.equation" = "Formel mit A–E (optional)";
-"sensor.extended" = "Erweiterte Abfrage, z. B. 22 F1 90 (optional)";
-"sensor.error.expression" = "Bytes A–E, Zahlen, Klammern und + − * / verwenden.";
+"sensor.equation" = "Formel mit A–E, + − * / % ^ (optional)";
+"sensor.extended" = "Diagnoseabfrage, z. B. 02 0C 00 oder 22 14 70 (optional)";
+"sensor.error.expression" = "Bytes A–E, Zahlen, Klammern und + − * / % ^ verwenden.";
+"sensor.oilPresets" = "Herstellerspezifische Ölsensoren";
+"sensor.oilApplicability" = "Kennung und Skalierung für dieses Steuergerät prüfen, bevor der Messwert verwendet wird.";
+"sensor.oil.temperature" = "Motoröltemperatur";
+"sensor.oil.pressure" = "Motoröldruck";
+"sensor.oil.life" = "Verbleibende Öllebensdauer";

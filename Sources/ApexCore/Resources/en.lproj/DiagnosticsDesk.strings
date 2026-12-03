@@ -158,3 +158,13 @@
 "area.computer and output circuits" = "Computer and output circuits";
 "area.transmission" = "Transmission";
 "area.hybrid propulsion" = "Hybrid propulsion";
+"finding.cli" = "Use installed AI";
+"finding.cli.helper" = "Open the complete macOS app to use an installed AI provider.";
+"finding.cli.missing" = "Install and sign in to the selected provider on this Mac.";
+"finding.cli.failed" = "The installed provider could not return a complete explanation. Check its sign-in and try again.";
+"finding.severity" = "Severity";
+"finding.drivingAdvice" = "Driving advice";
+"finding.possibleCauses" = "Possible causes";
+"finding.nextChecks" = "Next checks";
+"finding.vehicleNotes" = "Vehicle notes";
+"finding.confidence" = "Confidence";

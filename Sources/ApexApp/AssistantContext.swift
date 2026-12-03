@@ -226,7 +226,7 @@ enum AssistantContextBuilder {
                                             return record
                                         }, "omitted_result_count": max(0, store.monitorResults.count - 256)]
         var payload: [String: Any] = ["schema": "vector.vehicle-context.v1", "captured_at": date(now),
-                                       "vehicle": vehicle, "connection_state": store.status.rawValue, "acquisition_paused": store.isPaused,
+                                       "diagnostic_session": store.caseConnectionID.uuidString, "vehicle": vehicle, "connection_state": store.status.rawValue, "acquisition_paused": store.isPaused,
                                        "display_units": store.metricUnits ? "metric" : "US customary",
                                        "measurement_rate_per_second": store.sampleRate,
                                        "recording_active": store.isRecording,

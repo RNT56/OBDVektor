@@ -2,6 +2,8 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 mod bridge;
+#[cfg(target_os = "macos")]
+mod workbench_explanation;
 mod stats;
 
 use bridge::events::{
@@ -121,6 +123,10 @@ fn connect_obd(window: &WebviewWindow, port: String, baud_rate: u32, protocol: u
 }
 
 fn main() {
+    #[cfg(target_os = "macos")]
+    if std::env::args_os().nth(1).as_deref() == Some(std::ffi::OsStr::new("--workbench-explain")) {
+        std::process::exit(workbench_explanation::run());
+    }
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_fs::init())
@@ -134,7 +140,11 @@ fn main() {
                 let picker = window.clone();
                 window.listen("open-workshop-capture", move |_| {
                     let feedback = picker.clone();
-                    picker.dialog().file().add_filter("Diagnostic capture", &["json"]).pick_file(move |selected| {
+                    #[cfg(target_os = "macos")]
+                    let extensions: &[&str] = &["json", "jsonl"];
+                    #[cfg(not(target_os = "macos"))]
+                    let extensions: &[&str] = &["json"];
+                    picker.dialog().file().add_filter("Diagnostic capture", extensions).pick_file(move |selected| {
                         if let Some(path) = selected.and_then(|path| path.into_path().ok()) {
                             match obdium::capture::read_rows(&path) {
                                 Ok(rows) => {

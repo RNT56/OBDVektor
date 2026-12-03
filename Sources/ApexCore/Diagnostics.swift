@@ -499,9 +499,9 @@ public actor ELM327Session {
     let header = stride(from: 0, to: id.count, by: 2).compactMap { UInt8(String(decoding: id[$0..<$0+2], as: UTF8.self), radix: 16) }
     guard var prefix = header.first.map({ [$0 + 0x40] }) else { return }
     prefix.append(contentsOf: header.dropFirst())
+    customReadings.removeAll { $0.definition.extendedRequest == command }
     let response: String
     do { response = try await request(command, timeout: .seconds(2)) } catch TransportError.timedOut { return }
-    customReadings.removeAll { $0.definition.extendedRequest == command }
     for message in OBDDecoder.messages(response) where message.bytes.starts(with: prefix) {
       let payload = Array(message.bytes.dropFirst(prefix.count))
       for field in grouped[command, default: []] {

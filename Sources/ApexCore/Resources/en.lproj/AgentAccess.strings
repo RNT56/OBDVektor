@@ -24,3 +24,6 @@
 "permissions_error" = "Agent access requires a private folder owned by your macOS account.";
 "snapshot_error" = "Sharing stopped because the current context could not be published.";
 "revoke_error" = "The previous snapshot will expire within four seconds.";
+"instructions_claudeCode" = "Merge this entry into your project’s .mcp.json, then open Claude Code in that project and approve the server.";
+"instructions_vscode" = "Merge this entry into .vscode/mcp.json, then start the server from MCP: List Servers.";
+"instructions_gemini" = "Merge this entry into ~/.gemini/settings.json, then restart Gemini CLI.";

@@ -6,7 +6,7 @@
 
 **Quelloffene OBD-II-Diagnose für den Mac**<br>Lies Fehlercodes aus, verfolge Live-Daten und prüfe den Reparaturerfolg.
 
-**[Version 1.0 für den Mac laden][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon und Intel
+**[Version 1.1 für den Mac laden][mac-dmg]** · [ZIP][mac]<br>macOS 14+ · Apple Silicon und Intel
 
 [Schnellstart](#installation) · [Handbuch][guide] · [English](README.md)
 
@@ -31,7 +31,7 @@ Codelexikon, Fahrzeugkatalog und gespeicherte Aufzeichnungen kannst du offline o
 
 Diese Version trägt eine Ad-hoc-Signatur. Die Notarisierung durch Apple steht aus. Falls Gatekeeper beim Öffnen nachfragt, beschreibt Apple die Freigabe eines vertrauenswürdigen Downloads. [Anleitung von Apple][apple-open]
 
-Führe im Downloadordner `shasum -a 256 OBDVektor-1.0.0-macOS.zip` aus und vergleiche die Ausgabe mit dem Eintrag für das ZIP in `SHA256SUMS`. [Prüfsummen][checksums] · [Versionshinweise und Dateien][release]
+Führe im Downloadordner `shasum -a 256 OBDVektor-1.1.0-macOS.zip` aus und vergleiche die Ausgabe mit dem Eintrag für das ZIP in `SHA256SUMS`. [Prüfsummen][checksums] · [Versionshinweise und Dateien][release]
 
 </details>
 
@@ -100,13 +100,13 @@ Der ursprüngliche Code und die Dokumentation stehen unter GPL-3.0-only. Für im
 [workshop]: docs/user-guide.de.md#werkstatt-werkzeuge
 [film-guide]: docs/media/README.md#product-film
 [drive-credits]: docs/media/README.md#recording-review
-[mac-dmg]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-macOS.dmg
-[mac]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-macOS.zip
+[mac-dmg]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/OBDVektor-1.1.0-macOS.dmg
+[mac]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/OBDVektor-1.1.0-macOS.zip
 [film]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-film.mp4
 [gallery]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-previews.zip
 [examples]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/OBDVektor-1.0.0-examples.zip
-[checksums]: https://github.com/RNT56/OBDVektor/releases/download/v1.0/SHA256SUMS
-[release]: https://github.com/RNT56/OBDVektor/releases/tag/v1.0
+[checksums]: https://github.com/RNT56/OBDVektor/releases/download/v1.1/SHA256SUMS
+[release]: https://github.com/RNT56/OBDVektor/releases/tag/v1.1
 [report]: docs/media/sample-report-de.pdf
 [html-reports]: docs/media/sample-reports.zip?raw=true
 [sample]: docs/media/ann-arbor-drive.zip?raw=true

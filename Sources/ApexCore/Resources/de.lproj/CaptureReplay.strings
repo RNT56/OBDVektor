@@ -43,3 +43,13 @@
 "This capture starts after connection setup. Choose looping replay to explore its signals." = "Diese Aufzeichnung beginnt nach dem Verbindungsaufbau. Mit der Wiederholung pro Anfrage können ihre Signale untersucht werden.";
 "Record to file…" = "In Datei aufzeichnen …";
 "Choose Record to file to save each exchange as it arrives." = "Mit „In Datei aufzeichnen“ wird jede Antwort sofort gesichert.";
+"Recorded exchange lookup" = "Aufgezeichnete Abfragen durchsuchen";
+"Search the imported file by request. Each occurrence shows the response as recorded." = "Die importierte Datei nach Abfragen durchsuchen. Jeder Treffer zeigt die tatsächlich aufgezeichnete Antwort.";
+"Request or prefix" = "Abfrage oder Präfix";
+"Matching requests" = "Passende Abfragen";
+"Previous occurrence" = "Vorheriger Treffer";
+"Next occurrence" = "Nächster Treffer";
+"Occurrence %d of %d" = "Treffer %d von %d";
+"Recorded failure" = "Aufgezeichneter Fehler";
+"Empty response" = "Leere Antwort";
+"No exact request in this file." = "Keine identische Abfrage in dieser Datei.";

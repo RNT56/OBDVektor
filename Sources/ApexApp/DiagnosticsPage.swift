@@ -554,15 +554,37 @@ private struct DiagnosticInvestigation: View {
           VStack(alignment: .leading, spacing: 9) {
             if let saved = store.explanation(for: fault) {
               Text(saved.model + " · " + L10n.date(saved.date, timeStyle: .standard)).font(.caption).foregroundStyle(Palette.muted)
-              Text(saved.explanation.lines.joined(separator: "\n")).textSelection(.enabled)
+              let explanation = saved.explanation
+              Text(explanation.summary).textSelection(.enabled)
+              explanationField("finding.severity", [explanation.severity])
+              explanationField("finding.drivingAdvice", [explanation.drivingAdvice])
+              explanationField("finding.possibleCauses", explanation.possibleCauses)
+              explanationField("finding.nextChecks", explanation.nextChecks)
+              explanationField("finding.vehicleNotes", [explanation.vehicleNotes].compactMap { $0 })
+              explanationField("finding.confidence", [explanation.confidence].compactMap { $0 })
             }
-            Button(diagnosticText("finding.explain")) { store.explainFinding(fault) }.buttonStyle(ControlSurface())
+            HStack {
+              Button(diagnosticText("finding.explain")) { store.explainFinding(fault) }.buttonStyle(ControlSurface())
+              VectorActionMenu(diagnosticText("finding.cli"), items: InstalledFindingProvider.allCases.map { provider in
+                VectorMenuAction(provider.title) { store.explainFinding(fault, with: provider) }
+              }).fixedSize().disabled(store.installedFindingInProgress != nil)
+              if store.installedFindingInProgress != nil { ProgressView().controlSize(.small) }
+            }
           }
         }
       }
       DiagnosticFreezeContext(fault: fault, evidence: freezeEvidence)
     }
   }
+  @ViewBuilder private func explanationField(_ key: String, _ values: [String]) -> some View {
+    if !values.isEmpty {
+      VStack(alignment: .leading, spacing: 3) {
+        Text(diagnosticText(key)).font(.caption.weight(.semibold)).foregroundStyle(Palette.muted)
+        Text(values.joined(separator: "\n")).textSelection(.enabled)
+      }
+    }
+  }
+
   private func metadata(_ key: String, value: String) -> some View {
     VStack(alignment: .leading, spacing: 6) {
       Text(diagnosticText(key)).font(.caption.weight(.semibold))

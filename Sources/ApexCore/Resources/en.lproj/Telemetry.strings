@@ -106,7 +106,7 @@
 "sensor.empty" = "Decode a fixed byte range from a parameter advertised by this vehicle.";
 "sensor.error.extraction" = "Select 1–4 bytes within the first 32 response bytes. A maximum of 64 sensors can be saved.";
 "sensor.error.name" = "Enter a name of 1–64 visible characters.";
-"sensor.error.pid" = "Choose a standard Mode 01 parameter.";
+"sensor.error.pid" = "Choose an advertised Mode 01 PID or a supported diagnostic read.";
 "sensor.error.scale" = "Enter finite numeric scaling values with a nonzero multiplier.";
 "sensor.error.unit" = "Use up to 16 visible characters for the unit.";
 "sensor.error.unsupported" = "The vehicle has not advertised this parameter.";
@@ -145,6 +145,11 @@
 "metric.9D" = "Engine fuel mass flow";
 "metric.A2" = "Cylinder fuel rate";
 "metric.A6" = "Odometer";
-"sensor.equation" = "Equation using A–E (optional)";
-"sensor.extended" = "Extended read, e.g. 22 F1 90 (optional)";
-"sensor.error.expression" = "Use bytes A–E, numbers, parentheses and + − * /.";
+"sensor.equation" = "Equation using A–E, + − * / % ^ (optional)";
+"sensor.extended" = "Diagnostic read, e.g. 02 0C 00 or 22 14 70 (optional)";
+"sensor.error.expression" = "Use bytes A–E, numbers, parentheses and + − * / % ^.";
+"sensor.oilPresets" = "Manufacturer oil sensors";
+"sensor.oilApplicability" = "Confirm the identifier and scaling for this ECU before using the reading.";
+"sensor.oil.temperature" = "Engine oil temperature";
+"sensor.oil.pressure" = "Engine oil pressure";
+"sensor.oil.life" = "Remaining oil life";

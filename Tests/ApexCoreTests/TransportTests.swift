@@ -4,10 +4,10 @@ import Darwin
 
 final class TransportTests: XCTestCase {
     func testReadOnlyBoundaryRejectsWritesAndCommandInjection() {
-        for command in ["04", "08", "2E123400", "ATCAF0", "ATCFC0", "ATSPA", "ATSPB", "01FF1234", "090200", "020C01", "0601FF", "ATSH123", "010C\r04", "ATZ\n04", "", "010"] {
+        for command in ["04", "08", "2E123400", "ATCAF0", "ATCFC0", "ATSPA", "ATSPB", "01FF1234", "090200", "020C0100", "0601FF", "ATSH123", "010C\r04", "ATZ\n04", "", "010"] {
             XCTAssertFalse(AdapterCommandPolicy.allows(command), command)
         }
-        for command in ["ATZ", "ATE0", "ATSP0", "ATSTFF", "010C", "01 00", "020C00", "03", "07", "0902", "0A"] {
+        for command in ["ATZ", "ATE0", "ATSP0", "ATSTFF", "010C", "01 00", "020C00", "020C01", "050101", "03", "07", "0902", "0A"] {
             XCTAssertTrue(AdapterCommandPolicy.allows(command), command)
         }
     }

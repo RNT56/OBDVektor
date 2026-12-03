@@ -180,7 +180,7 @@ final class Workbench: ObservableObject {
     @Published private(set) var status: ConnectionState = .disconnected
     @Published private(set) var isReplay = false
     let adapterJournal = AdapterJournal()
-    let agentAccess = AgentAccessController()
+    let agentAccess: AgentAccessController
     @Published private var statusContent: LocalizedMessage = "Choose an adapter to connect."
     @Published private(set) var isRecording = false
     @Published private(set) var isScanning = false
@@ -202,6 +202,7 @@ final class Workbench: ObservableObject {
         didSet {
             telemetryPreferences.set(hideAI, forKey: "display.hideAI")
             if hideAI {
+                installedFindingInProgress = nil
                 AssistantController.shared.cancel()
                 agentAccess.setEnabled(false)
                 if selectedPage == .assistant { selectedPage = .overview }
@@ -327,6 +328,8 @@ final class Workbench: ObservableObject {
     @Published var reviewSession: DriveSession?
     @Published private(set) var unsavedSessionCount = 0
 
+    func presentDiagnosticError(_ error: any Error) { notificationContent = .failure(error) }
+
     var statusMessage: String { statusContent.text }
     var connectionError: String? { connectionContent?.text }
     var freezeFrameError: String? { freezeFrameContent?.text }
@@ -346,6 +349,7 @@ final class Workbench: ObservableObject {
     }
     @Published private(set) var consoleEntries: [ConsoleEntry] = []
     @Published private(set) var consoleBusy = false
+    let agentDiagnosticQueue = AgentDiagnosticQueue()
     private var pendingConsoleRead: String?
     func requestConsoleRead(_ input: String) {
         guard status == .live, !consoleBusy, let command = ELM327Session.consoleRead(input) else { return }
@@ -403,7 +407,8 @@ final class Workbench: ObservableObject {
     var recordingsDirectory: URL { recordingArchive.directory }
     private let telemetryPreferences: UserDefaults
 
-    init(startInDemo: Bool? = nil, recordingArchive: RecordingArchive = .shared, telemetryPreferences: UserDefaults = .standard, caseArchive: DiagnosticCaseArchive = .shared, auditLog: WriteAuditLog = .shared, codingStore: CodingBackupStore = .shared, definitionsDirectory: URL? = BrandPackLibrary.userDirectory, profileStore: VehicleProfileStore = .shared) {
+    init(startInDemo: Bool? = nil, recordingArchive: RecordingArchive = .shared, telemetryPreferences: UserDefaults = .standard, caseArchive: DiagnosticCaseArchive = .shared, auditLog: WriteAuditLog = .shared, codingStore: CodingBackupStore = .shared, definitionsDirectory: URL? = BrandPackLibrary.userDirectory, profileStore: VehicleProfileStore = .shared, agentAccess: AgentAccessController = AgentAccessController()) {
+        self.agentAccess = agentAccess
         self.caseArchive = caseArchive
         self.recordingArchive = recordingArchive
         self.auditLog = auditLog
@@ -432,6 +437,7 @@ final class Workbench: ObservableObject {
             // Local agents also receive the complete definition briefing, which is too large for chat.
             return ModuleDiagnosticsContext.agentJSON(from: try AssistantContextBuilder.capture(self, includeVIN: includeVIN).json, store: self)
         }
+        agentAccess.onRevoke = { [weak self] in self?.agentDiagnosticQueue.cancel() }
         agentAccess.setInboxHandler { [weak self] request, includeVIN in
             guard let self else {
                 return AgentInboxResponse(id: request.id, ok: false, payload: .null, error: "OBDVektor workbench unavailable.")
@@ -443,6 +449,7 @@ final class Workbench: ObservableObject {
             } else {
                 argsObj = [:]
             }
+            if let reply = await self.diagnosticInbox(request, arguments: argsObj) { return reply }
             let (json, isError) = await ProfileToolExecutor.execute(
                 tool: request.tool,
                 arguments: argsObj,
@@ -598,10 +605,12 @@ final class Workbench: ObservableObject {
         if let data = try? JSONEncoder().encode(customSensors) { defaults.set(data, forKey: "telemetry.custom") }
     }
 
+    @Published var installedFindingInProgress: UUID?
     @Published private var savedExplanations: [String: SavedFindingExplanation] = [:]
     func explanationKey(_ fault: VehicleFault) -> String {
         let origin = isReplay ? "replay" : status.isDemo ? "demo" : "vehicle"
-        return FindingExplanationKey.make(identity: origin + "." + (vehicle.vin ?? generation.uuidString),
+        let identity = vehicle.vin ?? selectedCatalogVehicle.map { "catalog." + $0.id } ?? generation.uuidString
+        return FindingExplanationKey.make(identity: origin + "." + identity,
                                           fault: fault, language: localeLanguage)
     }
     func explanation(for fault: VehicleFault) -> SavedFindingExplanation? {
@@ -893,6 +902,11 @@ final class Workbench: ObservableObject {
                 var startupInformationPending = progressiveStartup
                 var startupDiagnosticsNeeded = progressiveStartup
                 while !Task.isCancelled, token == self.generation {
+                    if let job = self.agentDiagnosticQueue.take() {
+                        let response = await self.performDiagnosticJob(job, session: session)
+                        self.agentDiagnosticQueue.finish(response)
+                        guard token == self.generation, !Task.isCancelled else { break }
+                    }
                     if let command = self.pendingConsoleRead {
                         self.pendingConsoleRead = nil
                         let output: String
@@ -1461,6 +1475,8 @@ final class Workbench: ObservableObject {
     }
 
     private func endConnection() {
+        agentDiagnosticQueue.cancel()
+        installedFindingInProgress = nil
         failActiveCaseCapture(TransportError.disconnected)
         finishRecording()
         generation = UUID()
@@ -1554,7 +1570,7 @@ final class Workbench: ObservableObject {
         justUpdatedCustomReadings = []
     }
 
-    private func apply(_ snapshot: VehicleSnapshot, customReadings incomingCustom: [CustomSensorReading]? = nil) {
+    func apply(_ snapshot: VehicleSnapshot, customReadings incomingCustom: [CustomSensorReading]? = nil) {
         customSensorReadings = (incomingCustom ?? customSensorReadings).filter {
             $0.value.isFinite && $0.timestamp > clearedDisplayAt && $0.timestamp.timeIntervalSince1970.isFinite && snapshot.timestamp.timeIntervalSince($0.timestamp) < 30
         }
@@ -1707,7 +1723,7 @@ final class Workbench: ObservableObject {
         return [0, b, c, 0]
     }
 
-    private func demoRawResult(pid: UInt8, value: Double?) -> RawSignalResult {
+    func demoRawResult(pid: UInt8, value: Double?) -> RawSignalResult {
         if pid == 1, let bytes = demoReadinessBytes {
             return .init(pid: pid, responses: [.init(ecu: "7E8", pid: pid, data: bytes)], simulated: true)
         }

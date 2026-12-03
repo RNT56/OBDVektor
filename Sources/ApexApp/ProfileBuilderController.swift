@@ -878,7 +878,7 @@ final class ProfileBuilderController: ObservableObject {
 enum ProfileToolExecutor {
     static func assistantTools() -> [AIToolDefinition] {
         AgentToolCatalog.all
-            .filter { $0.transport == .inbox }
+            .filter { AgentToolCatalog.analystToolNames.contains($0.name) }
             .map { AIToolDefinition(name: $0.name, description: $0.description, schemaJSON: $0.schemaJSON) }
     }
 

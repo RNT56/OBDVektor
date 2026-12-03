@@ -5,11 +5,14 @@ import Combine
 import Foundation
 
 enum AgentClient: String, CaseIterable, Identifiable {
-    case claude, cursor, codex
+    case claude, claudeCode, cursor, vscode, codex, gemini
     var id: String { rawValue }
     var title: String {
         switch self {
         case .claude: "Claude Desktop"
+        case .claudeCode: "Claude Code"
+        case .vscode: "VS Code"
+        case .gemini: "Gemini CLI"
         case .cursor: "Cursor"
         case .codex: "Codex"
         }
@@ -35,6 +38,7 @@ final class AgentAccessController: ObservableObject {
     private var inboxPoller: Task<Void, Never>?
     private var processingRequestIDs = Set<UUID>()
     private var sessionID = UUID()
+    var onRevoke: (@MainActor () -> Void)?
 
     init(directory: URL = AgentSnapshotStore.defaultDirectory, helperURL: URL? = nil) {
         self.directory = directory
@@ -67,7 +71,7 @@ final class AgentAccessController: ObservableObject {
             }
             return "[mcp_servers.vector]\ncommand = \(quoted(helperURL.path))\nargs = [\(arguments.map(quoted).joined(separator: ", "))]\n"
         }
-        let value: [String: Any] = ["mcpServers": ["vector": ["command": helperURL.path, "args": arguments]]]
+        let value: [String: Any] = [selectedClient == .vscode ? "servers" : "mcpServers": ["vector": ["command": helperURL.path, "args": arguments]]]
         return String(decoding: (try? JSONSerialization.data(withJSONObject: value, options: [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes])) ?? Data(), as: UTF8.self)
     }
 
@@ -110,6 +114,7 @@ final class AgentAccessController: ObservableObject {
     }
 
     func stopAccess() {
+        onRevoke?()
         heartbeat?.cancel()
         heartbeat = nil
         inboxPoller?.cancel()
@@ -120,14 +125,23 @@ final class AgentAccessController: ObservableObject {
         catch { self.errorKey = "revoke_error" }
     }
 
+    func accepts(_ request: AgentInboxRequest) -> Bool {
+        isEnabled && sessionID == request.sessionID && Date().timeIntervalSince1970 < request.expiresAt
+    }
+
     func pollInbox() async {
         guard isEnabled, let store, let inboxHandler else { return }
         guard let requests = try? store.pendingRequests() else { return }
-        for request in requests where request.sessionID == sessionID && !processingRequestIDs.contains(request.id) {
+        for request in requests where accepts(request) && !processingRequestIDs.contains(request.id) {
             processingRequestIDs.insert(request.id)
             let response = await inboxHandler(request, includeVIN)
             processingRequestIDs.remove(request.id)
-            guard isEnabled else { return }
+            guard accepts(request) else { continue }
+            if request.tool == "vector_scan_faults", response.ok {
+                // A client can request the explanation prompt immediately after its scan.
+                refresh()
+                guard accepts(request) else { continue }
+            }
             try? store.completeRequest(id: request.id, response: response)
             activities = (try? store.activities()) ?? activities
         }

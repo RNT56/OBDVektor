@@ -19,8 +19,7 @@ public enum CustomSensorError: LocalizedError, Sendable {
     }
 }
 
-/// A finite affine decoder over a bounded range of one standard Mode 01 response payload.
-/// The definition has no command, service, header, executable expression, or vehicle-write field.
+/// Decodes the data following a diagnostic response header with an equation or a bounded byte field.
 public struct CustomSensorDefinition: Identifiable, Codable, Hashable, Sendable {
     public let id: UUID
     public let name: String
@@ -46,7 +45,8 @@ public struct CustomSensorDefinition: Identifiable, Codable, Hashable, Sendable 
         guard unit.count <= 16, !unit.unicodeScalars.contains(where: CharacterSet.controlCharacters.contains) else { throw CustomSensorError.invalidUnit }
         let command = extendedRequest?.uppercased().replacingOccurrences(of: " ", with: "")
         if let command {
-            guard (command.hasPrefix("21") || command.hasPrefix("22")), AdapterCommandPolicy.allows(command),
+            guard ["02", "05", "06", "09", "1A", "21", "22"].contains(String(command.prefix(2))),
+                  AdapterCommandPolicy.allows(command),
                   UInt8(command.suffix(2), radix: 16) == pid else { throw CustomSensorError.invalidPID }
         }
         self.extendedRequest = command
@@ -115,6 +115,21 @@ public struct CustomSensorReading: Identifiable, Codable, Equatable, Sendable {
         self.value = value
         self.ecu = ecu
         self.timestamp = timestamp
+    }
+}
+
+/// Vehicle-specific Mode 22 definitions. Operators select a preset for a known matching ECU.
+public enum ManufacturerOilPreset: String, CaseIterable, Sendable {
+    case temperature, pressure, life
+    public var title: String { L10n.text("sensor.oil." + rawValue, table: "Telemetry") }
+    public var command: String {
+        switch self { case .temperature: "221154"; case .pressure: "221470"; case .life: "221940" }
+    }
+    public var equation: String {
+        switch self { case .temperature: "A - 40"; case .pressure: "A * 3.985"; case .life: "A" }
+    }
+    public var unit: String {
+        switch self { case .temperature: "°C"; case .pressure: "kPa"; case .life: "%" }
     }
 }
 

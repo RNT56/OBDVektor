@@ -158,3 +158,13 @@
 "area.computer and output circuits" = "Steuergerät und Ausgangsschaltungen";
 "area.transmission" = "Getriebe";
 "area.hybrid propulsion" = "Hybridantrieb";
+"finding.cli" = "Installierte KI verwenden";
+"finding.cli.helper" = "Für installierte KI-Anbieter die vollständige macOS-App öffnen.";
+"finding.cli.missing" = "Den ausgewählten Anbieter auf diesem Mac installieren und anmelden.";
+"finding.cli.failed" = "Der installierte Anbieter konnte keine vollständige Erklärung liefern. Anmeldung prüfen und erneut versuchen.";
+"finding.severity" = "Schweregrad";
+"finding.drivingAdvice" = "Hinweise zur Weiterfahrt";
+"finding.possibleCauses" = "Mögliche Ursachen";
+"finding.nextChecks" = "Nächste Prüfungen";
+"finding.vehicleNotes" = "Fahrzeughinweise";
+"finding.confidence" = "Einschätzungssicherheit";

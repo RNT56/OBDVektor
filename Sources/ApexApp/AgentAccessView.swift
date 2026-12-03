@@ -36,7 +36,7 @@ private struct AgentAccessPanel: View {
 
             VStack(alignment: .leading, spacing: 12) {
                 Text(text("connect_client")).font(.system(size: 14, weight: .semibold))
-                VectorSegments(text("client"), selection: $controller.selectedClient,
+                VectorSelect(text("client"), selection: $controller.selectedClient,
                                options: AgentClient.allCases.map { VectorOption($0, $0.title) })
                     .onChange(of: controller.selectedClient) { _, _ in copied = false }
                 Text(text("instructions_\(controller.selectedClient.rawValue)")).font(.system(size: 12)).foregroundStyle(Palette.muted).fixedSize(horizontal: false, vertical: true)

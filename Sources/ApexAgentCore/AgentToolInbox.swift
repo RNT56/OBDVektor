@@ -131,6 +131,29 @@ public enum AgentToolCatalog {
             allowedKeys: [], requiredKeys: []
         ),
 
+        AgentToolSpec(
+            name: "vector_read_sensors",
+            description: "Request fresh Mode 01 readings for up to eight advertised PIDs. Returns the responding ECUs, raw bytes, decoded values, units and sample times.",
+            transport: .inbox, readOnlyHint: true, idempotentHint: false,
+            schemaJSON: #"{"type":"object","properties":{"pids":{"type":"array","minItems":1,"maxItems":8,"uniqueItems":true,"items":{"type":"string","pattern":"^[0-9A-Fa-f]{2}$"}}},"required":["pids"],"additionalProperties":false}"#,
+            allowedKeys: ["pids"], requiredKeys: ["pids"]
+        ),
+        AgentToolSpec(
+            name: "vector_scan_faults",
+            description: "Refresh the emissions fault memories and readiness in the active workbench. Returns scan time, source, connection identifier, per-ECU findings and coverage.",
+            transport: .inbox, readOnlyHint: true, idempotentHint: false,
+            schemaJSON: #"{"type":"object","properties":{},"additionalProperties":false}"#,
+            allowedKeys: [], requiredKeys: []
+        ),
+        AgentToolSpec(
+            name: "vector_show_code_explanation",
+            description: "Attach a structured explanation to an observed code and ECU in the specified diagnostic session. The workbench shows the author and includes the explanation in exports.",
+            transport: .inbox, readOnlyHint: false, idempotentHint: false,
+            schemaJSON: #"{"type":"object","properties":{"session":{"type":"string","format":"uuid"},"code":{"type":"string","pattern":"^[PBCU][0-3][0-9A-F]{3}$"},"ecu":{"type":"string","minLength":1,"maxLength":32},"summary":{"type":"string","minLength":1,"maxLength":2000},"severity":{"type":"string","minLength":1,"maxLength":2000},"drivingAdvice":{"type":"string","minLength":1,"maxLength":2000},"vehicleNotes":{"type":"string","minLength":1,"maxLength":2000},"confidence":{"type":"string","minLength":1,"maxLength":2000},"possibleCauses":{"type":"array","maxItems":12,"items":{"type":"string","minLength":1,"maxLength":2000}},"nextChecks":{"type":"array","maxItems":12,"items":{"type":"string","minLength":1,"maxLength":2000}}},"required":["session","code","ecu","summary","severity","drivingAdvice","possibleCauses","nextChecks"],"additionalProperties":false}"#,
+            allowedKeys: ["session","code","ecu","summary","severity","drivingAdvice","possibleCauses","nextChecks","vehicleNotes","confidence"],
+            requiredKeys: ["session","code","ecu","summary","severity","drivingAdvice","possibleCauses","nextChecks"]
+        ),
+
         // 7 typed Profile Analyst tools (routed via request inbox — never raw commands)
         AgentToolSpec(
             name: "vector_profile_fingerprint",
@@ -299,6 +322,16 @@ public enum AgentToolCatalog {
         all.first { $0.name == name }
     }
 
+    private static func isASCIIHex(_ byte: UInt8) -> Bool {
+        (48...57).contains(byte) || (65...70).contains(byte) || (97...102).contains(byte)
+    }
+
+    static func validDTC(_ code: String) -> Bool {
+        let bytes = Array(code.utf8)
+        return bytes.count == 5 && [80, 66, 67, 85].contains(bytes[0])
+            && (48...51).contains(bytes[1]) && bytes.dropFirst(2).allSatisfy(isASCIIHex)
+    }
+
     /// Strict typed argument validation executed before any request reaches the inbox.
     /// Returns an error string on violation, or nil when valid.
     public static func validate(tool name: String, arguments: [String: Any]) -> String? {
@@ -345,12 +378,39 @@ public enum AgentToolCatalog {
         func validInt(_ value: Any?, in range: ClosedRange<Int>) -> Int? {
             guard let num = value as? NSNumber, CFGetTypeID(num) != CFBooleanGetTypeID() else { return nil }
             let d = num.doubleValue
-            guard d.isFinite, d.rounded() == d else { return nil }
-            let i = Int(d)
-            return range.contains(i) ? i : nil
+            guard let i = Int(exactly: d), range.contains(i) else { return nil }
+            return i
         }
 
         switch name {
+        case "vector_scan_faults": return nil
+        case "vector_read_sensors":
+            guard let pids = arguments["pids"] as? [String], (1...8).contains(pids.count),
+                  pids.allSatisfy({ $0.utf8.count == 2 && $0.utf8.allSatisfy(isASCIIHex) }),
+                  Set(pids.map { $0.uppercased() }).count == pids.count else {
+                return "Supply one to eight distinct two-digit hexadecimal PIDs."
+            }
+            return nil
+        case "vector_show_code_explanation":
+            guard let session = arguments["session"] as? String, UUID(uuidString: session) != nil,
+                  let code = arguments["code"] as? String, validDTC(code),
+                  let ecu = arguments["ecu"] as? String, (1...32).contains(ecu.utf8.count) else {
+                return "Supply the session UUID, code and ECU returned by the scan."
+            }
+            func validText(_ value: String) -> Bool {
+                !value.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && value.utf8.count <= 2000
+                    && !value.unicodeScalars.contains { $0.value < 32 && ![9, 10, 13].contains($0.value) }
+            }
+            for key in ["summary", "severity", "drivingAdvice"] {
+                guard let value = arguments[key] as? String, validText(value) else { return "Invalid explanation text." }
+            }
+            for key in ["vehicleNotes", "confidence"] where arguments[key] != nil {
+                guard let value = arguments[key] as? String, validText(value) else { return "Invalid explanation context." }
+            }
+            for key in ["possibleCauses", "nextChecks"] {
+                guard let values = arguments[key] as? [String], values.count <= 12, values.allSatisfy(validText) else { return "Invalid explanation list." }
+            }
+            return nil
         case "vector_profile_fingerprint":
             return nil
 

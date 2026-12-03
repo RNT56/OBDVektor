@@ -3,6 +3,23 @@ use serde_json::Value;
 use std::io::Read;
 use std::path::Path;
 
+#[cfg(target_os = "macos")]
+fn decode_document(bytes: &[u8]) -> Result<Value, String> {
+    const HEADER: &[u8] = b"{\"format\":\"obdvektor-journal-v1\"}\n";
+    if let Some(mut tail) = bytes.strip_prefix(HEADER) {
+        let mut rows = Vec::new();
+        // An interrupted recording can end with an uncommitted partial line.
+        while let Some(end) = tail.iter().position(|byte| *byte == b'\n') {
+            if rows.len() == 20_000 { return Err("Capture exceeds 20,000 exchanges.".into()); }
+            rows.push(serde_json::from_slice(&tail[..end]).map_err(|_| "Invalid journal record.")?);
+            tail = &tail[end + 1..];
+        }
+        Ok(Value::Array(rows))
+    } else {
+        serde_json::from_slice(bytes).map_err(|err| err.to_string())
+    }
+}
+
 /// Import successful diagnostic reads from either a requests.json array or a native
 /// OBDVektor capture. The portable dashboard samples these readings per request.
 pub fn read_rows(path: &Path) -> Result<Vec<Value>, String> {
@@ -12,6 +29,9 @@ pub fn read_rows(path: &Path) -> Result<Vec<Value>, String> {
     let mut bytes = Vec::new();
     file.take(LIMIT + 1).read_to_end(&mut bytes).map_err(|e| e.to_string())?;
     if bytes.len() as u64 > LIMIT { return Err("Capture exceeds 32 MiB.".into()); }
+    #[cfg(target_os = "macos")]
+    let value = decode_document(&bytes)?;
+    #[cfg(not(target_os = "macos"))]
     let value: Value = serde_json::from_slice(&bytes).map_err(|e| e.to_string())?;
     let entries = if value.is_array() { value.as_array() } else {
         match value["version"].as_u64() {
@@ -39,6 +59,18 @@ pub fn read_rows(path: &Path) -> Result<Vec<Value>, String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[cfg(target_os = "macos")]
+    #[test]
+    fn imports_flushed_mac_journal_and_rejects_malformed_completed_records() {
+        let header = "{\"format\":\"obdvektor-journal-v1\"}\n";
+        let record = r#"{"request":"010C","response":"7E8 04 41 0C 3B 2E"}"#;
+        let path = std::env::temp_dir().join(format!("obdvektor-{}-journal.jsonl", std::process::id()));
+        std::fs::write(&path, format!("{header}{record}\n{{")).unwrap();
+        assert_eq!(read_rows(&path).unwrap()[0]["response"], "7E8 04 41 0C 3B 2E");
+        std::fs::write(&path, format!("{header}{record}\n{{\n")).unwrap();
+        assert!(read_rows(&path).is_err());
+        std::fs::remove_file(path).unwrap();
+    }
     #[test]
     fn native_capture_and_packaged_reference() {
         let path = std::env::temp_dir().join(format!("obdvektor-{}-capture.json", std::process::id()));

@@ -190,6 +190,17 @@ struct CustomSensorEditor: View {
         VStack(alignment: .leading, spacing: 22) {
             Text(L10n.text("sensor.add", table: "Telemetry")).font(.system(size: 22, weight: .medium))
             Form {
+                VectorActionMenu(L10n.text("sensor.oilPresets", table: "Telemetry"), items: ManufacturerOilPreset.allCases.map { preset in
+                    VectorMenuAction(preset.title) {
+                        name = preset.title
+                        extended = preset.command
+                        equation = preset.equation
+                        unit = preset.unit
+                    }
+                })
+                if ManufacturerOilPreset.allCases.contains(where: { $0.command == extended }) {
+                    Text(L10n.text("sensor.oilApplicability", table: "Telemetry")).font(.caption)
+                }
                 TextField(L10n.text("sensor.name", table: "Telemetry"), text: $name)
                 VectorSelect(
                     L10n.text("sensor.pid", table: "Telemetry"), selection: $selectedPID,

@@ -63,7 +63,7 @@ public enum AdapterCommandPolicy {
     // Adapter-local initialization and formatting only. Keep automatic frame
     // construction enabled; vehicle services below each have an exact shape.
     private static let setup: Set<String> = [
-        "ATZ", "ATE0", "ATL0", "ATS1", "ATH1", "ATDP", "ATDPN", "ATI", "ATRV", "ATCAF1",
+        "ATZ", "ATE0", "ATL0", "ATS1", "ATH1", "ATDP", "ATDPN", "ATI", "ATRV", "ATIGN", "AT@1", "AT@2", "ATCAF1",
         // Module scan addressing: one receive window over the 11-bit diagnostic range,
         // a fixed "continue" flow-control frame, and the commands that undo both.
         "ATCF700", "ATCM700", "ATAR", "ATFCSD300000", "ATFCSM0", "ATFCSM1",
@@ -86,7 +86,7 @@ public enum AdapterCommandPolicy {
     public static func tier(for command: String) -> AccessTier? {
         if let extended = stnRequest(command) { return extended.tier }
         guard command.utf8.count <= 1024,
-              command.unicodeScalars.allSatisfy({ $0.isASCII && ($0 == " " || CharacterSet.alphanumerics.contains($0)) })
+              command.unicodeScalars.allSatisfy({ $0.isASCII && ($0 == " " || $0 == "@" || CharacterSet.alphanumerics.contains($0)) })
         else { return nil }
         let compact = command.uppercased().replacingOccurrences(of: " ", with: "")
         if setup.contains(compact) { return .read }
@@ -108,7 +108,7 @@ public enum AdapterCommandPolicy {
         switch compact.prefix(2) {
         case "03", "07", "0A": return bytes == 1 ? .read : nil
         case "01", "06", "09": return bytes == 2 ? .read : nil
-        case "02": return bytes == 3 && compact.hasSuffix("00") ? .read : nil
+        case "02", "05": return bytes == 3 ? .read : nil
         // UDS ReadDataByIdentifier for one record. Modules guard protected records themselves.
         case "22": return bytes == 3 ? .read : nil
         // KWP2000 ReadDataByLocalIdentifier and ReadEcuIdentification, the reads of pre-UDS modules.
